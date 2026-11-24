@@ -1,0 +1,11 @@
+dataset,instance,n,patience,min_delta,iterations_run,stopped_early,best_objective,num_hyperedges,runtype,loss_type,mixer_graph,num_layers,seed,scaling_constant,step_size,max_trials,initial_objective,final_objective
+congress,congress-bills_01,2,50,0.001,50,True,1.0000000000000004,1,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.9999999999999998,1.0000000000000004
+congress,congress-bills_02,4,50,0.001,77,True,0.9999955218708053,2,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.6924908769100906,0.9999955218708053
+congress,congress-bills_03,5,50,0.001,228,True,0.999932745869802,3,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.6125308935959044,0.999932745869802
+congress,congress-bills_04,10,50,0.001,180,True,0.823548983087316,7,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.5710307034470428,0.823548983087316
+congress,congress-bills_05,9,50,0.001,300,False,0.9424263921380502,11,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.5575470905162345,0.9424263921380502
+congress,congress-bills_06,14,50,0.001,300,False,0.9948567242044724,8,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.5523344069631827,0.9948567242044724
+congress,congress-bills_07,18,50,0.001,300,False,0.9763547108895254,10,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.5325657432911032,0.9763547108895254
+congress,congress-bills_08,4,50,0.001,78,True,0.9999975223503603,2,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.6956149899538305,0.9999975223503603
+congress,congress-bills_09,14,50,0.001,300,False,0.9812875800070108,11,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.538922338163749,0.9812875800070108
+congress,congress-bills_10,16,50,0.001,142,True,0.6610918820569411,16,aon_xy,fair_max,complete,3,42,0.05,0.01,300,0.5371774180935468,0.6610918820569411

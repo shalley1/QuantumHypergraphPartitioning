@@ -10,13 +10,13 @@ for loss in max min fair_max fair_min; do
         --dataset poisson \
         --runtype aon \
         --loss_type "$loss" \
-        --mixer_graph complete \
+        --mixer_graph connected \
         --num_layers 3 \
         --max_trials 300 \
         --patience 30 \
         --min_delta 1e-4 \
-        --output "results/poisson_${loss}_p3.csv" \
-        > "logs/poisson_${loss}_p6.txt" 2>&1 &
+        --output "results/poisson_${loss}_p3_connectedmixer.csv" \
+        > "logs/poisson_${loss}_p3_connectedmixer.txt" 2>&1 &
 done
 
 wait

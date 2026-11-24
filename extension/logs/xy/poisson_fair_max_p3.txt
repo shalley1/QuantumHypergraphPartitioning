@@ -1,0 +1,1473 @@
+Dataset: poisson
+Runtype: aon_xy
+Loss: fair_max
+Mixer: complete
+============================================================
+Running 01 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (103, 3)
+Beta shape: (66, 3)
+Total parameters: 507
+Initial objective = 0.570830
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.585217 | patience = 0/50
+Iteration  10 | objective = 0.806530 | patience = 0/50
+Iteration  20 | objective = 0.874649 | patience = 0/50
+Iteration  30 | objective = 0.908833 | patience = 0/50
+Iteration  40 | objective = 0.933878 | patience = 0/50
+Iteration  50 | objective = 0.951589 | patience = 1/50
+Iteration  60 | objective = 0.964302 | patience = 0/50
+Iteration  70 | objective = 0.968986 | patience = 2/50
+Iteration  80 | objective = 0.973170 | patience = 5/50
+Iteration  90 | objective = 0.978698 | patience = 4/50
+Iteration 100 | objective = 0.982717 | patience = 3/50
+Iteration 110 | objective = 0.984940 | patience = 4/50
+Iteration 120 | objective = 0.987387 | patience = 4/50
+Iteration 130 | objective = 0.988889 | patience = 0/50
+Iteration 140 | objective = 0.990228 | patience = 2/50
+Iteration 150 | objective = 0.991272 | patience = 1/50
+Iteration 160 | objective = 0.992129 | patience = 0/50
+Iteration 170 | objective = 0.992556 | patience = 10/50
+Iteration 180 | objective = 0.993809 | patience = 5/50
+Iteration 190 | objective = 0.993888 | patience = 15/50
+Iteration 200 | objective = 0.994736 | patience = 7/50
+Iteration 210 | objective = 0.995129 | patience = 17/50
+Iteration 220 | objective = 0.995619 | patience = 8/50
+Iteration 230 | objective = 0.996006 | patience = 18/50
+Iteration 240 | objective = 0.996435 | patience = 4/50
+Iteration 250 | objective = 0.996814 | patience = 14/50
+Iteration 260 | objective = 0.997065 | patience = 24/50
+Iteration 270 | objective = 0.997230 | patience = 34/50
+Iteration 280 | objective = 0.997639 | patience = 8/50
+Iteration 290 | objective = 0.997732 | patience = 18/50
+Saved 01 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 02 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (58, 3)
+Beta shape: (66, 3)
+Total parameters: 372
+Initial objective = 0.551834
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.557341 | patience = 0/50
+Iteration  10 | objective = 0.671685 | patience = 0/50
+Iteration  20 | objective = 0.767968 | patience = 0/50
+Iteration  30 | objective = 0.814648 | patience = 2/50
+Iteration  40 | objective = 0.860140 | patience = 0/50
+Iteration  50 | objective = 0.901078 | patience = 0/50
+Iteration  60 | objective = 0.932677 | patience = 1/50
+Iteration  70 | objective = 0.955882 | patience = 0/50
+Iteration  80 | objective = 0.969184 | patience = 0/50
+Iteration  90 | objective = 0.977325 | patience = 1/50
+Iteration 100 | objective = 0.983004 | patience = 1/50
+Iteration 110 | objective = 0.986256 | patience = 1/50
+Iteration 120 | objective = 0.988791 | patience = 2/50
+Iteration 130 | objective = 0.990930 | patience = 2/50
+Iteration 140 | objective = 0.992183 | patience = 6/50
+Iteration 150 | objective = 0.993404 | patience = 7/50
+Iteration 160 | objective = 0.994221 | patience = 6/50
+Iteration 170 | objective = 0.994817 | patience = 0/50
+Iteration 180 | objective = 0.995437 | patience = 10/50
+Iteration 190 | objective = 0.995818 | patience = 0/50
+Iteration 200 | objective = 0.996346 | patience = 10/50
+Iteration 210 | objective = 0.996614 | patience = 20/50
+Iteration 220 | objective = 0.996838 | patience = 2/50
+Iteration 230 | objective = 0.997073 | patience = 12/50
+Iteration 240 | objective = 0.997269 | patience = 22/50
+Iteration 250 | objective = 0.997476 | patience = 32/50
+Iteration 260 | objective = 0.997449 | patience = 42/50
+Early stopping at iteration 269
+Saved 02 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 03 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (58, 3)
+Beta shape: (66, 3)
+Total parameters: 372
+Initial objective = 0.558947
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.597069 | patience = 0/50
+Iteration  10 | objective = 0.796015 | patience = 0/50
+Iteration  20 | objective = 0.837458 | patience = 0/50
+Iteration  30 | objective = 0.871530 | patience = 0/50
+Iteration  40 | objective = 0.892644 | patience = 0/50
+Iteration  50 | objective = 0.909834 | patience = 3/50
+Iteration  60 | objective = 0.922968 | patience = 1/50
+Iteration  70 | objective = 0.934990 | patience = 1/50
+Iteration  80 | objective = 0.941100 | patience = 1/50
+Iteration  90 | objective = 0.954409 | patience = 0/50
+Iteration 100 | objective = 0.962672 | patience = 0/50
+Iteration 110 | objective = 0.969258 | patience = 1/50
+Iteration 120 | objective = 0.974056 | patience = 0/50
+Iteration 130 | objective = 0.977541 | patience = 5/50
+Iteration 140 | objective = 0.981124 | patience = 1/50
+Iteration 150 | objective = 0.984131 | patience = 2/50
+Iteration 160 | objective = 0.986411 | patience = 0/50
+Iteration 170 | objective = 0.988148 | patience = 4/50
+Iteration 180 | objective = 0.989506 | patience = 4/50
+Iteration 190 | objective = 0.990798 | patience = 1/50
+Iteration 200 | objective = 0.991070 | patience = 11/50
+Iteration 210 | objective = 0.991701 | patience = 9/50
+Iteration 220 | objective = 0.992914 | patience = 6/50
+Iteration 230 | objective = 0.993196 | patience = 5/50
+Iteration 240 | objective = 0.994022 | patience = 15/50
+Iteration 250 | objective = 0.994468 | patience = 1/50
+Iteration 260 | objective = 0.994813 | patience = 11/50
+Iteration 270 | objective = 0.995313 | patience = 21/50
+Iteration 280 | objective = 0.995798 | patience = 7/50
+Iteration 290 | objective = 0.995776 | patience = 17/50
+Saved 03 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 04 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (96, 3)
+Beta shape: (66, 3)
+Total parameters: 486
+Initial objective = 0.556092
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.578724 | patience = 0/50
+Iteration  10 | objective = 0.792407 | patience = 0/50
+Iteration  20 | objective = 0.867743 | patience = 0/50
+Iteration  30 | objective = 0.898861 | patience = 0/50
+Iteration  40 | objective = 0.916306 | patience = 0/50
+Iteration  50 | objective = 0.933015 | patience = 0/50
+Iteration  60 | objective = 0.946371 | patience = 1/50
+Iteration  70 | objective = 0.955473 | patience = 0/50
+Iteration  80 | objective = 0.962882 | patience = 2/50
+Iteration  90 | objective = 0.969522 | patience = 3/50
+Iteration 100 | objective = 0.974327 | patience = 2/50
+Iteration 110 | objective = 0.980744 | patience = 2/50
+Iteration 120 | objective = 0.984550 | patience = 1/50
+Iteration 130 | objective = 0.987477 | patience = 3/50
+Iteration 140 | objective = 0.990059 | patience = 1/50
+Iteration 150 | objective = 0.991686 | patience = 1/50
+Iteration 160 | objective = 0.992756 | patience = 2/50
+Iteration 170 | objective = 0.994298 | patience = 4/50
+Iteration 180 | objective = 0.995357 | patience = 5/50
+Iteration 190 | objective = 0.996105 | patience = 3/50
+Iteration 200 | objective = 0.996841 | patience = 13/50
+Iteration 210 | objective = 0.997057 | patience = 6/50
+Iteration 220 | objective = 0.997618 | patience = 16/50
+Iteration 230 | objective = 0.997838 | patience = 26/50
+Iteration 240 | objective = 0.998093 | patience = 4/50
+Iteration 250 | objective = 0.998252 | patience = 14/50
+Iteration 260 | objective = 0.998402 | patience = 24/50
+Iteration 270 | objective = 0.998376 | patience = 34/50
+Iteration 280 | objective = 0.998519 | patience = 44/50
+Early stopping at iteration 287
+Saved 04 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 05 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (52, 3)
+Beta shape: (66, 3)
+Total parameters: 354
+Initial objective = 0.552717
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.572260 | patience = 0/50
+Iteration  10 | objective = 0.787002 | patience = 0/50
+Iteration  20 | objective = 0.828269 | patience = 0/50
+Iteration  30 | objective = 0.881333 | patience = 0/50
+Iteration  40 | objective = 0.909704 | patience = 0/50
+Iteration  50 | objective = 0.926673 | patience = 0/50
+Iteration  60 | objective = 0.938999 | patience = 0/50
+Iteration  70 | objective = 0.948745 | patience = 0/50
+Iteration  80 | objective = 0.956595 | patience = 2/50
+Iteration  90 | objective = 0.962606 | patience = 1/50
+Iteration 100 | objective = 0.968137 | patience = 0/50
+Iteration 110 | objective = 0.972665 | patience = 2/50
+Iteration 120 | objective = 0.976102 | patience = 4/50
+Iteration 130 | objective = 0.979504 | patience = 0/50
+Iteration 140 | objective = 0.981930 | patience = 1/50
+Iteration 150 | objective = 0.984330 | patience = 1/50
+Iteration 160 | objective = 0.985606 | patience = 0/50
+Iteration 170 | objective = 0.987579 | patience = 6/50
+Iteration 180 | objective = 0.988423 | patience = 4/50
+Iteration 190 | objective = 0.989652 | patience = 4/50
+Iteration 200 | objective = 0.990768 | patience = 4/50
+Iteration 210 | objective = 0.991355 | patience = 4/50
+Iteration 220 | objective = 0.991985 | patience = 14/50
+Iteration 230 | objective = 0.992791 | patience = 7/50
+Iteration 240 | objective = 0.993065 | patience = 17/50
+Iteration 250 | objective = 0.993842 | patience = 8/50
+Iteration 260 | objective = 0.994521 | patience = 4/50
+Iteration 270 | objective = 0.994991 | patience = 14/50
+Iteration 280 | objective = 0.995005 | patience = 24/50
+Iteration 290 | objective = 0.994952 | patience = 5/50
+Saved 05 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 06 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (86, 3)
+Beta shape: (66, 3)
+Total parameters: 456
+Initial objective = 0.576954
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.631503 | patience = 0/50
+Iteration  10 | objective = 0.837466 | patience = 0/50
+Iteration  20 | objective = 0.906169 | patience = 0/50
+Iteration  30 | objective = 0.936090 | patience = 0/50
+Iteration  40 | objective = 0.950442 | patience = 0/50
+Iteration  50 | objective = 0.963610 | patience = 0/50
+Iteration  60 | objective = 0.971353 | patience = 1/50
+Iteration  70 | objective = 0.975958 | patience = 3/50
+Iteration  80 | objective = 0.981962 | patience = 2/50
+Iteration  90 | objective = 0.986733 | patience = 0/50
+Iteration 100 | objective = 0.989389 | patience = 2/50
+Iteration 110 | objective = 0.991368 | patience = 5/50
+Iteration 120 | objective = 0.993272 | patience = 1/50
+Iteration 130 | objective = 0.993781 | patience = 11/50
+Iteration 140 | objective = 0.994749 | patience = 6/50
+Iteration 150 | objective = 0.995763 | patience = 2/50
+Iteration 160 | objective = 0.996228 | patience = 12/50
+Iteration 170 | objective = 0.996837 | patience = 3/50
+Iteration 180 | objective = 0.997121 | patience = 13/50
+Iteration 190 | objective = 0.997705 | patience = 0/50
+Iteration 200 | objective = 0.997839 | patience = 10/50
+Iteration 210 | objective = 0.998187 | patience = 20/50
+Iteration 220 | objective = 0.998371 | patience = 30/50
+Iteration 230 | objective = 0.998480 | patience = 40/50
+Iteration 240 | objective = 0.998679 | patience = 1/50
+Iteration 250 | objective = 0.998762 | patience = 11/50
+Iteration 260 | objective = 0.998754 | patience = 21/50
+Iteration 270 | objective = 0.998937 | patience = 31/50
+Iteration 280 | objective = 0.998955 | patience = 41/50
+Early stopping at iteration 290
+Saved 06 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 07 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (78, 3)
+Beta shape: (66, 3)
+Total parameters: 432
+Initial objective = 0.569439
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.561921 | patience = 1/50
+Iteration  10 | objective = 0.741395 | patience = 0/50
+Iteration  20 | objective = 0.803382 | patience = 0/50
+Iteration  30 | objective = 0.838622 | patience = 1/50
+Iteration  40 | objective = 0.862395 | patience = 0/50
+Iteration  50 | objective = 0.881306 | patience = 3/50
+Iteration  60 | objective = 0.890393 | patience = 5/50
+Iteration  70 | objective = 0.910860 | patience = 3/50
+Iteration  80 | objective = 0.930470 | patience = 0/50
+Iteration  90 | objective = 0.946342 | patience = 0/50
+Iteration 100 | objective = 0.959074 | patience = 0/50
+Iteration 110 | objective = 0.968522 | patience = 2/50
+Iteration 120 | objective = 0.976012 | patience = 1/50
+Iteration 130 | objective = 0.981796 | patience = 1/50
+Iteration 140 | objective = 0.984609 | patience = 4/50
+Iteration 150 | objective = 0.986622 | patience = 4/50
+Iteration 160 | objective = 0.988340 | patience = 1/50
+Iteration 170 | objective = 0.989347 | patience = 2/50
+Iteration 180 | objective = 0.990371 | patience = 0/50
+Iteration 190 | objective = 0.991018 | patience = 10/50
+Iteration 200 | objective = 0.992038 | patience = 6/50
+Iteration 210 | objective = 0.992448 | patience = 16/50
+Iteration 220 | objective = 0.993112 | patience = 8/50
+Iteration 230 | objective = 0.993736 | patience = 4/50
+Iteration 240 | objective = 0.994350 | patience = 14/50
+Iteration 250 | objective = 0.994829 | patience = 7/50
+Iteration 260 | objective = 0.995232 | patience = 17/50
+Iteration 270 | objective = 0.995783 | patience = 2/50
+Iteration 280 | objective = 0.996104 | patience = 12/50
+Iteration 290 | objective = 0.996450 | patience = 22/50
+Saved 07 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 08 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (47, 3)
+Beta shape: (66, 3)
+Total parameters: 339
+Initial objective = 0.568215
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.570710 | patience = 0/50
+Iteration  10 | objective = 0.786307 | patience = 0/50
+Iteration  20 | objective = 0.843231 | patience = 1/50
+Iteration  30 | objective = 0.886279 | patience = 0/50
+Iteration  40 | objective = 0.907312 | patience = 0/50
+Iteration  50 | objective = 0.932522 | patience = 0/50
+Iteration  60 | objective = 0.948717 | patience = 1/50
+Iteration  70 | objective = 0.961025 | patience = 1/50
+Iteration  80 | objective = 0.971284 | patience = 0/50
+Iteration  90 | objective = 0.977244 | patience = 2/50
+Iteration 100 | objective = 0.982251 | patience = 1/50
+Iteration 110 | objective = 0.985176 | patience = 3/50
+Iteration 120 | objective = 0.988136 | patience = 5/50
+Iteration 130 | objective = 0.990667 | patience = 0/50
+Iteration 140 | objective = 0.992313 | patience = 6/50
+Iteration 150 | objective = 0.994085 | patience = 1/50
+Iteration 160 | objective = 0.994767 | patience = 11/50
+Iteration 170 | objective = 0.995742 | patience = 7/50
+Iteration 180 | objective = 0.996194 | patience = 2/50
+Iteration 190 | objective = 0.996430 | patience = 12/50
+Iteration 200 | objective = 0.996869 | patience = 22/50
+Iteration 210 | objective = 0.996874 | patience = 32/50
+Iteration 220 | objective = 0.997302 | patience = 7/50
+Iteration 230 | objective = 0.997442 | patience = 17/50
+Iteration 240 | objective = 0.997732 | patience = 27/50
+Iteration 250 | objective = 0.997941 | patience = 37/50
+Iteration 260 | objective = 0.997996 | patience = 47/50
+Early stopping at iteration 264
+Saved 08 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 09 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (146, 3)
+Beta shape: (66, 3)
+Total parameters: 636
+Initial objective = 0.536276
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.596293 | patience = 0/50
+Iteration  10 | objective = 0.801640 | patience = 0/50
+Iteration  20 | objective = 0.840845 | patience = 1/50
+Iteration  30 | objective = 0.889628 | patience = 0/50
+Iteration  40 | objective = 0.907345 | patience = 0/50
+Iteration  50 | objective = 0.921529 | patience = 0/50
+Iteration  60 | objective = 0.931253 | patience = 1/50
+Iteration  70 | objective = 0.940570 | patience = 0/50
+Iteration  80 | objective = 0.950785 | patience = 0/50
+Iteration  90 | objective = 0.960372 | patience = 0/50
+Iteration 100 | objective = 0.966816 | patience = 1/50
+Iteration 110 | objective = 0.972814 | patience = 2/50
+Iteration 120 | objective = 0.977866 | patience = 0/50
+Iteration 130 | objective = 0.981638 | patience = 0/50
+Iteration 140 | objective = 0.985197 | patience = 0/50
+Iteration 150 | objective = 0.987297 | patience = 6/50
+Iteration 160 | objective = 0.988982 | patience = 3/50
+Iteration 170 | objective = 0.990667 | patience = 6/50
+Iteration 180 | objective = 0.991657 | patience = 5/50
+Iteration 190 | objective = 0.992891 | patience = 7/50
+Iteration 200 | objective = 0.993745 | patience = 5/50
+Iteration 210 | objective = 0.994395 | patience = 3/50
+Iteration 220 | objective = 0.995109 | patience = 13/50
+Iteration 230 | objective = 0.995198 | patience = 23/50
+Iteration 240 | objective = 0.995895 | patience = 9/50
+Iteration 250 | objective = 0.996036 | patience = 19/50
+Iteration 260 | objective = 0.996364 | patience = 29/50
+Iteration 270 | objective = 0.996720 | patience = 8/50
+Iteration 280 | objective = 0.996998 | patience = 18/50
+Iteration 290 | objective = 0.997131 | patience = 28/50
+Saved 09 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 10 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (106, 3)
+Beta shape: (66, 3)
+Total parameters: 516
+Initial objective = 0.551904
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.544013 | patience = 1/50
+Iteration  10 | objective = 0.641481 | patience = 0/50
+Iteration  20 | objective = 0.752030 | patience = 0/50
+Iteration  30 | objective = 0.806387 | patience = 0/50
+Iteration  40 | objective = 0.845305 | patience = 0/50
+Iteration  50 | objective = 0.873053 | patience = 1/50
+Iteration  60 | objective = 0.893953 | patience = 0/50
+Iteration  70 | objective = 0.916394 | patience = 0/50
+Iteration  80 | objective = 0.938868 | patience = 0/50
+Iteration  90 | objective = 0.956089 | patience = 0/50
+Iteration 100 | objective = 0.968493 | patience = 0/50
+Iteration 110 | objective = 0.975753 | patience = 1/50
+Iteration 120 | objective = 0.980513 | patience = 1/50
+Iteration 130 | objective = 0.983809 | patience = 3/50
+Iteration 140 | objective = 0.986548 | patience = 2/50
+Iteration 150 | objective = 0.988403 | patience = 3/50
+Iteration 160 | objective = 0.989779 | patience = 4/50
+Iteration 170 | objective = 0.990766 | patience = 4/50
+Iteration 180 | objective = 0.991747 | patience = 6/50
+Iteration 190 | objective = 0.992545 | patience = 5/50
+Iteration 200 | objective = 0.993430 | patience = 0/50
+Iteration 210 | objective = 0.993753 | patience = 10/50
+Iteration 220 | objective = 0.994203 | patience = 20/50
+Iteration 230 | objective = 0.994737 | patience = 5/50
+Iteration 240 | objective = 0.995126 | patience = 15/50
+Iteration 250 | objective = 0.995504 | patience = 1/50
+Iteration 260 | objective = 0.995788 | patience = 11/50
+Iteration 270 | objective = 0.995854 | patience = 21/50
+Iteration 280 | objective = 0.996311 | patience = 31/50
+Iteration 290 | objective = 0.996567 | patience = 1/50
+Saved 10 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 11 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (38, 3)
+Beta shape: (66, 3)
+Total parameters: 312
+Initial objective = 0.545104
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.544900 | patience = 1/50
+Iteration  10 | objective = 0.597306 | patience = 0/50
+Iteration  20 | objective = 0.637728 | patience = 4/50
+Iteration  30 | objective = 0.658328 | patience = 0/50
+Iteration  40 | objective = 0.654706 | patience = 3/50
+Iteration  50 | objective = 0.657103 | patience = 13/50
+Iteration  60 | objective = 0.653047 | patience = 23/50
+Iteration  70 | objective = 0.660735 | patience = 0/50
+Iteration  80 | objective = 0.662390 | patience = 9/50
+Iteration  90 | objective = 0.663181 | patience = 19/50
+Iteration 100 | objective = 0.654441 | patience = 29/50
+Iteration 110 | objective = 0.647678 | patience = 39/50
+Iteration 120 | objective = 0.659399 | patience = 49/50
+Early stopping at iteration 122
+Saved 11 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 12 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (77, 3)
+Beta shape: (66, 3)
+Total parameters: 429
+Initial objective = 0.561381
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.575213 | patience = 0/50
+Iteration  10 | objective = 0.730193 | patience = 0/50
+Iteration  20 | objective = 0.810517 | patience = 0/50
+Iteration  30 | objective = 0.866315 | patience = 0/50
+Iteration  40 | objective = 0.891606 | patience = 1/50
+Iteration  50 | objective = 0.916859 | patience = 0/50
+Iteration  60 | objective = 0.932216 | patience = 0/50
+Iteration  70 | objective = 0.949697 | patience = 0/50
+Iteration  80 | objective = 0.962007 | patience = 0/50
+Iteration  90 | objective = 0.968759 | patience = 2/50
+Iteration 100 | objective = 0.974981 | patience = 2/50
+Iteration 110 | objective = 0.981049 | patience = 0/50
+Iteration 120 | objective = 0.985020 | patience = 1/50
+Iteration 130 | objective = 0.987467 | patience = 1/50
+Iteration 140 | objective = 0.989460 | patience = 0/50
+Iteration 150 | objective = 0.990689 | patience = 3/50
+Iteration 160 | objective = 0.992064 | patience = 2/50
+Iteration 170 | objective = 0.992889 | patience = 1/50
+Iteration 180 | objective = 0.993394 | patience = 11/50
+Iteration 190 | objective = 0.994121 | patience = 3/50
+Iteration 200 | objective = 0.994571 | patience = 13/50
+Iteration 210 | objective = 0.995118 | patience = 1/50
+Iteration 220 | objective = 0.995249 | patience = 11/50
+Iteration 230 | objective = 0.995648 | patience = 21/50
+Iteration 240 | objective = 0.995936 | patience = 31/50
+Iteration 250 | objective = 0.996170 | patience = 5/50
+Iteration 260 | objective = 0.996180 | patience = 15/50
+Iteration 270 | objective = 0.996536 | patience = 25/50
+Iteration 280 | objective = 0.996485 | patience = 35/50
+Iteration 290 | objective = 0.996545 | patience = 45/50
+Early stopping at iteration 296
+Saved 12 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 13 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (100, 3)
+Beta shape: (66, 3)
+Total parameters: 498
+Initial objective = 0.563522
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.587255 | patience = 0/50
+Iteration  10 | objective = 0.824507 | patience = 0/50
+Iteration  20 | objective = 0.910662 | patience = 0/50
+Iteration  30 | objective = 0.935813 | patience = 0/50
+Iteration  40 | objective = 0.952289 | patience = 0/50
+Iteration  50 | objective = 0.961365 | patience = 0/50
+Iteration  60 | objective = 0.967214 | patience = 0/50
+Iteration  70 | objective = 0.972496 | patience = 1/50
+Iteration  80 | objective = 0.978277 | patience = 1/50
+Iteration  90 | objective = 0.983336 | patience = 1/50
+Iteration 100 | objective = 0.986415 | patience = 3/50
+Iteration 110 | objective = 0.989709 | patience = 0/50
+Iteration 120 | objective = 0.991574 | patience = 4/50
+Iteration 130 | objective = 0.992912 | patience = 5/50
+Iteration 140 | objective = 0.994085 | patience = 8/50
+Iteration 150 | objective = 0.995265 | patience = 6/50
+Iteration 160 | objective = 0.996039 | patience = 6/50
+Iteration 170 | objective = 0.996686 | patience = 0/50
+Iteration 180 | objective = 0.997193 | patience = 10/50
+Iteration 190 | objective = 0.997495 | patience = 20/50
+Iteration 200 | objective = 0.997793 | patience = 5/50
+Iteration 210 | objective = 0.998024 | patience = 15/50
+Iteration 220 | objective = 0.998293 | patience = 25/50
+Iteration 230 | objective = 0.998283 | patience = 35/50
+Iteration 240 | objective = 0.998571 | patience = 45/50
+Early stopping at iteration 246
+Saved 13 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 14 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (64, 3)
+Beta shape: (66, 3)
+Total parameters: 390
+Initial objective = 0.561661
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.583131 | patience = 0/50
+Iteration  10 | objective = 0.752262 | patience = 0/50
+Iteration  20 | objective = 0.848582 | patience = 0/50
+Iteration  30 | objective = 0.887982 | patience = 1/50
+Iteration  40 | objective = 0.918737 | patience = 0/50
+Iteration  50 | objective = 0.937964 | patience = 0/50
+Iteration  60 | objective = 0.951139 | patience = 1/50
+Iteration  70 | objective = 0.959643 | patience = 2/50
+Iteration  80 | objective = 0.967737 | patience = 0/50
+Iteration  90 | objective = 0.973280 | patience = 3/50
+Iteration 100 | objective = 0.978098 | patience = 2/50
+Iteration 110 | objective = 0.982184 | patience = 3/50
+Iteration 120 | objective = 0.985249 | patience = 2/50
+Iteration 130 | objective = 0.985860 | patience = 3/50
+Iteration 140 | objective = 0.988746 | patience = 7/50
+Iteration 150 | objective = 0.989591 | patience = 8/50
+Iteration 160 | objective = 0.991368 | patience = 1/50
+Iteration 170 | objective = 0.992175 | patience = 11/50
+Iteration 180 | objective = 0.992755 | patience = 5/50
+Iteration 190 | objective = 0.993225 | patience = 15/50
+Iteration 200 | objective = 0.993738 | patience = 6/50
+Iteration 210 | objective = 0.993582 | patience = 16/50
+Iteration 220 | objective = 0.994336 | patience = 26/50
+Iteration 230 | objective = 0.994315 | patience = 9/50
+Iteration 240 | objective = 0.994879 | patience = 19/50
+Iteration 250 | objective = 0.994951 | patience = 29/50
+Iteration 260 | objective = 0.995176 | patience = 4/50
+Iteration 270 | objective = 0.995348 | patience = 14/50
+Iteration 280 | objective = 0.995675 | patience = 24/50
+Iteration 290 | objective = 0.995583 | patience = 34/50
+Saved 14 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 15 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (70, 3)
+Beta shape: (66, 3)
+Total parameters: 408
+Initial objective = 0.548614
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.566400 | patience = 0/50
+Iteration  10 | objective = 0.737139 | patience = 0/50
+Iteration  20 | objective = 0.820996 | patience = 0/50
+Iteration  30 | objective = 0.859060 | patience = 0/50
+Iteration  40 | objective = 0.888489 | patience = 1/50
+Iteration  50 | objective = 0.912705 | patience = 0/50
+Iteration  60 | objective = 0.928403 | patience = 1/50
+Iteration  70 | objective = 0.942641 | patience = 1/50
+Iteration  80 | objective = 0.951200 | patience = 0/50
+Iteration  90 | objective = 0.960535 | patience = 0/50
+Iteration 100 | objective = 0.966824 | patience = 1/50
+Iteration 110 | objective = 0.970891 | patience = 4/50
+Iteration 120 | objective = 0.976924 | patience = 2/50
+Iteration 130 | objective = 0.981120 | patience = 2/50
+Iteration 140 | objective = 0.983192 | patience = 4/50
+Iteration 150 | objective = 0.985616 | patience = 1/50
+Iteration 160 | objective = 0.987168 | patience = 3/50
+Iteration 170 | objective = 0.988313 | patience = 3/50
+Iteration 180 | objective = 0.990096 | patience = 5/50
+Iteration 190 | objective = 0.990674 | patience = 1/50
+Iteration 200 | objective = 0.991650 | patience = 11/50
+Iteration 210 | objective = 0.992340 | patience = 7/50
+Iteration 220 | objective = 0.993203 | patience = 1/50
+Iteration 230 | objective = 0.993697 | patience = 11/50
+Iteration 240 | objective = 0.994495 | patience = 6/50
+Iteration 250 | objective = 0.994415 | patience = 16/50
+Iteration 260 | objective = 0.994934 | patience = 26/50
+Iteration 270 | objective = 0.995426 | patience = 6/50
+Iteration 280 | objective = 0.995609 | patience = 16/50
+Iteration 290 | objective = 0.995900 | patience = 26/50
+Saved 15 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 16 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (82, 3)
+Beta shape: (66, 3)
+Total parameters: 444
+Initial objective = 0.560472
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.561339 | patience = 1/50
+Iteration  10 | objective = 0.739428 | patience = 0/50
+Iteration  20 | objective = 0.797972 | patience = 0/50
+Iteration  30 | objective = 0.845357 | patience = 1/50
+Iteration  40 | objective = 0.869772 | patience = 3/50
+Iteration  50 | objective = 0.897411 | patience = 0/50
+Iteration  60 | objective = 0.920748 | patience = 0/50
+Iteration  70 | objective = 0.938588 | patience = 0/50
+Iteration  80 | objective = 0.951861 | patience = 1/50
+Iteration  90 | objective = 0.964470 | patience = 1/50
+Iteration 100 | objective = 0.972441 | patience = 1/50
+Iteration 110 | objective = 0.976665 | patience = 0/50
+Iteration 120 | objective = 0.979883 | patience = 1/50
+Iteration 130 | objective = 0.982818 | patience = 2/50
+Iteration 140 | objective = 0.985222 | patience = 3/50
+Iteration 150 | objective = 0.987052 | patience = 1/50
+Iteration 160 | objective = 0.988780 | patience = 5/50
+Iteration 170 | objective = 0.990330 | patience = 1/50
+Iteration 180 | objective = 0.991162 | patience = 2/50
+Iteration 190 | objective = 0.992321 | patience = 0/50
+Iteration 200 | objective = 0.993139 | patience = 10/50
+Iteration 210 | objective = 0.993397 | patience = 5/50
+Iteration 220 | objective = 0.994074 | patience = 15/50
+Iteration 230 | objective = 0.994480 | patience = 5/50
+Iteration 240 | objective = 0.995011 | patience = 15/50
+Iteration 250 | objective = 0.995360 | patience = 25/50
+Iteration 260 | objective = 0.995565 | patience = 8/50
+Iteration 270 | objective = 0.995715 | patience = 18/50
+Iteration 280 | objective = 0.995945 | patience = 28/50
+Iteration 290 | objective = 0.996193 | patience = 38/50
+Saved 16 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 17 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (36, 3)
+Beta shape: (66, 3)
+Total parameters: 306
+Initial objective = 0.545772
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.559660 | patience = 0/50
+Iteration  10 | objective = 0.641267 | patience = 0/50
+Iteration  20 | objective = 0.733341 | patience = 0/50
+Iteration  30 | objective = 0.761541 | patience = 0/50
+Iteration  40 | objective = 0.773865 | patience = 0/50
+Iteration  50 | objective = 0.766076 | patience = 10/50
+Iteration  60 | objective = 0.774393 | patience = 20/50
+Iteration  70 | objective = 0.783628 | patience = 0/50
+Iteration  80 | objective = 0.777836 | patience = 10/50
+Iteration  90 | objective = 0.785557 | patience = 2/50
+Iteration 100 | objective = 0.780157 | patience = 2/50
+Iteration 110 | objective = 0.772889 | patience = 12/50
+Iteration 120 | objective = 0.777210 | patience = 22/50
+Iteration 130 | objective = 0.782750 | patience = 32/50
+Iteration 140 | objective = 0.775908 | patience = 42/50
+Early stopping at iteration 149
+Saved 17 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 18 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (60, 3)
+Beta shape: (66, 3)
+Total parameters: 378
+Initial objective = 0.561409
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.550486 | patience = 1/50
+Iteration  10 | objective = 0.673220 | patience = 0/50
+Iteration  20 | objective = 0.749338 | patience = 0/50
+Iteration  30 | objective = 0.805419 | patience = 0/50
+Iteration  40 | objective = 0.825652 | patience = 1/50
+Iteration  50 | objective = 0.847951 | patience = 1/50
+Iteration  60 | objective = 0.876222 | patience = 0/50
+Iteration  70 | objective = 0.897024 | patience = 0/50
+Iteration  80 | objective = 0.917740 | patience = 0/50
+Iteration  90 | objective = 0.933558 | patience = 1/50
+Iteration 100 | objective = 0.952522 | patience = 0/50
+Iteration 110 | objective = 0.965335 | patience = 2/50
+Iteration 120 | objective = 0.973139 | patience = 0/50
+Iteration 130 | objective = 0.979033 | patience = 2/50
+Iteration 140 | objective = 0.982899 | patience = 3/50
+Iteration 150 | objective = 0.984961 | patience = 3/50
+Iteration 160 | objective = 0.986935 | patience = 0/50
+Iteration 170 | objective = 0.988465 | patience = 2/50
+Iteration 180 | objective = 0.989606 | patience = 5/50
+Iteration 190 | objective = 0.990778 | patience = 5/50
+Iteration 200 | objective = 0.991628 | patience = 3/50
+Iteration 210 | objective = 0.992177 | patience = 13/50
+Iteration 220 | objective = 0.993047 | patience = 9/50
+Iteration 230 | objective = 0.993734 | patience = 7/50
+Iteration 240 | objective = 0.994041 | patience = 17/50
+Iteration 250 | objective = 0.994505 | patience = 3/50
+Iteration 260 | objective = 0.995072 | patience = 13/50
+Iteration 270 | objective = 0.995101 | patience = 23/50
+Iteration 280 | objective = 0.995676 | patience = 1/50
+Iteration 290 | objective = 0.995995 | patience = 11/50
+Saved 18 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 19 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (45, 3)
+Beta shape: (66, 3)
+Total parameters: 333
+Initial objective = 0.546750
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.536391 | patience = 1/50
+Iteration  10 | objective = 0.710922 | patience = 0/50
+Iteration  20 | objective = 0.807964 | patience = 0/50
+Iteration  30 | objective = 0.864085 | patience = 1/50
+Iteration  40 | objective = 0.917790 | patience = 0/50
+Iteration  50 | objective = 0.941037 | patience = 0/50
+Iteration  60 | objective = 0.959688 | patience = 0/50
+Iteration  70 | objective = 0.972041 | patience = 0/50
+Iteration  80 | objective = 0.975260 | patience = 7/50
+Iteration  90 | objective = 0.980937 | patience = 0/50
+Iteration 100 | objective = 0.985179 | patience = 0/50
+Iteration 110 | objective = 0.989435 | patience = 3/50
+Iteration 120 | objective = 0.991310 | patience = 4/50
+Iteration 130 | objective = 0.992877 | patience = 8/50
+Iteration 140 | objective = 0.993937 | patience = 6/50
+Iteration 150 | objective = 0.994369 | patience = 16/50
+Iteration 160 | objective = 0.994929 | patience = 9/50
+Iteration 170 | objective = 0.995436 | patience = 19/50
+Iteration 180 | objective = 0.995621 | patience = 9/50
+Iteration 190 | objective = 0.996132 | patience = 19/50
+Iteration 200 | objective = 0.996155 | patience = 29/50
+Iteration 210 | objective = 0.996569 | patience = 3/50
+Iteration 220 | objective = 0.996718 | patience = 13/50
+Iteration 230 | objective = 0.997006 | patience = 23/50
+Iteration 240 | objective = 0.997198 | patience = 33/50
+Iteration 250 | objective = 0.997276 | patience = 43/50
+Early stopping at iteration 258
+Saved 19 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 20 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (41, 3)
+Beta shape: (66, 3)
+Total parameters: 321
+Initial objective = 0.554534
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.555352 | patience = 1/50
+Iteration  10 | objective = 0.689806 | patience = 0/50
+Iteration  20 | objective = 0.781291 | patience = 0/50
+Iteration  30 | objective = 0.830820 | patience = 0/50
+Iteration  40 | objective = 0.868782 | patience = 0/50
+Iteration  50 | objective = 0.896151 | patience = 0/50
+Iteration  60 | objective = 0.925179 | patience = 0/50
+Iteration  70 | objective = 0.940491 | patience = 1/50
+Iteration  80 | objective = 0.956541 | patience = 1/50
+Iteration  90 | objective = 0.965906 | patience = 0/50
+Iteration 100 | objective = 0.975753 | patience = 1/50
+Iteration 110 | objective = 0.980947 | patience = 0/50
+Iteration 120 | objective = 0.985866 | patience = 0/50
+Iteration 130 | objective = 0.988001 | patience = 0/50
+Iteration 140 | objective = 0.989589 | patience = 3/50
+Iteration 150 | objective = 0.990989 | patience = 6/50
+Iteration 160 | objective = 0.992020 | patience = 8/50
+Iteration 170 | objective = 0.992656 | patience = 0/50
+Iteration 180 | objective = 0.993228 | patience = 10/50
+Iteration 190 | objective = 0.993971 | patience = 5/50
+Iteration 200 | objective = 0.994377 | patience = 15/50
+Iteration 210 | objective = 0.994904 | patience = 1/50
+Iteration 220 | objective = 0.995193 | patience = 11/50
+Iteration 230 | objective = 0.993328 | patience = 21/50
+Iteration 240 | objective = 0.990640 | patience = 31/50
+Iteration 250 | objective = 0.992859 | patience = 41/50
+Early stopping at iteration 260
+Saved 20 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 01 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (114, 3)
+Beta shape: (66, 3)
+Total parameters: 540
+Initial objective = 0.582323
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.649150 | patience = 0/50
+Iteration  10 | objective = 0.897810 | patience = 0/50
+Iteration  20 | objective = 0.936788 | patience = 0/50
+Iteration  30 | objective = 0.954034 | patience = 2/50
+Iteration  40 | objective = 0.963732 | patience = 2/50
+Iteration  50 | objective = 0.971841 | patience = 3/50
+Iteration  60 | objective = 0.978727 | patience = 4/50
+Iteration  70 | objective = 0.981654 | patience = 1/50
+Iteration  80 | objective = 0.984818 | patience = 7/50
+Iteration  90 | objective = 0.987568 | patience = 0/50
+Iteration 100 | objective = 0.989528 | patience = 4/50
+Iteration 110 | objective = 0.990602 | patience = 8/50
+Iteration 120 | objective = 0.992030 | patience = 7/50
+Iteration 130 | objective = 0.992487 | patience = 2/50
+Iteration 140 | objective = 0.993293 | patience = 0/50
+Iteration 150 | objective = 0.994167 | patience = 10/50
+Iteration 160 | objective = 0.994312 | patience = 5/50
+Iteration 170 | objective = 0.994952 | patience = 15/50
+Iteration 180 | objective = 0.995382 | patience = 1/50
+Iteration 190 | objective = 0.995724 | patience = 11/50
+Iteration 200 | objective = 0.995866 | patience = 21/50
+Iteration 210 | objective = 0.996085 | patience = 31/50
+Iteration 220 | objective = 0.996604 | patience = 7/50
+Iteration 230 | objective = 0.997091 | patience = 17/50
+Iteration 240 | objective = 0.996723 | patience = 27/50
+Iteration 250 | objective = 0.997407 | patience = 37/50
+Iteration 260 | objective = 0.997142 | patience = 47/50
+Early stopping at iteration 264
+Saved 01 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 02 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (194, 3)
+Beta shape: (66, 3)
+Total parameters: 780
+Initial objective = 0.563674
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.558992 | patience = 1/50
+Iteration  10 | objective = 0.789801 | patience = 0/50
+Iteration  20 | objective = 0.865444 | patience = 0/50
+Iteration  30 | objective = 0.920766 | patience = 0/50
+Iteration  40 | objective = 0.944134 | patience = 1/50
+Iteration  50 | objective = 0.956707 | patience = 0/50
+Iteration  60 | objective = 0.964282 | patience = 0/50
+Iteration  70 | objective = 0.972314 | patience = 1/50
+Iteration  80 | objective = 0.978124 | patience = 1/50
+Iteration  90 | objective = 0.982665 | patience = 2/50
+Iteration 100 | objective = 0.986231 | patience = 1/50
+Iteration 110 | objective = 0.988346 | patience = 4/50
+Iteration 120 | objective = 0.991018 | patience = 0/50
+Iteration 130 | objective = 0.991508 | patience = 10/50
+Iteration 140 | objective = 0.992119 | patience = 4/50
+Iteration 150 | objective = 0.993344 | patience = 2/50
+Iteration 160 | objective = 0.993609 | patience = 12/50
+Iteration 170 | objective = 0.994560 | patience = 1/50
+Iteration 180 | objective = 0.995078 | patience = 11/50
+Iteration 190 | objective = 0.995447 | patience = 21/50
+Iteration 200 | objective = 0.995853 | patience = 6/50
+Iteration 210 | objective = 0.996130 | patience = 16/50
+Iteration 220 | objective = 0.996137 | patience = 26/50
+Iteration 230 | objective = 0.996637 | patience = 1/50
+Iteration 240 | objective = 0.996559 | patience = 11/50
+Iteration 250 | objective = 0.996587 | patience = 21/50
+Iteration 260 | objective = 0.996563 | patience = 31/50
+Iteration 270 | objective = 0.997080 | patience = 41/50
+Early stopping at iteration 280
+Saved 02 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 03 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (132, 3)
+Beta shape: (66, 3)
+Total parameters: 594
+Initial objective = 0.575620
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.622466 | patience = 0/50
+Iteration  10 | objective = 0.800605 | patience = 1/50
+Iteration  20 | objective = 0.850496 | patience = 0/50
+Iteration  30 | objective = 0.891732 | patience = 0/50
+Iteration  40 | objective = 0.918141 | patience = 0/50
+Iteration  50 | objective = 0.936518 | patience = 0/50
+Iteration  60 | objective = 0.950381 | patience = 0/50
+Iteration  70 | objective = 0.960572 | patience = 0/50
+Iteration  80 | objective = 0.965592 | patience = 3/50
+Iteration  90 | objective = 0.971320 | patience = 1/50
+Iteration 100 | objective = 0.974550 | patience = 1/50
+Iteration 110 | objective = 0.978179 | patience = 2/50
+Iteration 120 | objective = 0.981162 | patience = 4/50
+Iteration 130 | objective = 0.985044 | patience = 1/50
+Iteration 140 | objective = 0.986841 | patience = 3/50
+Iteration 150 | objective = 0.988932 | patience = 8/50
+Iteration 160 | objective = 0.990592 | patience = 2/50
+Iteration 170 | objective = 0.992062 | patience = 6/50
+Iteration 180 | objective = 0.993046 | patience = 8/50
+Iteration 190 | objective = 0.993874 | patience = 4/50
+Iteration 200 | objective = 0.994366 | patience = 14/50
+Iteration 210 | objective = 0.995032 | patience = 8/50
+Iteration 220 | objective = 0.995379 | patience = 18/50
+Iteration 230 | objective = 0.995551 | patience = 28/50
+Iteration 240 | objective = 0.995859 | patience = 9/50
+Iteration 250 | objective = 0.996049 | patience = 19/50
+Iteration 260 | objective = 0.995913 | patience = 29/50
+Iteration 270 | objective = 0.996511 | patience = 39/50
+Iteration 280 | objective = 0.996443 | patience = 2/50
+Iteration 290 | objective = 0.996910 | patience = 12/50
+Saved 03 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 04 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (232, 3)
+Beta shape: (66, 3)
+Total parameters: 894
+Initial objective = 0.576023
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.616113 | patience = 0/50
+Iteration  10 | objective = 0.874732 | patience = 0/50
+Iteration  20 | objective = 0.931942 | patience = 0/50
+Iteration  30 | objective = 0.951397 | patience = 0/50
+Iteration  40 | objective = 0.967908 | patience = 0/50
+Iteration  50 | objective = 0.976672 | patience = 1/50
+Iteration  60 | objective = 0.981483 | patience = 2/50
+Iteration  70 | objective = 0.985616 | patience = 2/50
+Iteration  80 | objective = 0.988817 | patience = 1/50
+Iteration  90 | objective = 0.990392 | patience = 6/50
+Iteration 100 | objective = 0.992848 | patience = 1/50
+Iteration 110 | objective = 0.993738 | patience = 0/50
+Iteration 120 | objective = 0.994500 | patience = 10/50
+Iteration 130 | objective = 0.994468 | patience = 7/50
+Iteration 140 | objective = 0.995941 | patience = 0/50
+Iteration 150 | objective = 0.996411 | patience = 10/50
+Iteration 160 | objective = 0.996551 | patience = 20/50
+Iteration 170 | objective = 0.997154 | patience = 3/50
+Iteration 180 | objective = 0.997127 | patience = 13/50
+Iteration 190 | objective = 0.996898 | patience = 23/50
+Iteration 200 | objective = 0.997258 | patience = 33/50
+Iteration 210 | objective = 0.996557 | patience = 43/50
+Early stopping at iteration 218
+Saved 04 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 05 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (204, 3)
+Beta shape: (66, 3)
+Total parameters: 810
+Initial objective = 0.564918
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.592701 | patience = 0/50
+Iteration  10 | objective = 0.856169 | patience = 0/50
+Iteration  20 | objective = 0.923961 | patience = 1/50
+Iteration  30 | objective = 0.951556 | patience = 0/50
+Iteration  40 | objective = 0.968533 | patience = 0/50
+Iteration  50 | objective = 0.975282 | patience = 0/50
+Iteration  60 | objective = 0.979827 | patience = 2/50
+Iteration  70 | objective = 0.983919 | patience = 0/50
+Iteration  80 | objective = 0.986814 | patience = 1/50
+Iteration  90 | objective = 0.988550 | patience = 2/50
+Iteration 100 | objective = 0.990619 | patience = 5/50
+Iteration 110 | objective = 0.992083 | patience = 2/50
+Iteration 120 | objective = 0.993310 | patience = 4/50
+Iteration 130 | objective = 0.994253 | patience = 1/50
+Iteration 140 | objective = 0.995025 | patience = 11/50
+Iteration 150 | objective = 0.995919 | patience = 8/50
+Iteration 160 | objective = 0.996485 | patience = 5/50
+Iteration 170 | objective = 0.997116 | patience = 15/50
+Iteration 180 | objective = 0.997526 | patience = 5/50
+Iteration 190 | objective = 0.997709 | patience = 15/50
+Iteration 200 | objective = 0.997956 | patience = 25/50
+Iteration 210 | objective = 0.997469 | patience = 35/50
+Iteration 220 | objective = 0.997866 | patience = 45/50
+Early stopping at iteration 226
+Saved 05 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 06 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (132, 3)
+Beta shape: (66, 3)
+Total parameters: 594
+Initial objective = 0.570330
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.594975 | patience = 0/50
+Iteration  10 | objective = 0.849835 | patience = 0/50
+Iteration  20 | objective = 0.911473 | patience = 0/50
+Iteration  30 | objective = 0.936409 | patience = 0/50
+Iteration  40 | objective = 0.958728 | patience = 0/50
+Iteration  50 | objective = 0.971534 | patience = 0/50
+Iteration  60 | objective = 0.977529 | patience = 1/50
+Iteration  70 | objective = 0.980531 | patience = 4/50
+Iteration  80 | objective = 0.985205 | patience = 1/50
+Iteration  90 | objective = 0.986516 | patience = 9/50
+Iteration 100 | objective = 0.989417 | patience = 7/50
+Iteration 110 | objective = 0.991868 | patience = 4/50
+Iteration 120 | objective = 0.993441 | patience = 7/50
+Iteration 130 | objective = 0.994647 | patience = 0/50
+Iteration 140 | objective = 0.995437 | patience = 10/50
+Iteration 150 | objective = 0.996324 | patience = 8/50
+Iteration 160 | objective = 0.996793 | patience = 4/50
+Iteration 170 | objective = 0.997477 | patience = 14/50
+Iteration 180 | objective = 0.997817 | patience = 24/50
+Iteration 190 | objective = 0.998076 | patience = 5/50
+Iteration 200 | objective = 0.998295 | patience = 15/50
+Iteration 210 | objective = 0.998282 | patience = 25/50
+Iteration 220 | objective = 0.998560 | patience = 35/50
+Iteration 230 | objective = 0.998526 | patience = 45/50
+Early stopping at iteration 236
+Saved 06 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 07 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (288, 3)
+Beta shape: (66, 3)
+Total parameters: 1062
+Initial objective = 0.557263
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.591090 | patience = 0/50
+Iteration  10 | objective = 0.865833 | patience = 0/50
+Iteration  20 | objective = 0.933030 | patience = 0/50
+Iteration  30 | objective = 0.955836 | patience = 0/50
+Iteration  40 | objective = 0.968311 | patience = 0/50
+Iteration  50 | objective = 0.976143 | patience = 2/50
+Iteration  60 | objective = 0.980242 | patience = 3/50
+Iteration  70 | objective = 0.983365 | patience = 0/50
+Iteration  80 | objective = 0.985457 | patience = 5/50
+Iteration  90 | objective = 0.987510 | patience = 2/50
+Iteration 100 | objective = 0.989552 | patience = 0/50
+Iteration 110 | objective = 0.991399 | patience = 4/50
+Iteration 120 | objective = 0.991717 | patience = 3/50
+Iteration 130 | objective = 0.993600 | patience = 7/50
+Iteration 140 | objective = 0.994645 | patience = 6/50
+Iteration 150 | objective = 0.995705 | patience = 2/50
+Iteration 160 | objective = 0.996348 | patience = 12/50
+Iteration 170 | objective = 0.997126 | patience = 9/50
+Iteration 180 | objective = 0.997541 | patience = 1/50
+Iteration 190 | objective = 0.996998 | patience = 11/50
+Iteration 200 | objective = 0.998079 | patience = 21/50
+Iteration 210 | objective = 0.998413 | patience = 31/50
+Iteration 220 | objective = 0.998439 | patience = 41/50
+Iteration 230 | objective = 0.998621 | patience = 5/50
+Iteration 240 | objective = 0.998832 | patience = 15/50
+Iteration 250 | objective = 0.998859 | patience = 25/50
+Iteration 260 | objective = 0.998676 | patience = 35/50
+Iteration 270 | objective = 0.997505 | patience = 45/50
+Early stopping at iteration 276
+Saved 07 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 08 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=15
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (105, 3)
+Beta shape: (66, 3)
+Total parameters: 513
+Initial objective = 0.821850
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.816715 | patience = 1/50
+Iteration  10 | objective = 0.905699 | patience = 0/50
+Iteration  20 | objective = 0.938433 | patience = 0/50
+Iteration  30 | objective = 0.953363 | patience = 0/50
+Iteration  40 | objective = 0.964029 | patience = 0/50
+Iteration  50 | objective = 0.970575 | patience = 0/50
+Iteration  60 | objective = 0.973822 | patience = 4/50
+Iteration  70 | objective = 0.977623 | patience = 1/50
+Iteration  80 | objective = 0.980675 | patience = 3/50
+Iteration  90 | objective = 0.982888 | patience = 5/50
+Iteration 100 | objective = 0.986094 | patience = 2/50
+Iteration 110 | objective = 0.988091 | patience = 0/50
+Iteration 120 | objective = 0.989751 | patience = 3/50
+Iteration 130 | objective = 0.990527 | patience = 5/50
+Iteration 140 | objective = 0.991467 | patience = 0/50
+Iteration 150 | objective = 0.992217 | patience = 10/50
+Iteration 160 | objective = 0.992347 | patience = 3/50
+Iteration 170 | objective = 0.993436 | patience = 13/50
+Iteration 180 | objective = 0.994010 | patience = 8/50
+Iteration 190 | objective = 0.994282 | patience = 18/50
+Iteration 200 | objective = 0.994667 | patience = 0/50
+Iteration 210 | objective = 0.994971 | patience = 10/50
+Iteration 220 | objective = 0.995736 | patience = 1/50
+Iteration 230 | objective = 0.995775 | patience = 11/50
+Iteration 240 | objective = 0.996249 | patience = 21/50
+Iteration 250 | objective = 0.996635 | patience = 31/50
+Iteration 260 | objective = 0.996762 | patience = 9/50
+Iteration 270 | objective = 0.997059 | patience = 19/50
+Iteration 280 | objective = 0.997228 | patience = 29/50
+Iteration 290 | objective = 0.992068 | patience = 39/50
+Saved 08 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 09 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (236, 3)
+Beta shape: (66, 3)
+Total parameters: 906
+Initial objective = 0.563964
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.555916 | patience = 1/50
+Iteration  10 | objective = 0.800689 | patience = 0/50
+Iteration  20 | objective = 0.884535 | patience = 0/50
+Iteration  30 | objective = 0.919236 | patience = 0/50
+Iteration  40 | objective = 0.946284 | patience = 0/50
+Iteration  50 | objective = 0.962918 | patience = 0/50
+Iteration  60 | objective = 0.973855 | patience = 3/50
+Iteration  70 | objective = 0.982327 | patience = 2/50
+Iteration  80 | objective = 0.985690 | patience = 1/50
+Iteration  90 | objective = 0.987885 | patience = 1/50
+Iteration 100 | objective = 0.989982 | patience = 3/50
+Iteration 110 | objective = 0.991471 | patience = 8/50
+Iteration 120 | objective = 0.992237 | patience = 8/50
+Iteration 130 | objective = 0.992761 | patience = 3/50
+Iteration 140 | objective = 0.993885 | patience = 13/50
+Iteration 150 | objective = 0.994820 | patience = 8/50
+Iteration 160 | objective = 0.995453 | patience = 3/50
+Iteration 170 | objective = 0.995669 | patience = 13/50
+Iteration 180 | objective = 0.996169 | patience = 23/50
+Iteration 190 | objective = 0.996534 | patience = 1/50
+Iteration 200 | objective = 0.996835 | patience = 11/50
+Iteration 210 | objective = 0.997157 | patience = 21/50
+Iteration 220 | objective = 0.997123 | patience = 31/50
+Iteration 230 | objective = 0.997545 | patience = 2/50
+Iteration 240 | objective = 0.997376 | patience = 12/50
+Iteration 250 | objective = 0.996840 | patience = 22/50
+Iteration 260 | objective = 0.997312 | patience = 32/50
+Iteration 270 | objective = 0.997940 | patience = 42/50
+Early stopping at iteration 279
+Saved 09 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 10 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (288, 3)
+Beta shape: (66, 3)
+Total parameters: 1062
+Initial objective = 0.576179
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.600583 | patience = 0/50
+Iteration  10 | objective = 0.860616 | patience = 0/50
+Iteration  20 | objective = 0.912773 | patience = 0/50
+Iteration  30 | objective = 0.938494 | patience = 0/50
+Iteration  40 | objective = 0.955012 | patience = 0/50
+Iteration  50 | objective = 0.967326 | patience = 0/50
+Iteration  60 | objective = 0.974480 | patience = 3/50
+Iteration  70 | objective = 0.978723 | patience = 0/50
+Iteration  80 | objective = 0.983329 | patience = 2/50
+Iteration  90 | objective = 0.986442 | patience = 2/50
+Iteration 100 | objective = 0.989192 | patience = 1/50
+Iteration 110 | objective = 0.991270 | patience = 3/50
+Iteration 120 | objective = 0.992241 | patience = 9/50
+Iteration 130 | objective = 0.993527 | patience = 8/50
+Iteration 140 | objective = 0.994771 | patience = 8/50
+Iteration 150 | objective = 0.995510 | patience = 8/50
+Iteration 160 | objective = 0.996241 | patience = 1/50
+Iteration 170 | objective = 0.996544 | patience = 11/50
+Iteration 180 | objective = 0.996873 | patience = 21/50
+Iteration 190 | objective = 0.997242 | patience = 1/50
+Iteration 200 | objective = 0.997603 | patience = 11/50
+Iteration 210 | objective = 0.997768 | patience = 21/50
+Iteration 220 | objective = 0.998139 | patience = 31/50
+Iteration 230 | objective = 0.998051 | patience = 41/50
+Early stopping at iteration 240
+Saved 10 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 01 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (358, 3)
+Beta shape: (66, 3)
+Total parameters: 1272
+Initial objective = 0.570867
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.629690 | patience = 0/50
+Iteration  10 | objective = 0.901584 | patience = 0/50
+Iteration  20 | objective = 0.954979 | patience = 0/50
+Iteration  30 | objective = 0.976192 | patience = 1/50
+Iteration  40 | objective = 0.983635 | patience = 0/50
+Iteration  50 | objective = 0.989240 | patience = 1/50
+Iteration  60 | objective = 0.991781 | patience = 3/50
+Iteration  70 | objective = 0.993573 | patience = 7/50
+Iteration  80 | objective = 0.994994 | patience = 9/50
+Iteration  90 | objective = 0.996040 | patience = 7/50
+Iteration 100 | objective = 0.996624 | patience = 8/50
+Iteration 110 | objective = 0.997277 | patience = 1/50
+Iteration 120 | objective = 0.997601 | patience = 11/50
+Iteration 130 | objective = 0.997921 | patience = 21/50
+Iteration 140 | objective = 0.998137 | patience = 31/50
+Iteration 150 | objective = 0.998463 | patience = 8/50
+Iteration 160 | objective = 0.998517 | patience = 18/50
+Iteration 170 | objective = 0.998789 | patience = 28/50
+Iteration 180 | objective = 0.998803 | patience = 38/50
+Iteration 190 | objective = 0.998857 | patience = 48/50
+Early stopping at iteration 193
+Saved 01 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 02 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (1168, 3)
+Beta shape: (66, 3)
+Total parameters: 3702
+Initial objective = 0.939288
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.938152 | patience = 1/50
+Iteration  10 | objective = 0.983717 | patience = 0/50
+Iteration  20 | objective = 0.993525 | patience = 1/50
+Iteration  30 | objective = 0.995039 | patience = 2/50
+Iteration  40 | objective = 0.997474 | patience = 5/50
+Iteration  50 | objective = 0.998211 | patience = 7/50
+Iteration  60 | objective = 0.998557 | patience = 17/50
+Iteration  70 | objective = 0.999027 | patience = 6/50
+Iteration  80 | objective = 0.999192 | patience = 16/50
+Iteration  90 | objective = 0.999436 | patience = 26/50
+Iteration 100 | objective = 0.999504 | patience = 36/50
+Iteration 110 | objective = 0.999595 | patience = 46/50
+Early stopping at iteration 115
+Saved 02 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 03 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (878, 3)
+Beta shape: (66, 3)
+Total parameters: 2832
+Initial objective = 0.588048
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.654075 | patience = 0/50
+Iteration  10 | objective = 0.936948 | patience = 0/50
+Iteration  20 | objective = 0.963532 | patience = 0/50
+Iteration  30 | objective = 0.975765 | patience = 0/50
+Iteration  40 | objective = 0.982876 | patience = 3/50
+Iteration  50 | objective = 0.988559 | patience = 0/50
+Iteration  60 | objective = 0.991953 | patience = 3/50
+Iteration  70 | objective = 0.993904 | patience = 1/50
+Iteration  80 | objective = 0.995306 | patience = 2/50
+Iteration  90 | objective = 0.996108 | patience = 1/50
+Iteration 100 | objective = 0.996933 | patience = 11/50
+Iteration 110 | objective = 0.997383 | patience = 8/50
+Iteration 120 | objective = 0.997902 | patience = 18/50
+Iteration 130 | objective = 0.998283 | patience = 3/50
+Iteration 140 | objective = 0.998574 | patience = 13/50
+Iteration 150 | objective = 0.998709 | patience = 23/50
+Iteration 160 | objective = 0.998890 | patience = 33/50
+Iteration 170 | objective = 0.999069 | patience = 43/50
+Early stopping at iteration 178
+Saved 03 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 04 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (440, 3)
+Beta shape: (66, 3)
+Total parameters: 1518
+Initial objective = 0.827275
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.826416 | patience = 1/50
+Iteration  10 | objective = 0.953949 | patience = 0/50
+Iteration  20 | objective = 0.982597 | patience = 1/50
+Iteration  30 | objective = 0.991085 | patience = 1/50
+Iteration  40 | objective = 0.994460 | patience = 0/50
+Iteration  50 | objective = 0.996115 | patience = 5/50
+Iteration  60 | objective = 0.997256 | patience = 4/50
+Iteration  70 | objective = 0.997794 | patience = 0/50
+Iteration  80 | objective = 0.998332 | patience = 10/50
+Iteration  90 | objective = 0.998616 | patience = 20/50
+Iteration 100 | objective = 0.998853 | patience = 4/50
+Iteration 110 | objective = 0.999035 | patience = 14/50
+Iteration 120 | objective = 0.999205 | patience = 24/50
+Iteration 130 | objective = 0.999301 | patience = 34/50
+Iteration 140 | objective = 0.999385 | patience = 44/50
+Early stopping at iteration 147
+Saved 04 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 05 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=15
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (409, 3)
+Beta shape: (66, 3)
+Total parameters: 1425
+Initial objective = 0.576733
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.560289 | patience = 1/50
+Iteration  10 | objective = 0.790103 | patience = 0/50
+Iteration  20 | objective = 0.859379 | patience = 0/50
+Iteration  30 | objective = 0.916454 | patience = 1/50
+Iteration  40 | objective = 0.943603 | patience = 1/50
+Iteration  50 | objective = 0.959630 | patience = 1/50
+Iteration  60 | objective = 0.972781 | patience = 0/50
+Iteration  70 | objective = 0.981941 | patience = 1/50
+Iteration  80 | objective = 0.988048 | patience = 0/50
+Iteration  90 | objective = 0.992677 | patience = 2/50
+Iteration 100 | objective = 0.995013 | patience = 4/50
+Iteration 110 | objective = 0.996449 | patience = 0/50
+Iteration 120 | objective = 0.997313 | patience = 10/50
+Iteration 130 | objective = 0.997983 | patience = 9/50
+Iteration 140 | objective = 0.998311 | patience = 19/50
+Iteration 150 | objective = 0.998582 | patience = 1/50
+Iteration 160 | objective = 0.998762 | patience = 11/50
+Iteration 170 | objective = 0.998842 | patience = 21/50
+Iteration 180 | objective = 0.998932 | patience = 31/50
+Iteration 190 | objective = 0.998983 | patience = 41/50
+Early stopping at iteration 200
+Saved 05 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 06 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (408, 3)
+Beta shape: (66, 3)
+Total parameters: 1422
+Initial objective = 0.821244
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.836446 | patience = 0/50
+Iteration  10 | objective = 0.954062 | patience = 0/50
+Iteration  20 | objective = 0.967751 | patience = 2/50
+Iteration  30 | objective = 0.980121 | patience = 0/50
+Iteration  40 | objective = 0.986738 | patience = 0/50
+Iteration  50 | objective = 0.990077 | patience = 2/50
+Iteration  60 | objective = 0.992083 | patience = 0/50
+Iteration  70 | objective = 0.993637 | patience = 4/50
+Iteration  80 | objective = 0.994684 | patience = 6/50
+Iteration  90 | objective = 0.995593 | patience = 3/50
+Iteration 100 | objective = 0.996318 | patience = 0/50
+Iteration 110 | objective = 0.996982 | patience = 10/50
+Iteration 120 | objective = 0.997345 | patience = 0/50
+Iteration 130 | objective = 0.997643 | patience = 10/50
+Iteration 140 | objective = 0.998004 | patience = 20/50
+Iteration 150 | objective = 0.998233 | patience = 30/50
+Iteration 160 | objective = 0.998408 | patience = 1/50
+Iteration 170 | objective = 0.998608 | patience = 11/50
+Iteration 180 | objective = 0.998706 | patience = 21/50
+Iteration 190 | objective = 0.998795 | patience = 31/50
+Iteration 200 | objective = 0.998922 | patience = 41/50
+Early stopping at iteration 210
+Saved 06 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 07 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (282, 3)
+Beta shape: (66, 3)
+Total parameters: 1044
+Initial objective = 0.563153
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.578335 | patience = 0/50
+Iteration  10 | objective = 0.826908 | patience = 0/50
+Iteration  20 | objective = 0.912956 | patience = 1/50
+Iteration  30 | objective = 0.943935 | patience = 0/50
+Iteration  40 | objective = 0.962515 | patience = 0/50
+Iteration  50 | objective = 0.972319 | patience = 2/50
+Iteration  60 | objective = 0.979764 | patience = 0/50
+Iteration  70 | objective = 0.983198 | patience = 4/50
+Iteration  80 | objective = 0.986839 | patience = 0/50
+Iteration  90 | objective = 0.989859 | patience = 1/50
+Iteration 100 | objective = 0.991127 | patience = 3/50
+Iteration 110 | objective = 0.992739 | patience = 6/50
+Iteration 120 | objective = 0.993816 | patience = 8/50
+Iteration 130 | objective = 0.994672 | patience = 6/50
+Iteration 140 | objective = 0.995410 | patience = 0/50
+Iteration 150 | objective = 0.995550 | patience = 10/50
+Iteration 160 | objective = 0.996088 | patience = 20/50
+Iteration 170 | objective = 0.996597 | patience = 0/50
+Iteration 180 | objective = 0.996884 | patience = 10/50
+Iteration 190 | objective = 0.997140 | patience = 20/50
+Iteration 200 | objective = 0.996889 | patience = 30/50
+Iteration 210 | objective = 0.997585 | patience = 1/50
+Iteration 220 | objective = 0.997412 | patience = 11/50
+Iteration 230 | objective = 0.997206 | patience = 21/50
+Iteration 240 | objective = 0.997632 | patience = 31/50
+Iteration 250 | objective = 0.997213 | patience = 41/50
+Early stopping at iteration 260
+Saved 07 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 08 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (706, 3)
+Beta shape: (66, 3)
+Total parameters: 2316
+Initial objective = 0.555692
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.608827 | patience = 0/50
+Iteration  10 | objective = 0.941223 | patience = 0/50
+Iteration  20 | objective = 0.980016 | patience = 0/50
+Iteration  30 | objective = 0.986687 | patience = 1/50
+Iteration  40 | objective = 0.991538 | patience = 1/50
+Iteration  50 | objective = 0.994451 | patience = 3/50
+Iteration  60 | objective = 0.996006 | patience = 0/50
+Iteration  70 | objective = 0.997008 | patience = 0/50
+Iteration  80 | objective = 0.997621 | patience = 10/50
+Iteration  90 | objective = 0.998132 | patience = 2/50
+Iteration 100 | objective = 0.998494 | patience = 12/50
+Iteration 110 | objective = 0.998653 | patience = 22/50
+Iteration 120 | objective = 0.998781 | patience = 32/50
+Iteration 130 | objective = 0.999016 | patience = 42/50
+Iteration 140 | objective = 0.999275 | patience = 6/50
+Iteration 150 | objective = 0.999136 | patience = 16/50
+Iteration 160 | objective = 0.999326 | patience = 26/50
+Iteration 170 | objective = 0.999529 | patience = 36/50
+Iteration 180 | objective = 0.999547 | patience = 46/50
+Early stopping at iteration 185
+Saved 08 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 09 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (1898, 3)
+Beta shape: (66, 3)
+Total parameters: 5892
+Initial objective = 0.576993
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.640144 | patience = 0/50
+Iteration  10 | objective = 0.932716 | patience = 0/50
+Iteration  20 | objective = 0.968889 | patience = 0/50
+Iteration  30 | objective = 0.979302 | patience = 0/50
+Iteration  40 | objective = 0.988179 | patience = 0/50
+Iteration  50 | objective = 0.992716 | patience = 1/50
+Iteration  60 | objective = 0.995193 | patience = 1/50
+Iteration  70 | objective = 0.996507 | patience = 4/50
+Iteration  80 | objective = 0.997435 | patience = 4/50
+Iteration  90 | objective = 0.997916 | patience = 14/50
+Iteration 100 | objective = 0.998384 | patience = 5/50
+Iteration 110 | objective = 0.998440 | patience = 15/50
+Iteration 120 | objective = 0.998946 | patience = 25/50
+Iteration 130 | objective = 0.999154 | patience = 35/50
+Iteration 140 | objective = 0.999282 | patience = 8/50
+Iteration 150 | objective = 0.999427 | patience = 18/50
+Iteration 160 | objective = 0.999392 | patience = 28/50
+Iteration 170 | objective = 0.999587 | patience = 38/50
+Iteration 180 | objective = 0.999585 | patience = 48/50
+Early stopping at iteration 183
+Saved 09 to results/poisson_fair_max_p3_xy.csv
+============================================================
+Running 10 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_max
+============================================================
+Gamma shape: (1012, 3)
+Beta shape: (66, 3)
+Total parameters: 3234
+Initial objective = 0.840243
+Runtype = aon_xy | Loss = fair_max
+Iteration   0 | objective = 0.855088 | patience = 0/50
+Iteration  10 | objective = 0.972298 | patience = 0/50
+Iteration  20 | objective = 0.981335 | patience = 0/50
+Iteration  30 | objective = 0.988465 | patience = 0/50
+Iteration  40 | objective = 0.991753 | patience = 4/50
+Iteration  50 | objective = 0.993320 | patience = 0/50
+Iteration  60 | objective = 0.994897 | patience = 3/50
+Iteration  70 | objective = 0.996061 | patience = 4/50
+Iteration  80 | objective = 0.996692 | patience = 4/50
+Iteration  90 | objective = 0.997128 | patience = 14/50
+Iteration 100 | objective = 0.997689 | patience = 4/50
+Iteration 110 | objective = 0.998047 | patience = 14/50
+Iteration 120 | objective = 0.998290 | patience = 24/50
+Iteration 130 | objective = 0.998554 | patience = 34/50
+Iteration 140 | objective = 0.998803 | patience = 7/50
+Iteration 150 | objective = 0.998749 | patience = 17/50
+Iteration 160 | objective = 0.998903 | patience = 27/50
+Iteration 170 | objective = 0.998988 | patience = 37/50
+Iteration 180 | objective = 0.998983 | patience = 47/50
+Early stopping at iteration 184
+Saved 10 to results/poisson_fair_max_p3_xy.csv
+All experiments completed!

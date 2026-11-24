@@ -22,9 +22,9 @@ def parse_args():
     ap.add_argument("--output",type=str,required=True)
 
     # QAOA circuit configuration
-    ap.add_argument("--runtype", type=str, choices=["aon", "mc", "standard_aon", "standard_mc"], default="aon")
+    ap.add_argument("--runtype", type=str, choices=["aon", "mc", "standard_aon", "standard_mc","aon_xy"], default="aon")
     ap.add_argument("--loss_type", type=str, choices=["max", "min", "fair_max", "fair_min"], default="max")
-    ap.add_argument("--mixer_graph", type=str, choices=["complete", "connected"], default="complete")
+    ap.add_argument("--mixer_graph", type=str, choices=["complete", "connected","mst"], default="complete")
 
     # Optimization parameters
     ap.add_argument("--num_layers", type=int, default=3)
@@ -52,7 +52,10 @@ def U_B_standard(beta, edge_list):
         qml.S(wires=u)
         qml.SingleExcitationMinus(-2 * beta, wires=[u, v])
         qml.adjoint(qml.S)(wires=u)
-
+def U_B_XY(beta,edge_list):
+    for edge_idx, (u,v) in enumerate(edge_list):
+        theta = beta[edge_idx]
+        qml.IsingXY(-2*theta,wires=[u,v])
 
 def U_C_MC(gamma,edge_list):
     edge_idx = 0
@@ -171,6 +174,8 @@ def run_qaoa(
     cost_terms = qaoa_aux.build_cost_terms(hyperedge_list,weights)
     if mixer_graph=="complete": 
         mixer_edge_list = qaoa_aux.complete_graph_mixer(n)
+    elif mixer_graph=="mst":
+        mixer_edge_list = qaoa_aux.mst_mixer(hyperedge_list,n)
     else:
         mixer_edge_list = qaoa_aux.connected_clique_expansion(hyperedge_list,n)
 
@@ -194,6 +199,20 @@ def run_qaoa(
         for layer in range(num_layers):
             U_C_AoN(gammas[:, layer],cost_terms)
             U_B(betas[:, layer],mixer_edge_list)
+
+        observables = []
+
+        for _, wires, _ in cost_terms:
+            z_term = qml.prod(*[qml.PauliZ(wire)for wire in wires])
+            observables.append(qml.expval(z_term))
+        return observables
+
+    @qml.qnode(dev, diff_method="adjoint",device_vjp=True)
+    def aon_xy(gammas,betas):
+        qml.StatePrep(initial_state,wires=range(n_wires))
+        for layer in range(num_layers):
+            U_C_AoN(gammas[:, layer],cost_terms)
+            U_B_XY(betas[:, layer],mixer_edge_list)
 
         observables = []
 
@@ -254,6 +273,10 @@ def run_qaoa(
 
     if runtype == "aon":
         circuit = aon_circuit
+        n_gamma = len(cost_terms)
+        single_beta = False
+    elif runtype == "aon_xy":
+        circuit = aon_xy
         n_gamma = len(cost_terms)
         single_beta = False
     

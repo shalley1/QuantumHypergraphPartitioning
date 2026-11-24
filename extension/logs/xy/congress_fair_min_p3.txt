@@ -1,0 +1,347 @@
+Dataset: congress
+Runtype: aon_xy
+Loss: fair_min
+Mixer: complete
+============================================================
+Running congress-bills_01 | Dataset=congress
+Vertices=2 | Hyperedges=1
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (1, 3)
+Beta shape: (1, 3)
+Total parameters: 6
+Initial objective = 1.000000
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 1.000000 | patience = 1/50
+Iteration  10 | objective = 1.000000 | patience = 11/50
+Iteration  20 | objective = 1.000000 | patience = 21/50
+Iteration  30 | objective = 1.000000 | patience = 31/50
+Iteration  40 | objective = 1.000000 | patience = 41/50
+Early stopping at iteration 50
+Saved congress-bills_01 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_02 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (6, 3)
+Total parameters: 24
+Initial objective = 0.692491
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.673084 | patience = 0/50
+Iteration  10 | objective = 0.223229 | patience = 0/50
+Iteration  20 | objective = 0.051932 | patience = 4/50
+Iteration  30 | objective = 0.011416 | patience = 0/50
+Iteration  40 | objective = 0.007846 | patience = 0/50
+Iteration  50 | objective = 0.003865 | patience = 5/50
+Iteration  60 | objective = 0.000243 | patience = 3/50
+Iteration  70 | objective = 0.000191 | patience = 13/50
+Iteration  80 | objective = 0.000158 | patience = 23/50
+Iteration  90 | objective = 0.000050 | patience = 33/50
+Iteration 100 | objective = 0.000025 | patience = 43/50
+Early stopping at iteration 108
+Saved congress-bills_02 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_03 | Dataset=congress
+Vertices=5 | Hyperedges=3
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (3, 3)
+Beta shape: (10, 3)
+Total parameters: 39
+Initial objective = 0.624939
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.612485 | patience = 0/50
+Iteration  10 | objective = 0.555981 | patience = 0/50
+Iteration  20 | objective = 0.408214 | patience = 0/50
+Iteration  30 | objective = 0.368616 | patience = 0/50
+Iteration  40 | objective = 0.315400 | patience = 0/50
+Iteration  50 | objective = 0.247243 | patience = 0/50
+Iteration  60 | objective = 0.163842 | patience = 0/50
+Iteration  70 | objective = 0.111494 | patience = 0/50
+Iteration  80 | objective = 0.081105 | patience = 0/50
+Iteration  90 | objective = 0.060074 | patience = 0/50
+Iteration 100 | objective = 0.046289 | patience = 0/50
+Iteration 110 | objective = 0.035034 | patience = 1/50
+Iteration 120 | objective = 0.024974 | patience = 0/50
+Iteration 130 | objective = 0.016684 | patience = 0/50
+Iteration 140 | objective = 0.010455 | patience = 0/50
+Iteration 150 | objective = 0.005899 | patience = 3/50
+Iteration 160 | objective = 0.002784 | patience = 2/50
+Iteration 170 | objective = 0.001199 | patience = 7/50
+Iteration 180 | objective = 0.000453 | patience = 9/50
+Iteration 190 | objective = 0.000158 | patience = 19/50
+Iteration 200 | objective = 0.000054 | patience = 4/50
+Iteration 210 | objective = 0.000013 | patience = 14/50
+Iteration 220 | objective = 0.000002 | patience = 24/50
+Iteration 230 | objective = 0.000000 | patience = 34/50
+Iteration 240 | objective = 0.000000 | patience = 44/50
+Early stopping at iteration 247
+Saved congress-bills_03 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_04 | Dataset=congress
+Vertices=10 | Hyperedges=7
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (7, 3)
+Beta shape: (45, 3)
+Total parameters: 156
+Initial objective = 0.605050
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.585385 | patience = 0/50
+Iteration  10 | objective = 0.523060 | patience = 0/50
+Iteration  20 | objective = 0.387788 | patience = 0/50
+Iteration  30 | objective = 0.322951 | patience = 0/50
+Iteration  40 | objective = 0.294354 | patience = 0/50
+Iteration  50 | objective = 0.283587 | patience = 1/50
+Iteration  60 | objective = 0.262881 | patience = 1/50
+Iteration  70 | objective = 0.248996 | patience = 0/50
+Iteration  80 | objective = 0.243164 | patience = 1/50
+Iteration  90 | objective = 0.243414 | patience = 2/50
+Iteration 100 | objective = 0.233782 | patience = 0/50
+Iteration 110 | objective = 0.225503 | patience = 6/50
+Iteration 120 | objective = 0.221887 | patience = 0/50
+Iteration 130 | objective = 0.223781 | patience = 9/50
+Iteration 140 | objective = 0.214009 | patience = 0/50
+Iteration 150 | objective = 0.219502 | patience = 9/50
+Iteration 160 | objective = 0.217153 | patience = 19/50
+Iteration 170 | objective = 0.214369 | patience = 4/50
+Iteration 180 | objective = 0.210428 | patience = 14/50
+Iteration 190 | objective = 0.212781 | patience = 24/50
+Iteration 200 | objective = 0.204042 | patience = 4/50
+Iteration 210 | objective = 0.200952 | patience = 2/50
+Iteration 220 | objective = 0.200214 | patience = 3/50
+Iteration 230 | objective = 0.201239 | patience = 13/50
+Iteration 240 | objective = 0.199296 | patience = 23/50
+Iteration 250 | objective = 0.193839 | patience = 0/50
+Iteration 260 | objective = 0.205061 | patience = 10/50
+Iteration 270 | objective = 0.198888 | patience = 20/50
+Iteration 280 | objective = 0.202884 | patience = 30/50
+Iteration 290 | objective = 0.192630 | patience = 0/50
+Saved congress-bills_04 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_05 | Dataset=congress
+Vertices=9 | Hyperedges=11
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (19, 3)
+Beta shape: (36, 3)
+Total parameters: 165
+Initial objective = 0.875979
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.865539 | patience = 0/50
+Iteration  10 | objective = 0.644321 | patience = 0/50
+Iteration  20 | objective = 0.516565 | patience = 0/50
+Iteration  30 | objective = 0.425397 | patience = 1/50
+Iteration  40 | objective = 0.370395 | patience = 1/50
+Iteration  50 | objective = 0.341376 | patience = 0/50
+Iteration  60 | objective = 0.308678 | patience = 1/50
+Iteration  70 | objective = 0.273985 | patience = 0/50
+Iteration  80 | objective = 0.246190 | patience = 1/50
+Iteration  90 | objective = 0.225228 | patience = 2/50
+Iteration 100 | objective = 0.205205 | patience = 2/50
+Iteration 110 | objective = 0.193541 | patience = 0/50
+Iteration 120 | objective = 0.190509 | patience = 2/50
+Iteration 130 | objective = 0.177759 | patience = 0/50
+Iteration 140 | objective = 0.176318 | patience = 6/50
+Iteration 150 | objective = 0.171804 | patience = 5/50
+Iteration 160 | objective = 0.163947 | patience = 1/50
+Iteration 170 | objective = 0.159744 | patience = 3/50
+Iteration 180 | objective = 0.153359 | patience = 0/50
+Iteration 190 | objective = 0.154122 | patience = 10/50
+Iteration 200 | objective = 0.151160 | patience = 4/50
+Iteration 210 | objective = 0.147379 | patience = 1/50
+Iteration 220 | objective = 0.146062 | patience = 4/50
+Iteration 230 | objective = 0.146211 | patience = 14/50
+Iteration 240 | objective = 0.146080 | patience = 8/50
+Iteration 250 | objective = 0.143127 | patience = 0/50
+Iteration 260 | objective = 0.143049 | patience = 9/50
+Iteration 270 | objective = 0.142721 | patience = 6/50
+Iteration 280 | objective = 0.140770 | patience = 16/50
+Iteration 290 | objective = 0.138018 | patience = 5/50
+Saved congress-bills_05 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_06 | Dataset=congress
+Vertices=14 | Hyperedges=8
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (8, 3)
+Beta shape: (91, 3)
+Total parameters: 297
+Initial objective = 0.592350
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.573456 | patience = 0/50
+Iteration  10 | objective = 0.497359 | patience = 0/50
+Iteration  20 | objective = 0.361786 | patience = 0/50
+Iteration  30 | objective = 0.285766 | patience = 1/50
+Iteration  40 | objective = 0.269964 | patience = 2/50
+Iteration  50 | objective = 0.254634 | patience = 0/50
+Iteration  60 | objective = 0.240854 | patience = 2/50
+Iteration  70 | objective = 0.232172 | patience = 6/50
+Iteration  80 | objective = 0.222721 | patience = 0/50
+Iteration  90 | objective = 0.210933 | patience = 1/50
+Iteration 100 | objective = 0.206871 | patience = 5/50
+Iteration 110 | objective = 0.204693 | patience = 9/50
+Iteration 120 | objective = 0.205709 | patience = 4/50
+Iteration 130 | objective = 0.196684 | patience = 0/50
+Iteration 140 | objective = 0.194645 | patience = 6/50
+Iteration 150 | objective = 0.188988 | patience = 1/50
+Iteration 160 | objective = 0.187599 | patience = 9/50
+Iteration 170 | objective = 0.187131 | patience = 3/50
+Iteration 180 | objective = 0.178981 | patience = 1/50
+Iteration 190 | objective = 0.178118 | patience = 11/50
+Iteration 200 | objective = 0.177036 | patience = 4/50
+Iteration 210 | objective = 0.176844 | patience = 8/50
+Iteration 220 | objective = 0.172760 | patience = 18/50
+Iteration 230 | objective = 0.166733 | patience = 1/50
+Iteration 240 | objective = 0.166947 | patience = 8/50
+Iteration 250 | objective = 0.161389 | patience = 5/50
+Iteration 260 | objective = 0.159155 | patience = 1/50
+Iteration 270 | objective = 0.153821 | patience = 5/50
+Iteration 280 | objective = 0.148652 | patience = 2/50
+Iteration 290 | objective = 0.143440 | patience = 1/50
+Saved congress-bills_06 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_07 | Dataset=congress
+Vertices=18 | Hyperedges=10
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (10, 3)
+Beta shape: (153, 3)
+Total parameters: 489
+Initial objective = 0.586831
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.556305 | patience = 0/50
+Iteration  10 | objective = 0.505462 | patience = 0/50
+Iteration  20 | objective = 0.416492 | patience = 0/50
+Iteration  30 | objective = 0.311934 | patience = 0/50
+Iteration  40 | objective = 0.269128 | patience = 0/50
+Iteration  50 | objective = 0.244363 | patience = 0/50
+Iteration  60 | objective = 0.231306 | patience = 2/50
+Iteration  70 | objective = 0.221398 | patience = 4/50
+Iteration  80 | objective = 0.199219 | patience = 3/50
+Iteration  90 | objective = 0.181436 | patience = 0/50
+Iteration 100 | objective = 0.171330 | patience = 0/50
+Iteration 110 | objective = 0.161789 | patience = 5/50
+Iteration 120 | objective = 0.155077 | patience = 2/50
+Iteration 130 | objective = 0.132180 | patience = 0/50
+Iteration 140 | objective = 0.118077 | patience = 0/50
+Iteration 150 | objective = 0.106488 | patience = 1/50
+Iteration 160 | objective = 0.097535 | patience = 2/50
+Iteration 170 | objective = 0.086856 | patience = 1/50
+Iteration 180 | objective = 0.082083 | patience = 3/50
+Iteration 190 | objective = 0.073961 | patience = 2/50
+Iteration 200 | objective = 0.068966 | patience = 1/50
+Iteration 210 | objective = 0.065382 | patience = 3/50
+Iteration 220 | objective = 0.061561 | patience = 0/50
+Iteration 230 | objective = 0.060482 | patience = 0/50
+Iteration 240 | objective = 0.056280 | patience = 0/50
+Iteration 250 | objective = 0.053289 | patience = 0/50
+Iteration 260 | objective = 0.050808 | patience = 2/50
+Iteration 270 | objective = 0.049520 | patience = 5/50
+Iteration 280 | objective = 0.046686 | patience = 0/50
+Iteration 290 | objective = 0.045724 | patience = 5/50
+Saved congress-bills_07 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_08 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (6, 3)
+Total parameters: 24
+Initial objective = 0.695615
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.676169 | patience = 0/50
+Iteration  10 | objective = 0.215640 | patience = 0/50
+Iteration  20 | objective = 0.046930 | patience = 4/50
+Iteration  30 | objective = 0.013992 | patience = 14/50
+Iteration  40 | objective = 0.006984 | patience = 1/50
+Iteration  50 | objective = 0.003264 | patience = 4/50
+Iteration  60 | objective = 0.000502 | patience = 5/50
+Iteration  70 | objective = 0.000132 | patience = 15/50
+Iteration  80 | objective = 0.000199 | patience = 9/50
+Iteration  90 | objective = 0.000057 | patience = 19/50
+Iteration 100 | objective = 0.000014 | patience = 29/50
+Iteration 110 | objective = 0.000007 | patience = 39/50
+Iteration 120 | objective = 0.000003 | patience = 49/50
+Early stopping at iteration 122
+Saved congress-bills_08 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_09 | Dataset=congress
+Vertices=14 | Hyperedges=11
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (23, 3)
+Beta shape: (91, 3)
+Total parameters: 342
+Initial objective = 0.944980
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.928645 | patience = 0/50
+Iteration  10 | objective = 0.624266 | patience = 0/50
+Iteration  20 | objective = 0.495826 | patience = 0/50
+Iteration  30 | objective = 0.444852 | patience = 2/50
+Iteration  40 | objective = 0.415622 | patience = 2/50
+Iteration  50 | objective = 0.397084 | patience = 4/50
+Iteration  60 | objective = 0.381478 | patience = 0/50
+Iteration  70 | objective = 0.376606 | patience = 4/50
+Iteration  80 | objective = 0.365076 | patience = 2/50
+Iteration  90 | objective = 0.360188 | patience = 1/50
+Iteration 100 | objective = 0.355198 | patience = 3/50
+Iteration 110 | objective = 0.349906 | patience = 2/50
+Iteration 120 | objective = 0.346946 | patience = 6/50
+Iteration 130 | objective = 0.326963 | patience = 0/50
+Iteration 140 | objective = 0.318431 | patience = 2/50
+Iteration 150 | objective = 0.318763 | patience = 6/50
+Iteration 160 | objective = 0.311580 | patience = 1/50
+Iteration 170 | objective = 0.312228 | patience = 6/50
+Iteration 180 | objective = 0.308932 | patience = 16/50
+Iteration 190 | objective = 0.305715 | patience = 2/50
+Iteration 200 | objective = 0.303977 | patience = 9/50
+Iteration 210 | objective = 0.308476 | patience = 19/50
+Iteration 220 | objective = 0.307930 | patience = 4/50
+Iteration 230 | objective = 0.306363 | patience = 14/50
+Iteration 240 | objective = 0.305864 | patience = 24/50
+Iteration 250 | objective = 0.311531 | patience = 34/50
+Iteration 260 | objective = 0.298293 | patience = 44/50
+Iteration 270 | objective = 0.292579 | patience = 6/50
+Iteration 280 | objective = 0.293607 | patience = 16/50
+Iteration 290 | objective = 0.293984 | patience = 2/50
+Saved congress-bills_09 to results/congress_fair_min_p3_xy.csv
+============================================================
+Running congress-bills_10 | Dataset=congress
+Vertices=16 | Hyperedges=16
+Runtype=aon_xy | Loss=fair_min
+============================================================
+Gamma shape: (18, 3)
+Beta shape: (120, 3)
+Total parameters: 414
+Initial objective = 0.830784
+Runtype = aon_xy | Loss = fair_min
+Iteration   0 | objective = 0.756962 | patience = 0/50
+Iteration  10 | objective = 0.571866 | patience = 1/50
+Iteration  20 | objective = 0.516963 | patience = 0/50
+Iteration  30 | objective = 0.468582 | patience = 1/50
+Iteration  40 | objective = 0.429892 | patience = 2/50
+Iteration  50 | objective = 0.422929 | patience = 2/50
+Iteration  60 | objective = 0.400619 | patience = 3/50
+Iteration  70 | objective = 0.383894 | patience = 1/50
+Iteration  80 | objective = 0.390654 | patience = 11/50
+Iteration  90 | objective = 0.377923 | patience = 1/50
+Iteration 100 | objective = 0.361602 | patience = 3/50
+Iteration 110 | objective = 0.365037 | patience = 13/50
+Iteration 120 | objective = 0.364132 | patience = 4/50
+Iteration 130 | objective = 0.348649 | patience = 2/50
+Iteration 140 | objective = 0.353058 | patience = 12/50
+Iteration 150 | objective = 0.349116 | patience = 2/50
+Iteration 160 | objective = 0.360261 | patience = 12/50
+Iteration 170 | objective = 0.344523 | patience = 22/50
+Iteration 180 | objective = 0.350282 | patience = 6/50
+Iteration 190 | objective = 0.341331 | patience = 16/50
+Iteration 200 | objective = 0.343949 | patience = 26/50
+Iteration 210 | objective = 0.346306 | patience = 36/50
+Iteration 220 | objective = 0.334915 | patience = 46/50
+Early stopping at iteration 225
+Saved congress-bills_10 to results/congress_fair_min_p3_xy.csv
+All experiments completed!

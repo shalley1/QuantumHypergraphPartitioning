@@ -67,6 +67,29 @@ def connected_clique_expansion(hyperedges, n):
         mixer_edges.add(tuple(sorted((u, v))))
 
     return sorted(mixer_edges)
+
+def mst_mixer(hyperedges, n):
+    edges = clique_expansion(hyperedges)
+
+    G = nx.Graph()
+    G.add_nodes_from(range(n))
+    G.add_edges_from(edges, weight=1)
+
+    components = [sorted(c) for c in nx.connected_components(G)]
+
+    for i in range(len(components) - 1):
+        u = components[i][0]
+        v = components[i + 1][0]
+        G.add_edge(u, v, weight=1)
+
+    T = nx.minimum_spanning_tree(
+        G, weight="weight", algorithm="kruskal"
+    )
+    assert nx.is_tree(T), "MST mixer graph is not a tree"
+    assert T.number_of_edges() == n - 1
+
+    return sorted(tuple(sorted(e)) for e in T.edges())
+
 def build_cost_terms(hyperedge_list,weights):
     """
     Returns a list of expanded even-order Z terms.
