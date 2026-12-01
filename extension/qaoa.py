@@ -374,13 +374,11 @@ def run_qaoa(
 
         objective_values.append(float(actual_value))
 
-        # Always retain the best solution encountered
         if current_loss < best_loss:
             best_loss = current_loss
             best_gammas = gamma_params.copy()
             best_betas = beta_params.copy()
 
-        # Reset patience only when improvement is significant
         if current_loss < best_loss_for_patience - min_delta:
             best_loss_for_patience = current_loss
             wait = 0
