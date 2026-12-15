@@ -1,0 +1,296 @@
+Dataset: enron
+Runtype: mc
+Loss: fair_max_cut
+Mixer: complete
+============================================================
+Running email-Enron_1 | Dataset=enron
+Vertices=13 | Hyperedges=15
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (18, 3)
+Beta shape: (13, 3)
+Total parameters: 93
+Initial objective = 0.484890
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.482781 | patience = 1/30
+Iteration  10 | objective = 0.501088 | patience = 1/30
+Iteration  20 | objective = 0.507739 | patience = 1/30
+Iteration  30 | objective = 0.538418 | patience = 0/30
+Iteration  40 | objective = 0.587009 | patience = 0/30
+Iteration  50 | objective = 0.628909 | patience = 0/30
+Iteration  60 | objective = 0.657705 | patience = 0/30
+Iteration  70 | objective = 0.679715 | patience = 1/30
+Iteration  80 | objective = 0.695795 | patience = 0/30
+Iteration  90 | objective = 0.705275 | patience = 0/30
+Iteration 100 | objective = 0.715068 | patience = 3/30
+Iteration 110 | objective = 0.720175 | patience = 2/30
+Iteration 120 | objective = 0.724484 | patience = 2/30
+Iteration 130 | objective = 0.731348 | patience = 2/30
+Iteration 140 | objective = 0.735820 | patience = 4/30
+Iteration 150 | objective = 0.741626 | patience = 0/30
+Iteration 160 | objective = 0.746434 | patience = 0/30
+Iteration 170 | objective = 0.746810 | patience = 3/30
+Iteration 180 | objective = 0.749778 | patience = 0/30
+Iteration 190 | objective = 0.750076 | patience = 1/30
+Iteration 200 | objective = 0.750703 | patience = 7/30
+Iteration 210 | objective = 0.753912 | patience = 2/30
+Iteration 220 | objective = 0.761051 | patience = 0/30
+Iteration 230 | objective = 0.757445 | patience = 10/30
+Iteration 240 | objective = 0.758390 | patience = 20/30
+Iteration 250 | objective = 0.759843 | patience = 4/30
+Iteration 260 | objective = 0.764364 | patience = 3/30
+Iteration 270 | objective = 0.768718 | patience = 0/30
+Iteration 280 | objective = 0.768865 | patience = 9/30
+Iteration 290 | objective = 0.768849 | patience = 2/30
+Saved email-Enron_1 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_2 | Dataset=enron
+Vertices=18 | Hyperedges=68
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (86, 3)
+Beta shape: (18, 3)
+Total parameters: 312
+Initial objective = 0.436315
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.442220 | patience = 0/30
+Iteration  10 | objective = 0.476984 | patience = 0/30
+Iteration  20 | objective = 0.496574 | patience = 0/30
+Iteration  30 | objective = 0.497778 | patience = 1/30
+Iteration  40 | objective = 0.499996 | patience = 0/30
+Iteration  50 | objective = 0.501045 | patience = 0/30
+Iteration  60 | objective = 0.502600 | patience = 1/30
+Iteration  70 | objective = 0.504057 | patience = 0/30
+Iteration  80 | objective = 0.506969 | patience = 0/30
+Iteration  90 | objective = 0.506348 | patience = 5/30
+Iteration 100 | objective = 0.513877 | patience = 0/30
+Iteration 110 | objective = 0.516375 | patience = 2/30
+Iteration 120 | objective = 0.521261 | patience = 0/30
+Iteration 130 | objective = 0.524292 | patience = 0/30
+Iteration 140 | objective = 0.523692 | patience = 3/30
+Iteration 150 | objective = 0.528085 | patience = 2/30
+Iteration 160 | objective = 0.529461 | patience = 12/30
+Iteration 170 | objective = 0.534895 | patience = 3/30
+Iteration 180 | objective = 0.531106 | patience = 9/30
+Iteration 190 | objective = 0.533371 | patience = 6/30
+Iteration 200 | objective = 0.539025 | patience = 3/30
+Iteration 210 | objective = 0.540222 | patience = 2/30
+Iteration 220 | objective = 0.540645 | patience = 12/30
+Iteration 230 | objective = 0.545723 | patience = 1/30
+Iteration 240 | objective = 0.538998 | patience = 8/30
+Iteration 250 | objective = 0.540178 | patience = 18/30
+Iteration 260 | objective = 0.538558 | patience = 28/30
+Iteration 270 | objective = 0.546782 | patience = 3/30
+Iteration 280 | objective = 0.547262 | patience = 13/30
+Iteration 290 | objective = 0.547095 | patience = 23/30
+Saved email-Enron_2 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_3 | Dataset=enron
+Vertices=18 | Hyperedges=185
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (103, 3)
+Beta shape: (18, 3)
+Total parameters: 363
+Initial objective = 0.443570
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.447184 | patience = 0/30
+Iteration  10 | objective = 0.471753 | patience = 0/30
+Iteration  20 | objective = 0.495616 | patience = 1/30
+Iteration  30 | objective = 0.498295 | patience = 5/30
+Iteration  40 | objective = 0.499234 | patience = 3/30
+Iteration  50 | objective = 0.499638 | patience = 1/30
+Iteration  60 | objective = 0.499709 | patience = 2/30
+Iteration  70 | objective = 0.499804 | patience = 1/30
+Iteration  80 | objective = 0.499943 | patience = 0/30
+Iteration  90 | objective = 0.499962 | patience = 3/30
+Iteration 100 | objective = 0.499993 | patience = 2/30
+Iteration 110 | objective = 0.499998 | patience = 3/30
+Iteration 120 | objective = 0.500009 | patience = 13/30
+Iteration 130 | objective = 0.499980 | patience = 23/30
+Iteration 140 | objective = 0.500020 | patience = 3/30
+Iteration 150 | objective = 0.500041 | patience = 2/30
+Iteration 160 | objective = 0.500037 | patience = 5/30
+Iteration 170 | objective = 0.499922 | patience = 7/30
+Iteration 180 | objective = 0.499677 | patience = 17/30
+Iteration 190 | objective = 0.499891 | patience = 27/30
+Early stopping at iteration 194
+Saved email-Enron_3 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_4 | Dataset=enron
+Vertices=13 | Hyperedges=5
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (5, 3)
+Beta shape: (13, 3)
+Total parameters: 54
+Initial objective = 0.488166
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.490324 | patience = 0/30
+Iteration  10 | objective = 0.498768 | patience = 5/30
+Iteration  20 | objective = 0.502616 | patience = 1/30
+Iteration  30 | objective = 0.528673 | patience = 0/30
+Iteration  40 | objective = 0.600816 | patience = 0/30
+Iteration  50 | objective = 0.635425 | patience = 0/30
+Iteration  60 | objective = 0.656908 | patience = 2/30
+Iteration  70 | objective = 0.664212 | patience = 0/30
+Iteration  80 | objective = 0.664714 | patience = 0/30
+Iteration  90 | objective = 0.665281 | patience = 3/30
+Iteration 100 | objective = 0.665841 | patience = 13/30
+Iteration 110 | objective = 0.663852 | patience = 23/30
+Early stopping at iteration 118
+Saved email-Enron_4 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_5 | Dataset=enron
+Vertices=16 | Hyperedges=58
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (63, 3)
+Beta shape: (16, 3)
+Total parameters: 237
+Initial objective = 0.447898
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.445712 | patience = 1/30
+Iteration  10 | objective = 0.481191 | patience = 0/30
+Iteration  20 | objective = 0.497798 | patience = 0/30
+Iteration  30 | objective = 0.499993 | patience = 0/30
+Iteration  40 | objective = 0.502243 | patience = 0/30
+Iteration  50 | objective = 0.506787 | patience = 0/30
+Iteration  60 | objective = 0.515212 | patience = 0/30
+Iteration  70 | objective = 0.523123 | patience = 0/30
+Iteration  80 | objective = 0.537041 | patience = 0/30
+Iteration  90 | objective = 0.547032 | patience = 0/30
+Iteration 100 | objective = 0.547198 | patience = 3/30
+Iteration 110 | objective = 0.556445 | patience = 2/30
+Iteration 120 | objective = 0.570503 | patience = 3/30
+Iteration 130 | objective = 0.584483 | patience = 1/30
+Iteration 140 | objective = 0.589746 | patience = 8/30
+Iteration 150 | objective = 0.592587 | patience = 3/30
+Iteration 160 | objective = 0.572315 | patience = 13/30
+Iteration 170 | objective = 0.574544 | patience = 23/30
+Early stopping at iteration 178
+Saved email-Enron_5 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_6 | Dataset=enron
+Vertices=18 | Hyperedges=132
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (105, 3)
+Beta shape: (18, 3)
+Total parameters: 369
+Initial objective = 0.437578
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.435805 | patience = 1/30
+Iteration  10 | objective = 0.494449 | patience = 0/30
+Iteration  20 | objective = 0.498178 | patience = 3/30
+Iteration  30 | objective = 0.498678 | patience = 4/30
+Iteration  40 | objective = 0.499517 | patience = 6/30
+Iteration  50 | objective = 0.499712 | patience = 1/30
+Iteration  60 | objective = 0.499969 | patience = 3/30
+Iteration  70 | objective = 0.499990 | patience = 0/30
+Iteration  80 | objective = 0.499984 | patience = 10/30
+Iteration  90 | objective = 0.500059 | patience = 1/30
+Iteration 100 | objective = 0.500223 | patience = 1/30
+Iteration 110 | objective = 0.500346 | patience = 0/30
+Iteration 120 | objective = 0.500536 | patience = 0/30
+Iteration 130 | objective = 0.500628 | patience = 4/30
+Iteration 140 | objective = 0.500720 | patience = 14/30
+Iteration 150 | objective = 0.499566 | patience = 8/30
+Iteration 160 | objective = 0.499776 | patience = 18/30
+Iteration 170 | objective = 0.500064 | patience = 28/30
+Early stopping at iteration 173
+Saved email-Enron_6 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_7 | Dataset=enron
+Vertices=16 | Hyperedges=104
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (67, 3)
+Beta shape: (16, 3)
+Total parameters: 249
+Initial objective = 0.426718
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.450561 | patience = 0/30
+Iteration  10 | objective = 0.484134 | patience = 0/30
+Iteration  20 | objective = 0.498772 | patience = 3/30
+Iteration  30 | objective = 0.498918 | patience = 7/30
+Iteration  40 | objective = 0.499483 | patience = 4/30
+Iteration  50 | objective = 0.500786 | patience = 3/30
+Iteration  60 | objective = 0.502846 | patience = 1/30
+Iteration  70 | objective = 0.506944 | patience = 2/30
+Iteration  80 | objective = 0.505273 | patience = 7/30
+Iteration  90 | objective = 0.494568 | patience = 17/30
+Iteration 100 | objective = 0.502056 | patience = 27/30
+Early stopping at iteration 104
+Saved email-Enron_7 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_8 | Dataset=enron
+Vertices=16 | Hyperedges=51
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (42, 3)
+Beta shape: (16, 3)
+Total parameters: 174
+Initial objective = 0.452156
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.465247 | patience = 0/30
+Iteration  10 | objective = 0.491299 | patience = 0/30
+Iteration  20 | objective = 0.496436 | patience = 1/30
+Iteration  30 | objective = 0.499745 | patience = 0/30
+Iteration  40 | objective = 0.500686 | patience = 1/30
+Iteration  50 | objective = 0.502899 | patience = 0/30
+Iteration  60 | objective = 0.507009 | patience = 0/30
+Iteration  70 | objective = 0.511710 | patience = 0/30
+Iteration  80 | objective = 0.517872 | patience = 3/30
+Iteration  90 | objective = 0.525939 | patience = 0/30
+Iteration 100 | objective = 0.529156 | patience = 2/30
+Iteration 110 | objective = 0.539202 | patience = 0/30
+Iteration 120 | objective = 0.554845 | patience = 0/30
+Iteration 130 | objective = 0.550851 | patience = 2/30
+Iteration 140 | objective = 0.561695 | patience = 1/30
+Iteration 150 | objective = 0.564513 | patience = 7/30
+Iteration 160 | objective = 0.561230 | patience = 17/30
+Iteration 170 | objective = 0.573750 | patience = 0/30
+Iteration 180 | objective = 0.571492 | patience = 3/30
+Iteration 190 | objective = 0.569250 | patience = 8/30
+Iteration 200 | objective = 0.573130 | patience = 7/30
+Iteration 210 | objective = 0.574454 | patience = 9/30
+Iteration 220 | objective = 0.569591 | patience = 19/30
+Iteration 230 | objective = 0.580025 | patience = 0/30
+Iteration 240 | objective = 0.579854 | patience = 9/30
+Iteration 250 | objective = 0.578111 | patience = 19/30
+Iteration 260 | objective = 0.580694 | patience = 29/30
+Early stopping at iteration 262
+Saved email-Enron_8 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+============================================================
+Running email-Enron_9 | Dataset=enron
+Vertices=18 | Hyperedges=170
+Runtype=mc | Loss=fair_max_cut
+============================================================
+Gamma shape: (108, 3)
+Beta shape: (18, 3)
+Total parameters: 378
+Initial objective = 0.449860
+Runtype = mc | Loss = fair_max_cut
+Iteration   0 | objective = 0.452495 | patience = 0/30
+Iteration  10 | objective = 0.479655 | patience = 0/30
+Iteration  20 | objective = 0.497225 | patience = 0/30
+Iteration  30 | objective = 0.499329 | patience = 2/30
+Iteration  40 | objective = 0.499540 | patience = 0/30
+Iteration  50 | objective = 0.499371 | patience = 4/30
+Iteration  60 | objective = 0.499872 | patience = 1/30
+Iteration  70 | objective = 0.499831 | patience = 2/30
+Iteration  80 | objective = 0.499843 | patience = 12/30
+Iteration  90 | objective = 0.499796 | patience = 22/30
+Iteration 100 | objective = 0.499924 | patience = 9/30
+Iteration 110 | objective = 0.499977 | patience = 1/30
+Iteration 120 | objective = 0.500001 | patience = 1/30
+Iteration 130 | objective = 0.500032 | patience = 4/30
+Iteration 140 | objective = 0.500068 | patience = 0/30
+Iteration 150 | objective = 0.500125 | patience = 0/30
+Iteration 160 | objective = 0.500154 | patience = 4/30
+Iteration 170 | objective = 0.499908 | patience = 14/30
+Iteration 180 | objective = 0.500061 | patience = 24/30
+Early stopping at iteration 187
+Saved email-Enron_9 to results_quad/enron_mc_fair_max_cut_p3_300iter_30patience_1e5delta.csv
+All experiments completed!

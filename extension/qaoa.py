@@ -23,7 +23,7 @@ def parse_args():
 
     # QAOA circuit configuration
     ap.add_argument("--runtype", type=str, choices=["aon", "mc", "standard_aon", "standard_mc","aon_xy"], default="aon")
-    ap.add_argument("--loss_type", type=str, choices=["max", "min", "fair_max", "fair_min"], default="max")
+    ap.add_argument("--loss_type", type=str, choices=["max", "min", "fair_max", "fair_min","max_cut","fair_max_cut"], default="max")
     ap.add_argument("--mixer_graph", type=str, choices=["complete", "connected","mst"], default="complete")
 
     # Optimization parameters
@@ -56,15 +56,16 @@ def U_B_XY(beta,edge_list):
     for edge_idx, (u,v) in enumerate(edge_list):
         theta = beta[edge_idx]
         qml.IsingXY(-2*theta,wires=[u,v])
-
-def U_C_MC(gamma,edge_list):
+def U_B_X(beta, n_wires):
+    for wire in range(n_wires):
+        qml.RX(2 * beta[wire], wires=wire)
+def U_C_MC(gamma,edge_list,Q):
     edge_idx = 0
-    for u, v in edge_list: 
-        
+    for edge_idx, (u, v) in enumerate(edge_list): 
+        w=Q[u][v]
         qml.CNOT(wires=(u, v))
-        qml.RZ(gamma[edge_idx], wires=v)
+        qml.RZ(-w*gamma[edge_idx], wires=v)
         qml.CNOT(wires=(u, v))
-        edge_idx += 1  
 
 def U_C_AoN(gamma,cost_terms):
     # we have term index + cost terms so all the even numbered ZZ's
@@ -147,6 +148,48 @@ def fair_min_objective(gammas, betas, circuit,hyperedge_list, cost_terms, weight
 
     return qml.math.max(qml.math.stack(edge_values))
 
+def max_cut_objective(gammas, betas, circuit,
+                      hyperedge_list, cost_terms, weights):
+
+    expectation_values = circuit(gammas, betas)
+    value = 0.0
+
+    # Weighted constant term for each hyperedge
+    for edge_idx, edge in enumerate(hyperedge_list):
+        k = len(edge)
+        value += weights[edge_idx] * (1 - 1 / (2 ** (k - 1)))
+
+    # Weighted Pauli-Z expectation values
+    for term_idx, (_, _, coeff) in enumerate(cost_terms):
+        value += coeff * expectation_values[term_idx]
+
+    return value
+
+def fair_max_cut_objective(gammas, betas, circuit,
+                           hyperedge_list, cost_terms, weights):
+
+    expectation_values = circuit(gammas, betas)
+
+    edge_values = []
+
+    for edge_idx, edge in enumerate(hyperedge_list):
+        k = len(edge)
+
+        # Weighted constant term for this hyperedge
+        edge_value = weights[edge_idx] * (1 - 1 / (2 ** (k - 1)))
+
+        # Add the Pauli-Z terms belonging to this hyperedge
+        for term_idx, (source_edge_idx, wires, coeff) in enumerate(cost_terms):
+
+            if source_edge_idx == edge_idx:
+                edge_value += coeff * expectation_values[term_idx]
+
+        edge_values.append(edge_value)
+
+    # Negative because Adam minimizes
+    return -qml.math.min(qml.math.stack(edge_values))
+
+
 
 def run_qaoa(
     hyperedge_list,
@@ -168,6 +211,8 @@ def run_qaoa(
 
     n_wires = n
     assert len(weights) == len(hyperedge_list)
+    if loss_type in ("max_cut", "fair_max_cut") and runtype != "mc":
+        raise ValueError("Max Cut and Fair Max Cut require runtype='mc'")
 
 
     cost_edge_list = qaoa_aux.clique_expansion(hyperedge_list)
@@ -179,11 +224,24 @@ def run_qaoa(
     else:
         mixer_edge_list = qaoa_aux.connected_clique_expansion(hyperedge_list,n)
 
+    P = np.zeros((n, len(hyperedge_list)))
 
+    for edge_idx, edge in enumerate(hyperedge_list):
+        P[list(edge), edge_idx] = 1
+
+    Q = np.diag(P @ weights) - P @ np.diag(weights) @ P.T
 
     # Balanced initial state
-    target_weight = (n_wires + 1) // 2
-    initial_state = qaoa_aux.make_dicke_state(n_wires, target_weight)
+    if loss_type in ("max_cut", "fair_max_cut"):
+        #initial_state = (np.ones(2 ** n_wires) / np.sqrt(2 ** n_wires))
+        initial_state = None
+
+
+    else:
+        # Balanced Dicke initial state
+        target_weight = (n_wires + 1) // 2
+        initial_state = qaoa_aux.make_dicke_state(n_wires, target_weight)
+
 
     if device=="cpu":
         dev = qml.device("lightning.qubit", wires=n_wires)
@@ -224,10 +282,18 @@ def run_qaoa(
 
     @qml.qnode(dev, diff_method="adjoint",device_vjp=True)
     def mc_circuit(gammas,betas):
-        qml.StatePrep(initial_state,wires=range(n_wires))
+        if loss_type in ("max_cut", "fair_max_cut"):
+            for wire in range(n_wires):
+                qml.Hadamard(wires=wire)
+        else:
+            qml.StatePrep(initial_state,wires=range(n_wires))
         for layer in range(num_layers):
-            U_C_MC(gammas[:,layer],cost_edge_list)
-            U_B(betas[:, layer],mixer_edge_list)
+            U_C_MC(gammas[:,layer],cost_edge_list,Q)
+            if loss_type in ("max_cut", "fair_max_cut"):
+                U_B_X(betas[:, layer], n_wires)
+            else:
+                U_B(betas[:, layer], mixer_edge_list)
+
         observables = []
 
         for _, wires, _ in cost_terms:
@@ -259,7 +325,7 @@ def run_qaoa(
         qml.StatePrep(initial_state, wires=range(n_wires))    
         for layer in range(num_layers):
             # single-angle AoN cost
-            U_C_MC(gammas[:,layer],cost_edge_list)
+            U_C_MC(gammas[:,layer],cost_edge_list,Q)
             # Single-angle mixer
             U_B_standard(betas[layer], mixer_edge_list)
     
@@ -301,10 +367,14 @@ def run_qaoa(
     
     gamma_params = np.array(scaling_constant * rng.random((n_gamma, num_layers)),requires_grad=True)
     # Single-angle or multi-angle mixer parameters
-    if single_beta:
+    if loss_type in ("max_cut", "fair_max_cut"):
+        beta_shape = (n_wires, num_layers)
+
+    elif single_beta:
         beta_shape = (num_layers,)
+
     else:
-        beta_shape = (len(mixer_edge_list), num_layers)
+        beta_shape = (len(mixer_edge_list), num_layers) 
     
     beta_params = np.array(scaling_constant * rng.random(beta_shape),requires_grad=True)
     
@@ -330,6 +400,13 @@ def run_qaoa(
     elif loss_type == "fair_min":
         objective = fair_min_objective
         sign = 1
+    elif loss_type == "max_cut":
+        objective = max_cut_objective
+        sign = -1
+
+    elif loss_type == "fair_max_cut":
+        objective = fair_max_cut_objective
+        sign = 1
 
     else:
         raise ValueError("Invalid loss_type")
@@ -345,9 +422,9 @@ def run_qaoa(
             weights
         )
     initial_value = loss(gamma_params, beta_params)
-
+    
     def actual_objective(loss_value):
-        if loss_type in ("max", "fair_max"):
+        if loss_type in ("max", "fair_max","max_cut","fair_max_cut"):
             return -loss_value
         return loss_value
 

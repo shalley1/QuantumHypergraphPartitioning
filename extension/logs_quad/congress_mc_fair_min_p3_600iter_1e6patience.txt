@@ -1,0 +1,716 @@
+Dataset: congress
+Runtype: mc
+Loss: fair_min
+Mixer: complete
+============================================================
+Running congress-bills_01 | Dataset=congress
+Vertices=2 | Hyperedges=1
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (1, 3)
+Beta shape: (1, 3)
+Total parameters: 6
+Initial objective = 1.000000
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 1.000000 | patience = 1/600
+Iteration  10 | objective = 1.000000 | patience = 11/600
+Iteration  20 | objective = 1.000000 | patience = 21/600
+Iteration  30 | objective = 1.000000 | patience = 31/600
+Iteration  40 | objective = 1.000000 | patience = 41/600
+Iteration  50 | objective = 1.000000 | patience = 51/600
+Iteration  60 | objective = 1.000000 | patience = 61/600
+Iteration  70 | objective = 1.000000 | patience = 71/600
+Iteration  80 | objective = 1.000000 | patience = 81/600
+Iteration  90 | objective = 1.000000 | patience = 91/600
+Iteration 100 | objective = 1.000000 | patience = 101/600
+Iteration 110 | objective = 1.000000 | patience = 111/600
+Iteration 120 | objective = 1.000000 | patience = 121/600
+Iteration 130 | objective = 1.000000 | patience = 131/600
+Iteration 140 | objective = 1.000000 | patience = 141/600
+Iteration 150 | objective = 1.000000 | patience = 151/600
+Iteration 160 | objective = 1.000000 | patience = 161/600
+Iteration 170 | objective = 1.000000 | patience = 171/600
+Iteration 180 | objective = 1.000000 | patience = 181/600
+Iteration 190 | objective = 1.000000 | patience = 191/600
+Iteration 200 | objective = 1.000000 | patience = 201/600
+Iteration 210 | objective = 1.000000 | patience = 211/600
+Iteration 220 | objective = 1.000000 | patience = 221/600
+Iteration 230 | objective = 1.000000 | patience = 231/600
+Iteration 240 | objective = 1.000000 | patience = 241/600
+Iteration 250 | objective = 1.000000 | patience = 251/600
+Iteration 260 | objective = 1.000000 | patience = 261/600
+Iteration 270 | objective = 1.000000 | patience = 271/600
+Iteration 280 | objective = 1.000000 | patience = 281/600
+Iteration 290 | objective = 1.000000 | patience = 291/600
+Iteration 300 | objective = 1.000000 | patience = 301/600
+Iteration 310 | objective = 1.000000 | patience = 311/600
+Iteration 320 | objective = 1.000000 | patience = 321/600
+Iteration 330 | objective = 1.000000 | patience = 331/600
+Iteration 340 | objective = 1.000000 | patience = 341/600
+Iteration 350 | objective = 1.000000 | patience = 351/600
+Iteration 360 | objective = 1.000000 | patience = 361/600
+Iteration 370 | objective = 1.000000 | patience = 371/600
+Iteration 380 | objective = 1.000000 | patience = 381/600
+Iteration 390 | objective = 1.000000 | patience = 391/600
+Iteration 400 | objective = 1.000000 | patience = 401/600
+Iteration 410 | objective = 1.000000 | patience = 411/600
+Iteration 420 | objective = 1.000000 | patience = 421/600
+Iteration 430 | objective = 1.000000 | patience = 431/600
+Iteration 440 | objective = 1.000000 | patience = 441/600
+Iteration 450 | objective = 1.000000 | patience = 451/600
+Iteration 460 | objective = 1.000000 | patience = 461/600
+Iteration 470 | objective = 1.000000 | patience = 471/600
+Iteration 480 | objective = 1.000000 | patience = 481/600
+Iteration 490 | objective = 1.000000 | patience = 491/600
+Iteration 500 | objective = 1.000000 | patience = 501/600
+Iteration 510 | objective = 1.000000 | patience = 511/600
+Iteration 520 | objective = 1.000000 | patience = 521/600
+Iteration 530 | objective = 1.000000 | patience = 531/600
+Iteration 540 | objective = 1.000000 | patience = 541/600
+Iteration 550 | objective = 1.000000 | patience = 551/600
+Iteration 560 | objective = 1.000000 | patience = 561/600
+Iteration 570 | objective = 1.000000 | patience = 571/600
+Iteration 580 | objective = 1.000000 | patience = 581/600
+Iteration 590 | objective = 1.000000 | patience = 591/600
+Early stopping at iteration 600
+Saved congress-bills_01 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_02 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (6, 3)
+Total parameters: 24
+Initial objective = 0.690785
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.676495 | patience = 0/600
+Iteration  10 | objective = 0.646886 | patience = 0/600
+Iteration  20 | objective = 0.420816 | patience = 0/600
+Iteration  30 | objective = 0.123852 | patience = 0/600
+Iteration  40 | objective = 0.004752 | patience = 0/600
+Iteration  50 | objective = 0.009284 | patience = 7/600
+Iteration  60 | objective = 0.003998 | patience = 17/600
+Iteration  70 | objective = 0.000139 | patience = 2/600
+Iteration  80 | objective = 0.000752 | patience = 12/600
+Iteration  90 | objective = 0.000014 | patience = 0/600
+Iteration 100 | objective = 0.000088 | patience = 9/600
+Iteration 110 | objective = 0.000005 | patience = 19/600
+Iteration 120 | objective = 0.000011 | patience = 9/600
+Iteration 130 | objective = 0.000000 | patience = 0/600
+Iteration 140 | objective = 0.000002 | patience = 10/600
+Iteration 150 | objective = 0.000000 | patience = 20/600
+Iteration 160 | objective = 0.000000 | patience = 30/600
+Iteration 170 | objective = 0.000000 | patience = 40/600
+Iteration 180 | objective = 0.000000 | patience = 50/600
+Iteration 190 | objective = 0.000000 | patience = 60/600
+Iteration 200 | objective = 0.000000 | patience = 70/600
+Iteration 210 | objective = 0.000000 | patience = 80/600
+Iteration 220 | objective = 0.000000 | patience = 90/600
+Iteration 230 | objective = 0.000000 | patience = 100/600
+Iteration 240 | objective = 0.000000 | patience = 110/600
+Iteration 250 | objective = 0.000000 | patience = 120/600
+Iteration 260 | objective = 0.000000 | patience = 130/600
+Iteration 270 | objective = 0.000000 | patience = 140/600
+Iteration 280 | objective = 0.000000 | patience = 150/600
+Iteration 290 | objective = 0.000000 | patience = 160/600
+Iteration 300 | objective = 0.000000 | patience = 170/600
+Iteration 310 | objective = 0.000000 | patience = 180/600
+Iteration 320 | objective = 0.000000 | patience = 190/600
+Iteration 330 | objective = 0.000000 | patience = 200/600
+Iteration 340 | objective = 0.000000 | patience = 210/600
+Iteration 350 | objective = 0.000000 | patience = 220/600
+Iteration 360 | objective = 0.000000 | patience = 230/600
+Iteration 370 | objective = 0.000000 | patience = 240/600
+Iteration 380 | objective = 0.000000 | patience = 250/600
+Iteration 390 | objective = -0.000000 | patience = 260/600
+Iteration 400 | objective = -0.000000 | patience = 270/600
+Iteration 410 | objective = -0.000000 | patience = 280/600
+Iteration 420 | objective = -0.000000 | patience = 290/600
+Iteration 430 | objective = 0.000000 | patience = 300/600
+Iteration 440 | objective = -0.000000 | patience = 310/600
+Iteration 450 | objective = -0.000000 | patience = 320/600
+Iteration 460 | objective = -0.000000 | patience = 330/600
+Iteration 470 | objective = 0.000000 | patience = 340/600
+Iteration 480 | objective = -0.000000 | patience = 350/600
+Iteration 490 | objective = 0.000000 | patience = 360/600
+Iteration 500 | objective = -0.000000 | patience = 370/600
+Iteration 510 | objective = -0.000000 | patience = 380/600
+Iteration 520 | objective = 0.000000 | patience = 390/600
+Iteration 530 | objective = -0.000000 | patience = 400/600
+Iteration 540 | objective = -0.000000 | patience = 410/600
+Iteration 550 | objective = -0.000000 | patience = 420/600
+Iteration 560 | objective = 0.000000 | patience = 430/600
+Iteration 570 | objective = -0.000000 | patience = 440/600
+Iteration 580 | objective = -0.000000 | patience = 450/600
+Iteration 590 | objective = -0.000000 | patience = 460/600
+Saved congress-bills_02 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_03 | Dataset=congress
+Vertices=5 | Hyperedges=3
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (3, 3)
+Beta shape: (10, 3)
+Total parameters: 39
+Initial objective = 0.621090
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.608478 | patience = 0/600
+Iteration  10 | objective = 0.597572 | patience = 0/600
+Iteration  20 | objective = 0.542863 | patience = 0/600
+Iteration  30 | objective = 0.458429 | patience = 0/600
+Iteration  40 | objective = 0.390815 | patience = 0/600
+Iteration  50 | objective = 0.361487 | patience = 0/600
+Iteration  60 | objective = 0.327824 | patience = 0/600
+Iteration  70 | objective = 0.302932 | patience = 1/600
+Iteration  80 | objective = 0.280628 | patience = 2/600
+Iteration  90 | objective = 0.240228 | patience = 0/600
+Iteration 100 | objective = 0.213717 | patience = 2/600
+Iteration 110 | objective = 0.172352 | patience = 0/600
+Iteration 120 | objective = 0.139389 | patience = 0/600
+Iteration 130 | objective = 0.108193 | patience = 0/600
+Iteration 140 | objective = 0.080397 | patience = 0/600
+Iteration 150 | objective = 0.054610 | patience = 0/600
+Iteration 160 | objective = 0.037399 | patience = 0/600
+Iteration 170 | objective = 0.023682 | patience = 0/600
+Iteration 180 | objective = 0.014728 | patience = 0/600
+Iteration 190 | objective = 0.009016 | patience = 0/600
+Iteration 200 | objective = 0.005660 | patience = 0/600
+Iteration 210 | objective = 0.003729 | patience = 0/600
+Iteration 220 | objective = 0.002368 | patience = 0/600
+Iteration 230 | objective = 0.001545 | patience = 0/600
+Iteration 240 | objective = 0.000809 | patience = 0/600
+Iteration 250 | objective = 0.000434 | patience = 0/600
+Iteration 260 | objective = 0.000235 | patience = 0/600
+Iteration 270 | objective = 0.000114 | patience = 0/600
+Iteration 280 | objective = 0.000045 | patience = 0/600
+Iteration 290 | objective = 0.000017 | patience = 0/600
+Iteration 300 | objective = 0.000004 | patience = 1/600
+Iteration 310 | objective = 0.000001 | patience = 0/600
+Iteration 320 | objective = 0.000000 | patience = 10/600
+Iteration 330 | objective = 0.000000 | patience = 20/600
+Iteration 340 | objective = 0.000000 | patience = 30/600
+Iteration 350 | objective = 0.000000 | patience = 40/600
+Iteration 360 | objective = 0.000000 | patience = 50/600
+Iteration 370 | objective = 0.000000 | patience = 60/600
+Iteration 380 | objective = 0.000000 | patience = 70/600
+Iteration 390 | objective = 0.000000 | patience = 80/600
+Iteration 400 | objective = 0.000000 | patience = 90/600
+Iteration 410 | objective = 0.000000 | patience = 100/600
+Iteration 420 | objective = 0.000000 | patience = 110/600
+Iteration 430 | objective = 0.000000 | patience = 120/600
+Iteration 440 | objective = 0.000000 | patience = 130/600
+Iteration 450 | objective = 0.000000 | patience = 140/600
+Iteration 460 | objective = 0.000000 | patience = 150/600
+Iteration 470 | objective = 0.000000 | patience = 160/600
+Iteration 480 | objective = 0.000000 | patience = 170/600
+Iteration 490 | objective = 0.000000 | patience = 180/600
+Iteration 500 | objective = 0.000000 | patience = 190/600
+Iteration 510 | objective = 0.000000 | patience = 200/600
+Iteration 520 | objective = 0.000000 | patience = 210/600
+Iteration 530 | objective = 0.000000 | patience = 220/600
+Iteration 540 | objective = 0.000000 | patience = 230/600
+Iteration 550 | objective = 0.000000 | patience = 240/600
+Iteration 560 | objective = -0.000000 | patience = 250/600
+Iteration 570 | objective = -0.000000 | patience = 260/600
+Iteration 580 | objective = -0.000000 | patience = 270/600
+Iteration 590 | objective = 0.000000 | patience = 280/600
+Saved congress-bills_03 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_04 | Dataset=congress
+Vertices=10 | Hyperedges=7
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (7, 3)
+Beta shape: (45, 3)
+Total parameters: 156
+Initial objective = 0.596349
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.594558 | patience = 0/600
+Iteration  10 | objective = 0.550254 | patience = 0/600
+Iteration  20 | objective = 0.528471 | patience = 0/600
+Iteration  30 | objective = 0.484641 | patience = 0/600
+Iteration  40 | objective = 0.433025 | patience = 0/600
+Iteration  50 | objective = 0.388552 | patience = 0/600
+Iteration  60 | objective = 0.348084 | patience = 0/600
+Iteration  70 | objective = 0.308459 | patience = 0/600
+Iteration  80 | objective = 0.276617 | patience = 0/600
+Iteration  90 | objective = 0.248084 | patience = 0/600
+Iteration 100 | objective = 0.229763 | patience = 0/600
+Iteration 110 | objective = 0.217803 | patience = 2/600
+Iteration 120 | objective = 0.216167 | patience = 5/600
+Iteration 130 | objective = 0.208493 | patience = 1/600
+Iteration 140 | objective = 0.199568 | patience = 0/600
+Iteration 150 | objective = 0.198361 | patience = 4/600
+Iteration 160 | objective = 0.198107 | patience = 6/600
+Iteration 170 | objective = 0.199965 | patience = 16/600
+Iteration 180 | objective = 0.200284 | patience = 26/600
+Iteration 190 | objective = 0.193101 | patience = 0/600
+Iteration 200 | objective = 0.198267 | patience = 9/600
+Iteration 210 | objective = 0.196446 | patience = 19/600
+Iteration 220 | objective = 0.200993 | patience = 29/600
+Iteration 230 | objective = 0.191320 | patience = 3/600
+Iteration 240 | objective = 0.199334 | patience = 13/600
+Iteration 250 | objective = 0.195831 | patience = 23/600
+Iteration 260 | objective = 0.202731 | patience = 4/600
+Iteration 270 | objective = 0.190588 | patience = 14/600
+Iteration 280 | objective = 0.187585 | patience = 24/600
+Iteration 290 | objective = 0.190913 | patience = 34/600
+Iteration 300 | objective = 0.184442 | patience = 6/600
+Iteration 310 | objective = 0.178782 | patience = 5/600
+Iteration 320 | objective = 0.190303 | patience = 9/600
+Iteration 330 | objective = 0.181114 | patience = 19/600
+Iteration 340 | objective = 0.182772 | patience = 29/600
+Iteration 350 | objective = 0.186347 | patience = 39/600
+Iteration 360 | objective = 0.193121 | patience = 49/600
+Iteration 370 | objective = 0.184587 | patience = 59/600
+Iteration 380 | objective = 0.183793 | patience = 69/600
+Iteration 390 | objective = 0.189142 | patience = 79/600
+Iteration 400 | objective = 0.184964 | patience = 89/600
+Iteration 410 | objective = 0.176948 | patience = 5/600
+Iteration 420 | objective = 0.184788 | patience = 15/600
+Iteration 430 | objective = 0.179427 | patience = 25/600
+Iteration 440 | objective = 0.180810 | patience = 35/600
+Iteration 450 | objective = 0.177380 | patience = 1/600
+Iteration 460 | objective = 0.175749 | patience = 11/600
+Iteration 470 | objective = 0.183612 | patience = 21/600
+Iteration 480 | objective = 0.183719 | patience = 31/600
+Iteration 490 | objective = 0.194697 | patience = 41/600
+Iteration 500 | objective = 0.187809 | patience = 51/600
+Iteration 510 | objective = 0.178323 | patience = 61/600
+Iteration 520 | objective = 0.185264 | patience = 71/600
+Iteration 530 | objective = 0.184339 | patience = 81/600
+Iteration 540 | objective = 0.181531 | patience = 91/600
+Iteration 550 | objective = 0.183880 | patience = 101/600
+Iteration 560 | objective = 0.176799 | patience = 111/600
+Iteration 570 | objective = 0.177354 | patience = 121/600
+Iteration 580 | objective = 0.175358 | patience = 131/600
+Iteration 590 | objective = 0.177259 | patience = 2/600
+Saved congress-bills_04 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_05 | Dataset=congress
+Vertices=9 | Hyperedges=11
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (11, 3)
+Beta shape: (36, 3)
+Total parameters: 141
+Initial objective = 0.902694
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.867441 | patience = 0/600
+Iteration  10 | objective = 0.774479 | patience = 0/600
+Iteration  20 | objective = 0.575110 | patience = 0/600
+Iteration  30 | objective = 0.453601 | patience = 0/600
+Iteration  40 | objective = 0.381033 | patience = 1/600
+Iteration  50 | objective = 0.352446 | patience = 0/600
+Iteration  60 | objective = 0.328737 | patience = 2/600
+Iteration  70 | objective = 0.310059 | patience = 6/600
+Iteration  80 | objective = 0.285475 | patience = 0/600
+Iteration  90 | objective = 0.275475 | patience = 3/600
+Iteration 100 | objective = 0.253011 | patience = 1/600
+Iteration 110 | objective = 0.241107 | patience = 0/600
+Iteration 120 | objective = 0.240960 | patience = 5/600
+Iteration 130 | objective = 0.225764 | patience = 0/600
+Iteration 140 | objective = 0.218372 | patience = 3/600
+Iteration 150 | objective = 0.208061 | patience = 1/600
+Iteration 160 | objective = 0.207012 | patience = 1/600
+Iteration 170 | objective = 0.193286 | patience = 0/600
+Iteration 180 | objective = 0.200565 | patience = 2/600
+Iteration 190 | objective = 0.189020 | patience = 1/600
+Iteration 200 | objective = 0.188272 | patience = 11/600
+Iteration 210 | objective = 0.181059 | patience = 0/600
+Iteration 220 | objective = 0.187151 | patience = 2/600
+Iteration 230 | objective = 0.177064 | patience = 0/600
+Iteration 240 | objective = 0.179134 | patience = 2/600
+Iteration 250 | objective = 0.173606 | patience = 0/600
+Iteration 260 | objective = 0.180350 | patience = 2/600
+Iteration 270 | objective = 0.168041 | patience = 0/600
+Iteration 280 | objective = 0.165630 | patience = 6/600
+Iteration 290 | objective = 0.164863 | patience = 3/600
+Iteration 300 | objective = 0.163811 | patience = 4/600
+Iteration 310 | objective = 0.157189 | patience = 0/600
+Iteration 320 | objective = 0.155861 | patience = 0/600
+Iteration 330 | objective = 0.152695 | patience = 0/600
+Iteration 340 | objective = 0.158640 | patience = 10/600
+Iteration 350 | objective = 0.149327 | patience = 1/600
+Iteration 360 | objective = 0.151727 | patience = 3/600
+Iteration 370 | objective = 0.145622 | patience = 0/600
+Iteration 380 | objective = 0.146652 | patience = 3/600
+Iteration 390 | objective = 0.140859 | patience = 3/600
+Iteration 400 | objective = 0.137157 | patience = 7/600
+Iteration 410 | objective = 0.133626 | patience = 1/600
+Iteration 420 | objective = 0.131817 | patience = 4/600
+Iteration 430 | objective = 0.134413 | patience = 2/600
+Iteration 440 | objective = 0.125409 | patience = 0/600
+Iteration 450 | objective = 0.130487 | patience = 3/600
+Iteration 460 | objective = 0.123016 | patience = 0/600
+Iteration 470 | objective = 0.125348 | patience = 3/600
+Iteration 480 | objective = 0.121782 | patience = 0/600
+Iteration 490 | objective = 0.123472 | patience = 2/600
+Iteration 500 | objective = 0.116427 | patience = 0/600
+Iteration 510 | objective = 0.120365 | patience = 5/600
+Iteration 520 | objective = 0.118183 | patience = 15/600
+Iteration 530 | objective = 0.115132 | patience = 3/600
+Iteration 540 | objective = 0.113655 | patience = 1/600
+Iteration 550 | objective = 0.110198 | patience = 0/600
+Iteration 560 | objective = 0.113247 | patience = 4/600
+Iteration 570 | objective = 0.108729 | patience = 0/600
+Iteration 580 | objective = 0.111153 | patience = 4/600
+Iteration 590 | objective = 0.105860 | patience = 0/600
+Saved congress-bills_05 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_06 | Dataset=congress
+Vertices=14 | Hyperedges=8
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (8, 3)
+Beta shape: (91, 3)
+Total parameters: 297
+Initial objective = 0.584938
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.571498 | patience = 0/600
+Iteration  10 | objective = 0.525156 | patience = 0/600
+Iteration  20 | objective = 0.482256 | patience = 0/600
+Iteration  30 | objective = 0.433848 | patience = 1/600
+Iteration  40 | objective = 0.376891 | patience = 0/600
+Iteration  50 | objective = 0.332965 | patience = 0/600
+Iteration  60 | objective = 0.304223 | patience = 0/600
+Iteration  70 | objective = 0.287597 | patience = 0/600
+Iteration  80 | objective = 0.261410 | patience = 2/600
+Iteration  90 | objective = 0.241023 | patience = 0/600
+Iteration 100 | objective = 0.235961 | patience = 3/600
+Iteration 110 | objective = 0.228951 | patience = 3/600
+Iteration 120 | objective = 0.221433 | patience = 1/600
+Iteration 130 | objective = 0.206227 | patience = 1/600
+Iteration 140 | objective = 0.204826 | patience = 3/600
+Iteration 150 | objective = 0.198193 | patience = 0/600
+Iteration 160 | objective = 0.203831 | patience = 7/600
+Iteration 170 | objective = 0.189083 | patience = 1/600
+Iteration 180 | objective = 0.185289 | patience = 1/600
+Iteration 190 | objective = 0.179203 | patience = 1/600
+Iteration 200 | objective = 0.177162 | patience = 0/600
+Iteration 210 | objective = 0.173508 | patience = 2/600
+Iteration 220 | objective = 0.171489 | patience = 1/600
+Iteration 230 | objective = 0.167792 | patience = 8/600
+Iteration 240 | objective = 0.159207 | patience = 0/600
+Iteration 250 | objective = 0.155061 | patience = 0/600
+Iteration 260 | objective = 0.153277 | patience = 4/600
+Iteration 270 | objective = 0.147858 | patience = 2/600
+Iteration 280 | objective = 0.146860 | patience = 1/600
+Iteration 290 | objective = 0.147252 | patience = 11/600
+Iteration 300 | objective = 0.140426 | patience = 4/600
+Iteration 310 | objective = 0.136840 | patience = 1/600
+Iteration 320 | objective = 0.136935 | patience = 11/600
+Iteration 330 | objective = 0.135957 | patience = 4/600
+Iteration 340 | objective = 0.131970 | patience = 0/600
+Iteration 350 | objective = 0.128102 | patience = 3/600
+Iteration 360 | objective = 0.132550 | patience = 3/600
+Iteration 370 | objective = 0.134195 | patience = 13/600
+Iteration 380 | objective = 0.125619 | patience = 3/600
+Iteration 390 | objective = 0.124004 | patience = 4/600
+Iteration 400 | objective = 0.121059 | patience = 2/600
+Iteration 410 | objective = 0.123010 | patience = 12/600
+Iteration 420 | objective = 0.114410 | patience = 0/600
+Iteration 430 | objective = 0.112547 | patience = 1/600
+Iteration 440 | objective = 0.111931 | patience = 11/600
+Iteration 450 | objective = 0.110868 | patience = 0/600
+Iteration 460 | objective = 0.109370 | patience = 9/600
+Iteration 470 | objective = 0.110076 | patience = 2/600
+Iteration 480 | objective = 0.107781 | patience = 8/600
+Iteration 490 | objective = 0.104090 | patience = 1/600
+Iteration 500 | objective = 0.103263 | patience = 8/600
+Iteration 510 | objective = 0.109148 | patience = 18/600
+Iteration 520 | objective = 0.105383 | patience = 5/600
+Iteration 530 | objective = 0.098930 | patience = 0/600
+Iteration 540 | objective = 0.099156 | patience = 8/600
+Iteration 550 | objective = 0.097956 | patience = 1/600
+Iteration 560 | objective = 0.098743 | patience = 11/600
+Iteration 570 | objective = 0.098397 | patience = 2/600
+Iteration 580 | objective = 0.097290 | patience = 1/600
+Iteration 590 | objective = 0.096876 | patience = 3/600
+Saved congress-bills_06 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_07 | Dataset=congress
+Vertices=18 | Hyperedges=10
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (10, 3)
+Beta shape: (153, 3)
+Total parameters: 489
+Initial objective = 0.575614
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.560086 | patience = 0/600
+Iteration  10 | objective = 0.514280 | patience = 0/600
+Iteration  20 | objective = 0.470757 | patience = 0/600
+Iteration  30 | objective = 0.416247 | patience = 0/600
+Iteration  40 | objective = 0.377019 | patience = 1/600
+Iteration  50 | objective = 0.332942 | patience = 0/600
+Iteration  60 | objective = 0.307741 | patience = 0/600
+Iteration  70 | objective = 0.295611 | patience = 2/600
+Iteration  80 | objective = 0.260417 | patience = 1/600
+Iteration  90 | objective = 0.245161 | patience = 0/600
+Iteration 100 | objective = 0.214001 | patience = 0/600
+Iteration 110 | objective = 0.207576 | patience = 2/600
+Iteration 120 | objective = 0.196131 | patience = 0/600
+Iteration 130 | objective = 0.192602 | patience = 3/600
+Iteration 140 | objective = 0.196221 | patience = 13/600
+Iteration 150 | objective = 0.186942 | patience = 1/600
+Iteration 160 | objective = 0.189011 | patience = 6/600
+Iteration 170 | objective = 0.178224 | patience = 0/600
+Iteration 180 | objective = 0.170811 | patience = 2/600
+Iteration 190 | objective = 0.168058 | patience = 2/600
+Iteration 200 | objective = 0.162812 | patience = 0/600
+Iteration 210 | objective = 0.161131 | patience = 0/600
+Iteration 220 | objective = 0.159844 | patience = 1/600
+Iteration 230 | objective = 0.155362 | patience = 3/600
+Iteration 240 | objective = 0.160761 | patience = 13/600
+Iteration 250 | objective = 0.164302 | patience = 4/600
+Iteration 260 | objective = 0.163978 | patience = 3/600
+Iteration 270 | objective = 0.157386 | patience = 13/600
+Iteration 280 | objective = 0.164590 | patience = 23/600
+Iteration 290 | objective = 0.149900 | patience = 1/600
+Iteration 300 | objective = 0.143212 | patience = 1/600
+Iteration 310 | objective = 0.149233 | patience = 11/600
+Iteration 320 | objective = 0.144629 | patience = 3/600
+Iteration 330 | objective = 0.138367 | patience = 13/600
+Iteration 340 | objective = 0.137205 | patience = 3/600
+Iteration 350 | objective = 0.132918 | patience = 0/600
+Iteration 360 | objective = 0.136584 | patience = 7/600
+Iteration 370 | objective = 0.131270 | patience = 1/600
+Iteration 380 | objective = 0.128305 | patience = 1/600
+Iteration 390 | objective = 0.124473 | patience = 1/600
+Iteration 400 | objective = 0.121473 | patience = 0/600
+Iteration 410 | objective = 0.124852 | patience = 10/600
+Iteration 420 | objective = 0.118389 | patience = 8/600
+Iteration 430 | objective = 0.118089 | patience = 5/600
+Iteration 440 | objective = 0.112195 | patience = 0/600
+Iteration 450 | objective = 0.115782 | patience = 10/600
+Iteration 460 | objective = 0.119392 | patience = 20/600
+Iteration 470 | objective = 0.118148 | patience = 30/600
+Iteration 480 | objective = 0.111094 | patience = 7/600
+Iteration 490 | objective = 0.109867 | patience = 1/600
+Iteration 500 | objective = 0.106488 | patience = 1/600
+Iteration 510 | objective = 0.105041 | patience = 3/600
+Iteration 520 | objective = 0.102810 | patience = 4/600
+Iteration 530 | objective = 0.105282 | patience = 4/600
+Iteration 540 | objective = 0.096618 | patience = 0/600
+Iteration 550 | objective = 0.095135 | patience = 1/600
+Iteration 560 | objective = 0.091314 | patience = 0/600
+Iteration 570 | objective = 0.094772 | patience = 10/600
+Iteration 580 | objective = 0.091693 | patience = 5/600
+Iteration 590 | objective = 0.087072 | patience = 0/600
+Saved congress-bills_07 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_08 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (6, 3)
+Total parameters: 24
+Initial objective = 0.692814
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.678159 | patience = 0/600
+Iteration  10 | objective = 0.659877 | patience = 0/600
+Iteration  20 | objective = 0.513212 | patience = 0/600
+Iteration  30 | objective = 0.204526 | patience = 0/600
+Iteration  40 | objective = 0.013126 | patience = 0/600
+Iteration  50 | objective = 0.009563 | patience = 6/600
+Iteration  60 | objective = 0.007361 | patience = 16/600
+Iteration  70 | objective = 0.000076 | patience = 0/600
+Iteration  80 | objective = 0.000843 | patience = 9/600
+Iteration  90 | objective = 0.000180 | patience = 19/600
+Iteration 100 | objective = 0.000050 | patience = 5/600
+Iteration 110 | objective = 0.000039 | patience = 15/600
+Iteration 120 | objective = 0.000004 | patience = 3/600
+Iteration 130 | objective = 0.000005 | patience = 13/600
+Iteration 140 | objective = 0.000001 | patience = 4/600
+Iteration 150 | objective = 0.000001 | patience = 14/600
+Iteration 160 | objective = 0.000000 | patience = 24/600
+Iteration 170 | objective = 0.000000 | patience = 34/600
+Iteration 180 | objective = 0.000000 | patience = 44/600
+Iteration 190 | objective = 0.000000 | patience = 54/600
+Iteration 200 | objective = 0.000000 | patience = 64/600
+Iteration 210 | objective = 0.000000 | patience = 74/600
+Iteration 220 | objective = 0.000000 | patience = 84/600
+Iteration 230 | objective = 0.000000 | patience = 94/600
+Iteration 240 | objective = 0.000000 | patience = 104/600
+Iteration 250 | objective = 0.000000 | patience = 114/600
+Iteration 260 | objective = 0.000000 | patience = 124/600
+Iteration 270 | objective = 0.000000 | patience = 134/600
+Iteration 280 | objective = 0.000000 | patience = 144/600
+Iteration 290 | objective = 0.000000 | patience = 154/600
+Iteration 300 | objective = 0.000000 | patience = 164/600
+Iteration 310 | objective = 0.000000 | patience = 174/600
+Iteration 320 | objective = 0.000000 | patience = 184/600
+Iteration 330 | objective = 0.000000 | patience = 194/600
+Iteration 340 | objective = 0.000000 | patience = 204/600
+Iteration 350 | objective = 0.000000 | patience = 214/600
+Iteration 360 | objective = 0.000000 | patience = 224/600
+Iteration 370 | objective = -0.000000 | patience = 234/600
+Iteration 380 | objective = -0.000000 | patience = 244/600
+Iteration 390 | objective = -0.000000 | patience = 254/600
+Iteration 400 | objective = -0.000000 | patience = 264/600
+Iteration 410 | objective = 0.000000 | patience = 274/600
+Iteration 420 | objective = -0.000000 | patience = 284/600
+Iteration 430 | objective = 0.000000 | patience = 294/600
+Iteration 440 | objective = -0.000000 | patience = 304/600
+Iteration 450 | objective = 0.000000 | patience = 314/600
+Iteration 460 | objective = 0.000000 | patience = 324/600
+Iteration 470 | objective = -0.000000 | patience = 334/600
+Iteration 480 | objective = -0.000000 | patience = 344/600
+Iteration 490 | objective = -0.000000 | patience = 354/600
+Iteration 500 | objective = 0.000000 | patience = 364/600
+Iteration 510 | objective = -0.000000 | patience = 374/600
+Iteration 520 | objective = -0.000000 | patience = 384/600
+Iteration 530 | objective = -0.000000 | patience = 394/600
+Iteration 540 | objective = -0.000000 | patience = 404/600
+Iteration 550 | objective = -0.000000 | patience = 414/600
+Iteration 560 | objective = -0.000000 | patience = 424/600
+Iteration 570 | objective = -0.000000 | patience = 434/600
+Iteration 580 | objective = 0.000000 | patience = 444/600
+Iteration 590 | objective = 0.000000 | patience = 454/600
+Saved congress-bills_08 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_09 | Dataset=congress
+Vertices=14 | Hyperedges=11
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (18, 3)
+Beta shape: (91, 3)
+Total parameters: 327
+Initial objective = 0.958248
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.950677 | patience = 0/600
+Iteration  10 | objective = 0.760642 | patience = 0/600
+Iteration  20 | objective = 0.615819 | patience = 0/600
+Iteration  30 | objective = 0.517923 | patience = 0/600
+Iteration  40 | objective = 0.447709 | patience = 1/600
+Iteration  50 | objective = 0.398672 | patience = 1/600
+Iteration  60 | objective = 0.374379 | patience = 2/600
+Iteration  70 | objective = 0.361575 | patience = 3/600
+Iteration  80 | objective = 0.342594 | patience = 0/600
+Iteration  90 | objective = 0.333717 | patience = 0/600
+Iteration 100 | objective = 0.330649 | patience = 4/600
+Iteration 110 | objective = 0.329765 | patience = 14/600
+Iteration 120 | objective = 0.325403 | patience = 4/600
+Iteration 130 | objective = 0.313337 | patience = 3/600
+Iteration 140 | objective = 0.307660 | patience = 5/600
+Iteration 150 | objective = 0.305122 | patience = 6/600
+Iteration 160 | objective = 0.305739 | patience = 7/600
+Iteration 170 | objective = 0.301468 | patience = 17/600
+Iteration 180 | objective = 0.300287 | patience = 27/600
+Iteration 190 | objective = 0.293914 | patience = 4/600
+Iteration 200 | objective = 0.284313 | patience = 0/600
+Iteration 210 | objective = 0.286132 | patience = 9/600
+Iteration 220 | objective = 0.286067 | patience = 19/600
+Iteration 230 | objective = 0.292165 | patience = 4/600
+Iteration 240 | objective = 0.286714 | patience = 14/600
+Iteration 250 | objective = 0.283097 | patience = 3/600
+Iteration 260 | objective = 0.281734 | patience = 13/600
+Iteration 270 | objective = 0.286671 | patience = 23/600
+Iteration 280 | objective = 0.276661 | patience = 0/600
+Iteration 290 | objective = 0.275801 | patience = 0/600
+Iteration 300 | objective = 0.279595 | patience = 10/600
+Iteration 310 | objective = 0.284502 | patience = 20/600
+Iteration 320 | objective = 0.291536 | patience = 30/600
+Iteration 330 | objective = 0.287874 | patience = 40/600
+Iteration 340 | objective = 0.280726 | patience = 50/600
+Iteration 350 | objective = 0.273223 | patience = 4/600
+Iteration 360 | objective = 0.277466 | patience = 4/600
+Iteration 370 | objective = 0.279556 | patience = 14/600
+Iteration 380 | objective = 0.280835 | patience = 2/600
+Iteration 390 | objective = 0.284624 | patience = 12/600
+Iteration 400 | objective = 0.290168 | patience = 22/600
+Iteration 410 | objective = 0.279763 | patience = 32/600
+Iteration 420 | objective = 0.277275 | patience = 42/600
+Iteration 430 | objective = 0.269985 | patience = 3/600
+Iteration 440 | objective = 0.278343 | patience = 13/600
+Iteration 450 | objective = 0.275197 | patience = 23/600
+Iteration 460 | objective = 0.272358 | patience = 33/600
+Iteration 470 | objective = 0.274922 | patience = 8/600
+Iteration 480 | objective = 0.276381 | patience = 18/600
+Iteration 490 | objective = 0.274288 | patience = 28/600
+Iteration 500 | objective = 0.296489 | patience = 38/600
+Iteration 510 | objective = 0.275035 | patience = 48/600
+Iteration 520 | objective = 0.276317 | patience = 58/600
+Iteration 530 | objective = 0.276659 | patience = 68/600
+Iteration 540 | objective = 0.277458 | patience = 78/600
+Iteration 550 | objective = 0.276858 | patience = 88/600
+Iteration 560 | objective = 0.274956 | patience = 98/600
+Iteration 570 | objective = 0.265544 | patience = 0/600
+Iteration 580 | objective = 0.273012 | patience = 9/600
+Iteration 590 | objective = 0.275178 | patience = 19/600
+Saved congress-bills_09 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running congress-bills_10 | Dataset=congress
+Vertices=16 | Hyperedges=16
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (16, 3)
+Beta shape: (120, 3)
+Total parameters: 408
+Initial objective = 0.865405
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.824089 | patience = 0/600
+Iteration  10 | objective = 0.607856 | patience = 0/600
+Iteration  20 | objective = 0.559083 | patience = 1/600
+Iteration  30 | objective = 0.520715 | patience = 0/600
+Iteration  40 | objective = 0.480790 | patience = 0/600
+Iteration  50 | objective = 0.464628 | patience = 0/600
+Iteration  60 | objective = 0.444109 | patience = 0/600
+Iteration  70 | objective = 0.441278 | patience = 2/600
+Iteration  80 | objective = 0.425241 | patience = 1/600
+Iteration  90 | objective = 0.416714 | patience = 1/600
+Iteration 100 | objective = 0.410641 | patience = 0/600
+Iteration 110 | objective = 0.414208 | patience = 3/600
+Iteration 120 | objective = 0.390924 | patience = 3/600
+Iteration 130 | objective = 0.389813 | patience = 13/600
+Iteration 140 | objective = 0.385448 | patience = 2/600
+Iteration 150 | objective = 0.381807 | patience = 1/600
+Iteration 160 | objective = 0.372970 | patience = 1/600
+Iteration 170 | objective = 0.371274 | patience = 5/600
+Iteration 180 | objective = 0.381907 | patience = 15/600
+Iteration 190 | objective = 0.378932 | patience = 5/600
+Iteration 200 | objective = 0.374038 | patience = 15/600
+Iteration 210 | objective = 0.380483 | patience = 25/600
+Iteration 220 | objective = 0.366507 | patience = 35/600
+Iteration 230 | objective = 0.379962 | patience = 3/600
+Iteration 240 | objective = 0.371394 | patience = 13/600
+Iteration 250 | objective = 0.361982 | patience = 23/600
+Iteration 260 | objective = 0.370882 | patience = 33/600
+Iteration 270 | objective = 0.367834 | patience = 7/600
+Iteration 280 | objective = 0.367580 | patience = 17/600
+Iteration 290 | objective = 0.360342 | patience = 27/600
+Iteration 300 | objective = 0.363541 | patience = 2/600
+Iteration 310 | objective = 0.355700 | patience = 1/600
+Iteration 320 | objective = 0.357026 | patience = 9/600
+Iteration 330 | objective = 0.353970 | patience = 6/600
+Iteration 340 | objective = 0.354890 | patience = 6/600
+Iteration 350 | objective = 0.359231 | patience = 16/600
+Iteration 360 | objective = 0.359936 | patience = 26/600
+Iteration 370 | objective = 0.353194 | patience = 36/600
+Iteration 380 | objective = 0.354231 | patience = 9/600
+Iteration 390 | objective = 0.350450 | patience = 19/600
+Iteration 400 | objective = 0.359126 | patience = 29/600
+Iteration 410 | objective = 0.365919 | patience = 39/600
+Iteration 420 | objective = 0.343786 | patience = 0/600
+Iteration 430 | objective = 0.350530 | patience = 9/600
+Iteration 440 | objective = 0.352748 | patience = 19/600
+Iteration 450 | objective = 0.364144 | patience = 29/600
+Iteration 460 | objective = 0.352690 | patience = 39/600
+Iteration 470 | objective = 0.356671 | patience = 49/600
+Iteration 480 | objective = 0.350610 | patience = 59/600
+Iteration 490 | objective = 0.355095 | patience = 69/600
+Iteration 500 | objective = 0.349277 | patience = 1/600
+Iteration 510 | objective = 0.352483 | patience = 11/600
+Iteration 520 | objective = 0.349973 | patience = 21/600
+Iteration 530 | objective = 0.360521 | patience = 31/600
+Iteration 540 | objective = 0.352398 | patience = 41/600
+Iteration 550 | objective = 0.354563 | patience = 51/600
+Iteration 560 | objective = 0.344241 | patience = 61/600
+Iteration 570 | objective = 0.352545 | patience = 71/600
+Iteration 580 | objective = 0.351836 | patience = 81/600
+Iteration 590 | objective = 0.348749 | patience = 91/600
+Saved congress-bills_10 to results_quad/congress_mc_fair_min_p3_600iter_1e6patience.csv
+All experiments completed!

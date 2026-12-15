@@ -1,0 +1,645 @@
+Dataset: enron
+Runtype: mc
+Loss: fair_min
+Mixer: complete
+============================================================
+Running email-Enron_1 | Dataset=enron
+Vertices=13 | Hyperedges=15
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (18, 3)
+Beta shape: (78, 3)
+Total parameters: 288
+Initial objective = 0.965043
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.945639 | patience = 0/600
+Iteration  10 | objective = 0.704626 | patience = 0/600
+Iteration  20 | objective = 0.545250 | patience = 1/600
+Iteration  30 | objective = 0.517899 | patience = 2/600
+Iteration  40 | objective = 0.478869 | patience = 0/600
+Iteration  50 | objective = 0.462489 | patience = 0/600
+Iteration  60 | objective = 0.451306 | patience = 0/600
+Iteration  70 | objective = 0.441803 | patience = 0/600
+Iteration  80 | objective = 0.447037 | patience = 7/600
+Iteration  90 | objective = 0.437111 | patience = 6/600
+Iteration 100 | objective = 0.439197 | patience = 9/600
+Iteration 110 | objective = 0.434240 | patience = 6/600
+Iteration 120 | objective = 0.425993 | patience = 2/600
+Iteration 130 | objective = 0.436598 | patience = 2/600
+Iteration 140 | objective = 0.425447 | patience = 12/600
+Iteration 150 | objective = 0.419654 | patience = 22/600
+Iteration 160 | objective = 0.421740 | patience = 3/600
+Iteration 170 | objective = 0.413183 | patience = 1/600
+Iteration 180 | objective = 0.414099 | patience = 11/600
+Iteration 190 | objective = 0.411372 | patience = 21/600
+Iteration 200 | objective = 0.409920 | patience = 3/600
+Iteration 210 | objective = 0.408110 | patience = 6/600
+Iteration 220 | objective = 0.399832 | patience = 5/600
+Iteration 230 | objective = 0.399448 | patience = 7/600
+Iteration 240 | objective = 0.400931 | patience = 17/600
+Iteration 250 | objective = 0.407227 | patience = 3/600
+Iteration 260 | objective = 0.406989 | patience = 13/600
+Iteration 270 | objective = 0.404324 | patience = 23/600
+Iteration 280 | objective = 0.401393 | patience = 33/600
+Iteration 290 | objective = 0.396680 | patience = 43/600
+Iteration 300 | objective = 0.394916 | patience = 7/600
+Iteration 310 | objective = 0.392992 | patience = 17/600
+Iteration 320 | objective = 0.392226 | patience = 27/600
+Iteration 330 | objective = 0.394431 | patience = 2/600
+Iteration 340 | objective = 0.395205 | patience = 2/600
+Iteration 350 | objective = 0.396505 | patience = 12/600
+Iteration 360 | objective = 0.401042 | patience = 22/600
+Iteration 370 | objective = 0.393166 | patience = 3/600
+Iteration 380 | objective = 0.395228 | patience = 13/600
+Iteration 390 | objective = 0.389857 | patience = 23/600
+Iteration 400 | objective = 0.392864 | patience = 33/600
+Iteration 410 | objective = 0.391470 | patience = 3/600
+Iteration 420 | objective = 0.389154 | patience = 13/600
+Iteration 430 | objective = 0.386552 | patience = 23/600
+Iteration 440 | objective = 0.393589 | patience = 8/600
+Iteration 450 | objective = 0.392242 | patience = 18/600
+Iteration 460 | objective = 0.387229 | patience = 28/600
+Iteration 470 | objective = 0.385740 | patience = 38/600
+Iteration 480 | objective = 0.391371 | patience = 48/600
+Iteration 490 | objective = 0.386736 | patience = 58/600
+Iteration 500 | objective = 0.382241 | patience = 0/600
+Iteration 510 | objective = 0.383425 | patience = 2/600
+Iteration 520 | objective = 0.377856 | patience = 12/600
+Iteration 530 | objective = 0.382906 | patience = 22/600
+Iteration 540 | objective = 0.383134 | patience = 32/600
+Iteration 550 | objective = 0.385300 | patience = 42/600
+Iteration 560 | objective = 0.380903 | patience = 52/600
+Iteration 570 | objective = 0.391988 | patience = 7/600
+Iteration 580 | objective = 0.380870 | patience = 6/600
+Iteration 590 | objective = 0.382769 | patience = 16/600
+Saved email-Enron_1 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_2 | Dataset=enron
+Vertices=18 | Hyperedges=68
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (86, 3)
+Beta shape: (153, 3)
+Total parameters: 717
+Initial objective = 0.999964
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.999433 | patience = 0/600
+Iteration  10 | objective = 0.945203 | patience = 0/600
+Iteration  20 | objective = 0.892665 | patience = 0/600
+Iteration  30 | objective = 0.870357 | patience = 4/600
+Iteration  40 | objective = 0.845507 | patience = 7/600
+Iteration  50 | objective = 0.814284 | patience = 0/600
+Iteration  60 | objective = 0.817774 | patience = 3/600
+Iteration  70 | objective = 0.806765 | patience = 1/600
+Iteration  80 | objective = 0.800277 | patience = 9/600
+Iteration  90 | objective = 0.826970 | patience = 3/600
+Iteration 100 | objective = 0.816982 | patience = 13/600
+Iteration 110 | objective = 0.812817 | patience = 23/600
+Iteration 120 | objective = 0.788566 | patience = 0/600
+Iteration 130 | objective = 0.791251 | patience = 10/600
+Iteration 140 | objective = 0.783980 | patience = 2/600
+Iteration 150 | objective = 0.782213 | patience = 2/600
+Iteration 160 | objective = 0.778140 | patience = 12/600
+Iteration 170 | objective = 0.784483 | patience = 22/600
+Iteration 180 | objective = 0.776460 | patience = 32/600
+Iteration 190 | objective = 0.776856 | patience = 42/600
+Iteration 200 | objective = 0.781675 | patience = 52/600
+Iteration 210 | objective = 0.780401 | patience = 62/600
+Iteration 220 | objective = 0.776832 | patience = 2/600
+Iteration 230 | objective = 0.765956 | patience = 2/600
+Iteration 240 | objective = 0.787021 | patience = 5/600
+Iteration 250 | objective = 0.790556 | patience = 15/600
+Iteration 260 | objective = 0.777775 | patience = 25/600
+Iteration 270 | objective = 0.802254 | patience = 35/600
+Iteration 280 | objective = 0.806309 | patience = 45/600
+Iteration 290 | objective = 0.783040 | patience = 55/600
+Iteration 300 | objective = 0.792253 | patience = 65/600
+Iteration 310 | objective = 0.780817 | patience = 75/600
+Iteration 320 | objective = 0.787544 | patience = 85/600
+Iteration 330 | objective = 0.780339 | patience = 95/600
+Iteration 340 | objective = 0.787501 | patience = 105/600
+Iteration 350 | objective = 0.767426 | patience = 115/600
+Iteration 360 | objective = 0.778956 | patience = 125/600
+Iteration 370 | objective = 0.780686 | patience = 135/600
+Iteration 380 | objective = 0.779915 | patience = 145/600
+Iteration 390 | objective = 0.781084 | patience = 155/600
+Iteration 400 | objective = 0.775054 | patience = 165/600
+Iteration 410 | objective = 0.775327 | patience = 5/600
+Iteration 420 | objective = 0.776467 | patience = 15/600
+Iteration 430 | objective = 0.760252 | patience = 25/600
+Iteration 440 | objective = 0.772529 | patience = 35/600
+Iteration 450 | objective = 0.754609 | patience = 45/600
+Iteration 460 | objective = 0.761532 | patience = 55/600
+Iteration 470 | objective = 0.752881 | patience = 5/600
+Iteration 480 | objective = 0.783017 | patience = 15/600
+Iteration 490 | objective = 0.773369 | patience = 25/600
+Iteration 500 | objective = 0.768316 | patience = 35/600
+Iteration 510 | objective = 0.780119 | patience = 45/600
+Iteration 520 | objective = 0.778486 | patience = 9/600
+Iteration 530 | objective = 0.769639 | patience = 19/600
+Iteration 540 | objective = 0.760187 | patience = 29/600
+Iteration 550 | objective = 0.753821 | patience = 6/600
+Iteration 560 | objective = 0.763630 | patience = 16/600
+Iteration 570 | objective = 0.758202 | patience = 26/600
+Iteration 580 | objective = 0.766866 | patience = 4/600
+Iteration 590 | objective = 0.757244 | patience = 5/600
+Saved email-Enron_2 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_3 | Dataset=enron
+Vertices=18 | Hyperedges=185
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (103, 3)
+Beta shape: (153, 3)
+Total parameters: 768
+Initial objective = 0.999424
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.997849 | patience = 0/600
+Iteration  10 | objective = 0.977828 | patience = 1/600
+Iteration  20 | objective = 0.954875 | patience = 1/600
+Iteration  30 | objective = 0.942626 | patience = 2/600
+Iteration  40 | objective = 0.923393 | patience = 0/600
+Iteration  50 | objective = 0.917654 | patience = 0/600
+Iteration  60 | objective = 0.914390 | patience = 2/600
+Iteration  70 | objective = 0.913352 | patience = 12/600
+Iteration  80 | objective = 0.921042 | patience = 22/600
+Iteration  90 | objective = 0.901998 | patience = 0/600
+Iteration 100 | objective = 0.888785 | patience = 0/600
+Iteration 110 | objective = 0.901407 | patience = 10/600
+Iteration 120 | objective = 0.904200 | patience = 20/600
+Iteration 130 | objective = 0.906097 | patience = 8/600
+Iteration 140 | objective = 0.896316 | patience = 18/600
+Iteration 150 | objective = 0.897095 | patience = 28/600
+Iteration 160 | objective = 0.884551 | patience = 38/600
+Iteration 170 | objective = 0.896725 | patience = 48/600
+Iteration 180 | objective = 0.883296 | patience = 1/600
+Iteration 190 | objective = 0.895056 | patience = 11/600
+Iteration 200 | objective = 0.901443 | patience = 21/600
+Iteration 210 | objective = 0.885624 | patience = 31/600
+Iteration 220 | objective = 0.878452 | patience = 0/600
+Iteration 230 | objective = 0.876940 | patience = 9/600
+Iteration 240 | objective = 0.888215 | patience = 19/600
+Iteration 250 | objective = 0.886255 | patience = 29/600
+Iteration 260 | objective = 0.899177 | patience = 39/600
+Iteration 270 | objective = 0.892663 | patience = 49/600
+Iteration 280 | objective = 0.889709 | patience = 59/600
+Iteration 290 | objective = 0.876396 | patience = 4/600
+Iteration 300 | objective = 0.880033 | patience = 9/600
+Iteration 310 | objective = 0.866461 | patience = 0/600
+Iteration 320 | objective = 0.882970 | patience = 10/600
+Iteration 330 | objective = 0.898035 | patience = 20/600
+Iteration 340 | objective = 0.882586 | patience = 30/600
+Iteration 350 | objective = 0.873537 | patience = 40/600
+Iteration 360 | objective = 0.878667 | patience = 50/600
+Iteration 370 | objective = 0.885762 | patience = 60/600
+Iteration 380 | objective = 0.879352 | patience = 70/600
+Iteration 390 | objective = 0.888756 | patience = 80/600
+Iteration 400 | objective = 0.889292 | patience = 90/600
+Iteration 410 | objective = 0.880926 | patience = 100/600
+Iteration 420 | objective = 0.869219 | patience = 110/600
+Iteration 430 | objective = 0.879257 | patience = 120/600
+Iteration 440 | objective = 0.880652 | patience = 130/600
+Iteration 450 | objective = 0.888822 | patience = 140/600
+Iteration 460 | objective = 0.882006 | patience = 150/600
+Iteration 470 | objective = 0.883602 | patience = 160/600
+Iteration 480 | objective = 0.875592 | patience = 170/600
+Iteration 490 | objective = 0.879717 | patience = 180/600
+Iteration 500 | objective = 0.871101 | patience = 190/600
+Iteration 510 | objective = 0.876869 | patience = 6/600
+Iteration 520 | objective = 0.872050 | patience = 16/600
+Iteration 530 | objective = 0.874188 | patience = 26/600
+Iteration 540 | objective = 0.886533 | patience = 36/600
+Iteration 550 | objective = 0.871460 | patience = 46/600
+Iteration 560 | objective = 0.874852 | patience = 56/600
+Iteration 570 | objective = 0.877481 | patience = 66/600
+Iteration 580 | objective = 0.870637 | patience = 76/600
+Iteration 590 | objective = 0.876382 | patience = 86/600
+Saved email-Enron_3 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_4 | Dataset=enron
+Vertices=13 | Hyperedges=5
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (5, 3)
+Beta shape: (78, 3)
+Total parameters: 249
+Initial objective = 0.577080
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.575242 | patience = 0/600
+Iteration  10 | objective = 0.528737 | patience = 0/600
+Iteration  20 | objective = 0.493424 | patience = 0/600
+Iteration  30 | objective = 0.446860 | patience = 0/600
+Iteration  40 | objective = 0.382744 | patience = 0/600
+Iteration  50 | objective = 0.322398 | patience = 0/600
+Iteration  60 | objective = 0.258286 | patience = 0/600
+Iteration  70 | objective = 0.215719 | patience = 0/600
+Iteration  80 | objective = 0.179763 | patience = 0/600
+Iteration  90 | objective = 0.153436 | patience = 0/600
+Iteration 100 | objective = 0.128036 | patience = 0/600
+Iteration 110 | objective = 0.110426 | patience = 0/600
+Iteration 120 | objective = 0.092878 | patience = 0/600
+Iteration 130 | objective = 0.078127 | patience = 0/600
+Iteration 140 | objective = 0.067394 | patience = 1/600
+Iteration 150 | objective = 0.055556 | patience = 0/600
+Iteration 160 | objective = 0.050512 | patience = 2/600
+Iteration 170 | objective = 0.043332 | patience = 1/600
+Iteration 180 | objective = 0.037227 | patience = 0/600
+Iteration 190 | objective = 0.034577 | patience = 0/600
+Iteration 200 | objective = 0.032305 | patience = 2/600
+Iteration 210 | objective = 0.029076 | patience = 0/600
+Iteration 220 | objective = 0.027887 | patience = 2/600
+Iteration 230 | objective = 0.025149 | patience = 0/600
+Iteration 240 | objective = 0.024440 | patience = 2/600
+Iteration 250 | objective = 0.022562 | patience = 0/600
+Iteration 260 | objective = 0.020986 | patience = 0/600
+Iteration 270 | objective = 0.020005 | patience = 0/600
+Iteration 280 | objective = 0.019634 | patience = 0/600
+Iteration 290 | objective = 0.019552 | patience = 2/600
+Iteration 300 | objective = 0.017275 | patience = 0/600
+Iteration 310 | objective = 0.016972 | patience = 0/600
+Iteration 320 | objective = 0.015887 | patience = 1/600
+Iteration 330 | objective = 0.015821 | patience = 3/600
+Iteration 340 | objective = 0.013913 | patience = 0/600
+Iteration 350 | objective = 0.013049 | patience = 1/600
+Iteration 360 | objective = 0.012354 | patience = 1/600
+Iteration 370 | objective = 0.011803 | patience = 3/600
+Iteration 380 | objective = 0.011497 | patience = 1/600
+Iteration 390 | objective = 0.011583 | patience = 2/600
+Iteration 400 | objective = 0.010532 | patience = 3/600
+Iteration 410 | objective = 0.011040 | patience = 13/600
+Iteration 420 | objective = 0.011323 | patience = 1/600
+Iteration 430 | objective = 0.010271 | patience = 9/600
+Iteration 440 | objective = 0.009740 | patience = 0/600
+Iteration 450 | objective = 0.010604 | patience = 3/600
+Iteration 460 | objective = 0.009562 | patience = 13/600
+Iteration 470 | objective = 0.008880 | patience = 3/600
+Iteration 480 | objective = 0.008861 | patience = 3/600
+Iteration 490 | objective = 0.009160 | patience = 2/600
+Iteration 500 | objective = 0.008777 | patience = 12/600
+Iteration 510 | objective = 0.008556 | patience = 22/600
+Iteration 520 | objective = 0.008256 | patience = 3/600
+Iteration 530 | objective = 0.008395 | patience = 13/600
+Iteration 540 | objective = 0.008071 | patience = 9/600
+Iteration 550 | objective = 0.007949 | patience = 1/600
+Iteration 560 | objective = 0.007466 | patience = 1/600
+Iteration 570 | objective = 0.007401 | patience = 7/600
+Iteration 580 | objective = 0.008123 | patience = 17/600
+Iteration 590 | objective = 0.007609 | patience = 27/600
+Saved email-Enron_4 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_5 | Dataset=enron
+Vertices=16 | Hyperedges=58
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (63, 3)
+Beta shape: (120, 3)
+Total parameters: 549
+Initial objective = 0.999999
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.999967 | patience = 0/600
+Iteration  10 | objective = 0.933470 | patience = 0/600
+Iteration  20 | objective = 0.920771 | patience = 1/600
+Iteration  30 | objective = 0.903090 | patience = 3/600
+Iteration  40 | objective = 0.871301 | patience = 0/600
+Iteration  50 | objective = 0.878916 | patience = 10/600
+Iteration  60 | objective = 0.881917 | patience = 4/600
+Iteration  70 | objective = 0.861902 | patience = 14/600
+Iteration  80 | objective = 0.854534 | patience = 6/600
+Iteration  90 | objective = 0.850068 | patience = 1/600
+Iteration 100 | objective = 0.835647 | patience = 0/600
+Iteration 110 | objective = 0.836208 | patience = 2/600
+Iteration 120 | objective = 0.852906 | patience = 12/600
+Iteration 130 | objective = 0.837262 | patience = 22/600
+Iteration 140 | objective = 0.848578 | patience = 32/600
+Iteration 150 | objective = 0.837618 | patience = 42/600
+Iteration 160 | objective = 0.829445 | patience = 52/600
+Iteration 170 | objective = 0.821973 | patience = 1/600
+Iteration 180 | objective = 0.813293 | patience = 8/600
+Iteration 190 | objective = 0.806070 | patience = 0/600
+Iteration 200 | objective = 0.808349 | patience = 10/600
+Iteration 210 | objective = 0.815373 | patience = 9/600
+Iteration 220 | objective = 0.817795 | patience = 19/600
+Iteration 230 | objective = 0.815762 | patience = 29/600
+Iteration 240 | objective = 0.809161 | patience = 39/600
+Iteration 250 | objective = 0.824055 | patience = 49/600
+Iteration 260 | objective = 0.800490 | patience = 5/600
+Iteration 270 | objective = 0.819364 | patience = 15/600
+Iteration 280 | objective = 0.799753 | patience = 25/600
+Iteration 290 | objective = 0.802052 | patience = 1/600
+Iteration 300 | objective = 0.813009 | patience = 11/600
+Iteration 310 | objective = 0.803184 | patience = 2/600
+Iteration 320 | objective = 0.806663 | patience = 2/600
+Iteration 330 | objective = 0.798667 | patience = 6/600
+Iteration 340 | objective = 0.803356 | patience = 16/600
+Iteration 350 | objective = 0.807439 | patience = 26/600
+Iteration 360 | objective = 0.803331 | patience = 36/600
+Iteration 370 | objective = 0.806395 | patience = 46/600
+Iteration 380 | objective = 0.800174 | patience = 56/600
+Iteration 390 | objective = 0.790498 | patience = 4/600
+Iteration 400 | objective = 0.795541 | patience = 14/600
+Iteration 410 | objective = 0.800990 | patience = 8/600
+Iteration 420 | objective = 0.797156 | patience = 18/600
+Iteration 430 | objective = 0.817378 | patience = 28/600
+Iteration 440 | objective = 0.802557 | patience = 38/600
+Iteration 450 | objective = 0.799825 | patience = 48/600
+Iteration 460 | objective = 0.801158 | patience = 58/600
+Iteration 470 | objective = 0.797997 | patience = 68/600
+Iteration 480 | objective = 0.781245 | patience = 1/600
+Iteration 490 | objective = 0.792884 | patience = 6/600
+Iteration 500 | objective = 0.778224 | patience = 0/600
+Iteration 510 | objective = 0.806482 | patience = 10/600
+Iteration 520 | objective = 0.791473 | patience = 20/600
+Iteration 530 | objective = 0.784079 | patience = 30/600
+Iteration 540 | objective = 0.792773 | patience = 40/600
+Iteration 550 | objective = 0.799764 | patience = 50/600
+Iteration 560 | objective = 0.794032 | patience = 60/600
+Iteration 570 | objective = 0.793573 | patience = 70/600
+Iteration 580 | objective = 0.783228 | patience = 80/600
+Iteration 590 | objective = 0.781990 | patience = 90/600
+Saved email-Enron_5 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_6 | Dataset=enron
+Vertices=18 | Hyperedges=132
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (105, 3)
+Beta shape: (153, 3)
+Total parameters: 774
+Initial objective = 1.000000
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 1.000000 | patience = 1/600
+Iteration  10 | objective = 1.000000 | patience = 11/600
+Iteration  20 | objective = 1.000000 | patience = 21/600
+Iteration  30 | objective = 1.000000 | patience = 31/600
+Iteration  40 | objective = 1.000000 | patience = 41/600
+Iteration  50 | objective = 1.000000 | patience = 51/600
+Iteration  60 | objective = 1.000000 | patience = 61/600
+Iteration  70 | objective = 1.000000 | patience = 71/600
+Iteration  80 | objective = 1.000000 | patience = 81/600
+Iteration  90 | objective = 1.000000 | patience = 91/600
+Iteration 100 | objective = 1.000000 | patience = 101/600
+Iteration 110 | objective = 1.000000 | patience = 111/600
+Iteration 120 | objective = 1.000000 | patience = 121/600
+Iteration 130 | objective = 1.000000 | patience = 131/600
+Iteration 140 | objective = 1.000000 | patience = 141/600
+Iteration 150 | objective = 1.000000 | patience = 151/600
+Iteration 160 | objective = 1.000000 | patience = 161/600
+Iteration 170 | objective = 1.000000 | patience = 171/600
+Iteration 180 | objective = 1.000000 | patience = 181/600
+Iteration 190 | objective = 1.000000 | patience = 191/600
+Iteration 200 | objective = 1.000000 | patience = 201/600
+Iteration 210 | objective = 1.000000 | patience = 211/600
+Iteration 220 | objective = 1.000000 | patience = 221/600
+Iteration 230 | objective = 1.000000 | patience = 231/600
+Iteration 240 | objective = 1.000000 | patience = 241/600
+Iteration 250 | objective = 1.000000 | patience = 251/600
+Iteration 260 | objective = 1.000000 | patience = 261/600
+Iteration 270 | objective = 1.000000 | patience = 271/600
+Iteration 280 | objective = 1.000000 | patience = 281/600
+Iteration 290 | objective = 1.000000 | patience = 291/600
+Iteration 300 | objective = 1.000000 | patience = 301/600
+Iteration 310 | objective = 1.000000 | patience = 311/600
+Iteration 320 | objective = 1.000000 | patience = 321/600
+Iteration 330 | objective = 1.000000 | patience = 331/600
+Iteration 340 | objective = 1.000000 | patience = 341/600
+Iteration 350 | objective = 1.000000 | patience = 351/600
+Iteration 360 | objective = 1.000000 | patience = 361/600
+Iteration 370 | objective = 1.000000 | patience = 371/600
+Iteration 380 | objective = 1.000000 | patience = 381/600
+Iteration 390 | objective = 1.000000 | patience = 391/600
+Iteration 400 | objective = 1.000000 | patience = 401/600
+Iteration 410 | objective = 1.000000 | patience = 411/600
+Iteration 420 | objective = 1.000000 | patience = 421/600
+Iteration 430 | objective = 1.000000 | patience = 431/600
+Iteration 440 | objective = 1.000000 | patience = 441/600
+Iteration 450 | objective = 1.000000 | patience = 451/600
+Iteration 460 | objective = 1.000000 | patience = 461/600
+Iteration 470 | objective = 1.000000 | patience = 471/600
+Iteration 480 | objective = 1.000000 | patience = 481/600
+Iteration 490 | objective = 1.000000 | patience = 491/600
+Iteration 500 | objective = 1.000000 | patience = 501/600
+Iteration 510 | objective = 1.000000 | patience = 511/600
+Iteration 520 | objective = 1.000000 | patience = 521/600
+Iteration 530 | objective = 1.000000 | patience = 531/600
+Iteration 540 | objective = 1.000000 | patience = 541/600
+Iteration 550 | objective = 1.000000 | patience = 551/600
+Iteration 560 | objective = 1.000000 | patience = 561/600
+Iteration 570 | objective = 1.000000 | patience = 571/600
+Iteration 580 | objective = 1.000000 | patience = 581/600
+Iteration 590 | objective = 1.000000 | patience = 591/600
+Early stopping at iteration 600
+Saved email-Enron_6 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_7 | Dataset=enron
+Vertices=16 | Hyperedges=104
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (67, 3)
+Beta shape: (120, 3)
+Total parameters: 561
+Initial objective = 0.999207
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.997978 | patience = 0/600
+Iteration  10 | objective = 0.867367 | patience = 0/600
+Iteration  20 | objective = 0.833867 | patience = 1/600
+Iteration  30 | objective = 0.810522 | patience = 6/600
+Iteration  40 | objective = 0.765068 | patience = 0/600
+Iteration  50 | objective = 0.760189 | patience = 0/600
+Iteration  60 | objective = 0.753021 | patience = 4/600
+Iteration  70 | objective = 0.740236 | patience = 14/600
+Iteration  80 | objective = 0.735086 | patience = 0/600
+Iteration  90 | objective = 0.718713 | patience = 0/600
+Iteration 100 | objective = 0.727718 | patience = 10/600
+Iteration 110 | objective = 0.725838 | patience = 20/600
+Iteration 120 | objective = 0.731423 | patience = 3/600
+Iteration 130 | objective = 0.731209 | patience = 13/600
+Iteration 140 | objective = 0.729040 | patience = 3/600
+Iteration 150 | objective = 0.717368 | patience = 13/600
+Iteration 160 | objective = 0.727159 | patience = 23/600
+Iteration 170 | objective = 0.707946 | patience = 0/600
+Iteration 180 | objective = 0.715930 | patience = 4/600
+Iteration 190 | objective = 0.703320 | patience = 14/600
+Iteration 200 | objective = 0.715559 | patience = 9/600
+Iteration 210 | objective = 0.714807 | patience = 19/600
+Iteration 220 | objective = 0.714859 | patience = 29/600
+Iteration 230 | objective = 0.726760 | patience = 39/600
+Iteration 240 | objective = 0.721332 | patience = 49/600
+Iteration 250 | objective = 0.705074 | patience = 59/600
+Iteration 260 | objective = 0.707253 | patience = 69/600
+Iteration 270 | objective = 0.704487 | patience = 79/600
+Iteration 280 | objective = 0.696867 | patience = 0/600
+Iteration 290 | objective = 0.724430 | patience = 10/600
+Iteration 300 | objective = 0.717014 | patience = 20/600
+Iteration 310 | objective = 0.709851 | patience = 30/600
+Iteration 320 | objective = 0.700529 | patience = 40/600
+Iteration 330 | objective = 0.715821 | patience = 50/600
+Iteration 340 | objective = 0.707731 | patience = 60/600
+Iteration 350 | objective = 0.703533 | patience = 70/600
+Iteration 360 | objective = 0.697600 | patience = 6/600
+Iteration 370 | objective = 0.700930 | patience = 16/600
+Iteration 380 | objective = 0.709538 | patience = 26/600
+Iteration 390 | objective = 0.698989 | patience = 36/600
+Iteration 400 | objective = 0.712899 | patience = 7/600
+Iteration 410 | objective = 0.700371 | patience = 17/600
+Iteration 420 | objective = 0.704150 | patience = 27/600
+Iteration 430 | objective = 0.702672 | patience = 37/600
+Iteration 440 | objective = 0.709732 | patience = 47/600
+Iteration 450 | objective = 0.695887 | patience = 57/600
+Iteration 460 | objective = 0.699803 | patience = 67/600
+Iteration 470 | objective = 0.694915 | patience = 2/600
+Iteration 480 | objective = 0.701979 | patience = 12/600
+Iteration 490 | objective = 0.705877 | patience = 22/600
+Iteration 500 | objective = 0.708222 | patience = 32/600
+Iteration 510 | objective = 0.698940 | patience = 42/600
+Iteration 520 | objective = 0.712119 | patience = 52/600
+Iteration 530 | objective = 0.705167 | patience = 62/600
+Iteration 540 | objective = 0.701668 | patience = 72/600
+Iteration 550 | objective = 0.703405 | patience = 7/600
+Iteration 560 | objective = 0.701873 | patience = 17/600
+Iteration 570 | objective = 0.701613 | patience = 27/600
+Iteration 580 | objective = 0.701063 | patience = 37/600
+Iteration 590 | objective = 0.704550 | patience = 47/600
+Saved email-Enron_7 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_8 | Dataset=enron
+Vertices=16 | Hyperedges=51
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (42, 3)
+Beta shape: (120, 3)
+Total parameters: 486
+Initial objective = 0.999230
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.996894 | patience = 0/600
+Iteration  10 | objective = 0.702353 | patience = 0/600
+Iteration  20 | objective = 0.621220 | patience = 1/600
+Iteration  30 | objective = 0.604682 | patience = 2/600
+Iteration  40 | objective = 0.584218 | patience = 1/600
+Iteration  50 | objective = 0.570406 | patience = 4/600
+Iteration  60 | objective = 0.569346 | patience = 1/600
+Iteration  70 | objective = 0.562282 | patience = 4/600
+Iteration  80 | objective = 0.553579 | patience = 7/600
+Iteration  90 | objective = 0.560544 | patience = 7/600
+Iteration 100 | objective = 0.560137 | patience = 17/600
+Iteration 110 | objective = 0.560274 | patience = 27/600
+Iteration 120 | objective = 0.538756 | patience = 6/600
+Iteration 130 | objective = 0.545274 | patience = 16/600
+Iteration 140 | objective = 0.549264 | patience = 26/600
+Iteration 150 | objective = 0.533268 | patience = 4/600
+Iteration 160 | objective = 0.535939 | patience = 14/600
+Iteration 170 | objective = 0.537175 | patience = 7/600
+Iteration 180 | objective = 0.536061 | patience = 17/600
+Iteration 190 | objective = 0.541224 | patience = 27/600
+Iteration 200 | objective = 0.532657 | patience = 37/600
+Iteration 210 | objective = 0.548885 | patience = 47/600
+Iteration 220 | objective = 0.544212 | patience = 57/600
+Iteration 230 | objective = 0.533841 | patience = 67/600
+Iteration 240 | objective = 0.542868 | patience = 77/600
+Iteration 250 | objective = 0.524551 | patience = 87/600
+Iteration 260 | objective = 0.529278 | patience = 97/600
+Iteration 270 | objective = 0.529743 | patience = 2/600
+Iteration 280 | objective = 0.539437 | patience = 12/600
+Iteration 290 | objective = 0.522755 | patience = 22/600
+Iteration 300 | objective = 0.528507 | patience = 32/600
+Iteration 310 | objective = 0.536346 | patience = 42/600
+Iteration 320 | objective = 0.531044 | patience = 52/600
+Iteration 330 | objective = 0.540142 | patience = 62/600
+Iteration 340 | objective = 0.526533 | patience = 72/600
+Iteration 350 | objective = 0.538084 | patience = 82/600
+Iteration 360 | objective = 0.543547 | patience = 92/600
+Iteration 370 | objective = 0.527290 | patience = 102/600
+Iteration 380 | objective = 0.540242 | patience = 112/600
+Iteration 390 | objective = 0.541780 | patience = 122/600
+Iteration 400 | objective = 0.528517 | patience = 132/600
+Iteration 410 | objective = 0.532540 | patience = 8/600
+Iteration 420 | objective = 0.531777 | patience = 18/600
+Iteration 430 | objective = 0.526614 | patience = 28/600
+Iteration 440 | objective = 0.516009 | patience = 2/600
+Iteration 450 | objective = 0.544389 | patience = 12/600
+Iteration 460 | objective = 0.520578 | patience = 22/600
+Iteration 470 | objective = 0.535110 | patience = 9/600
+Iteration 480 | objective = 0.542094 | patience = 19/600
+Iteration 490 | objective = 0.542057 | patience = 4/600
+Iteration 500 | objective = 0.531070 | patience = 14/600
+Iteration 510 | objective = 0.534351 | patience = 24/600
+Iteration 520 | objective = 0.518091 | patience = 1/600
+Iteration 530 | objective = 0.517783 | patience = 6/600
+Iteration 540 | objective = 0.513360 | patience = 16/600
+Iteration 550 | objective = 0.531890 | patience = 26/600
+Iteration 560 | objective = 0.525999 | patience = 36/600
+Iteration 570 | objective = 0.517293 | patience = 46/600
+Iteration 580 | objective = 0.527232 | patience = 56/600
+Iteration 590 | objective = 0.512713 | patience = 66/600
+Saved email-Enron_8 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+============================================================
+Running email-Enron_9 | Dataset=enron
+Vertices=18 | Hyperedges=170
+Runtype=mc | Loss=fair_min
+============================================================
+Gamma shape: (108, 3)
+Beta shape: (153, 3)
+Total parameters: 783
+Initial objective = 0.999959
+Runtype = mc | Loss = fair_min
+Iteration   0 | objective = 0.999799 | patience = 0/600
+Iteration  10 | objective = 0.993452 | patience = 0/600
+Iteration  20 | objective = 0.986479 | patience = 0/600
+Iteration  30 | objective = 0.981315 | patience = 5/600
+Iteration  40 | objective = 0.970436 | patience = 2/600
+Iteration  50 | objective = 0.969243 | patience = 12/600
+Iteration  60 | objective = 0.940815 | patience = 0/600
+Iteration  70 | objective = 0.934054 | patience = 1/600
+Iteration  80 | objective = 0.958059 | patience = 11/600
+Iteration  90 | objective = 0.934039 | patience = 21/600
+Iteration 100 | objective = 0.945379 | patience = 2/600
+Iteration 110 | objective = 0.917964 | patience = 2/600
+Iteration 120 | objective = 0.924301 | patience = 6/600
+Iteration 130 | objective = 0.916564 | patience = 8/600
+Iteration 140 | objective = 0.942200 | patience = 18/600
+Iteration 150 | objective = 0.923872 | patience = 28/600
+Iteration 160 | objective = 0.908404 | patience = 3/600
+Iteration 170 | objective = 0.915708 | patience = 13/600
+Iteration 180 | objective = 0.903351 | patience = 2/600
+Iteration 190 | objective = 0.922424 | patience = 12/600
+Iteration 200 | objective = 0.914443 | patience = 22/600
+Iteration 210 | objective = 0.895099 | patience = 3/600
+Iteration 220 | objective = 0.898745 | patience = 13/600
+Iteration 230 | objective = 0.888101 | patience = 23/600
+Iteration 240 | objective = 0.894544 | patience = 9/600
+Iteration 250 | objective = 0.895224 | patience = 19/600
+Iteration 260 | objective = 0.895947 | patience = 8/600
+Iteration 270 | objective = 0.905863 | patience = 18/600
+Iteration 280 | objective = 0.904917 | patience = 28/600
+Iteration 290 | objective = 0.908425 | patience = 38/600
+Iteration 300 | objective = 0.916737 | patience = 48/600
+Iteration 310 | objective = 0.904374 | patience = 58/600
+Iteration 320 | objective = 0.906640 | patience = 7/600
+Iteration 330 | objective = 0.900254 | patience = 17/600
+Iteration 340 | objective = 0.887455 | patience = 27/600
+Iteration 350 | objective = 0.890538 | patience = 37/600
+Iteration 360 | objective = 0.893043 | patience = 47/600
+Iteration 370 | objective = 0.910891 | patience = 57/600
+Iteration 380 | objective = 0.896659 | patience = 67/600
+Iteration 390 | objective = 0.870648 | patience = 0/600
+Iteration 400 | objective = 0.886542 | patience = 10/600
+Iteration 410 | objective = 0.876707 | patience = 20/600
+Iteration 420 | objective = 0.899744 | patience = 30/600
+Iteration 430 | objective = 0.880209 | patience = 40/600
+Iteration 440 | objective = 0.884099 | patience = 50/600
+Iteration 450 | objective = 0.889137 | patience = 6/600
+Iteration 460 | objective = 0.871569 | patience = 16/600
+Iteration 470 | objective = 0.863208 | patience = 0/600
+Iteration 480 | objective = 0.872872 | patience = 10/600
+Iteration 490 | objective = 0.871188 | patience = 20/600
+Iteration 500 | objective = 0.874807 | patience = 30/600
+Iteration 510 | objective = 0.897026 | patience = 40/600
+Iteration 520 | objective = 0.885284 | patience = 50/600
+Iteration 530 | objective = 0.888492 | patience = 60/600
+Iteration 540 | objective = 0.892610 | patience = 70/600
+Iteration 550 | objective = 0.889324 | patience = 80/600
+Iteration 560 | objective = 0.894144 | patience = 90/600
+Iteration 570 | objective = 0.893536 | patience = 100/600
+Iteration 580 | objective = 0.889363 | patience = 110/600
+Iteration 590 | objective = 0.887765 | patience = 120/600
+Saved email-Enron_9 to results_quad/enron_mc_fair_min_p3_600iter_1e6patience.csv
+All experiments completed!

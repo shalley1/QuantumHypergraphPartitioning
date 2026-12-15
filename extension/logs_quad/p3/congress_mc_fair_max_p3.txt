@@ -1,0 +1,331 @@
+Dataset: congress
+Runtype: mc
+Loss: fair_max
+Mixer: complete
+============================================================
+Running congress-bills_01 | Dataset=congress
+Vertices=2 | Hyperedges=1
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (1, 3)
+Beta shape: (1, 3)
+Total parameters: 6
+Initial objective = 1.000000
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 1.000000 | patience = 1/30
+Iteration  10 | objective = 1.000000 | patience = 11/30
+Iteration  20 | objective = 1.000000 | patience = 21/30
+Early stopping at iteration 30
+Saved congress-bills_01 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_02 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (6, 3)
+Total parameters: 24
+Initial objective = 0.690785
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.710005 | patience = 0/30
+Iteration  10 | objective = 0.914584 | patience = 0/30
+Iteration  20 | objective = 0.999213 | patience = 0/30
+Iteration  30 | objective = 0.989862 | patience = 10/30
+Iteration  40 | objective = 0.998522 | patience = 20/30
+Iteration  50 | objective = 0.998928 | patience = 6/30
+Iteration  60 | objective = 0.999678 | patience = 16/30
+Iteration  70 | objective = 0.999869 | patience = 8/30
+Iteration  80 | objective = 0.999978 | patience = 18/30
+Iteration  90 | objective = 0.999972 | patience = 28/30
+Early stopping at iteration 93
+Saved congress-bills_02 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_03 | Dataset=congress
+Vertices=5 | Hyperedges=3
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (3, 3)
+Beta shape: (10, 3)
+Total parameters: 39
+Initial objective = 0.614702
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.610663 | patience = 1/30
+Iteration  10 | objective = 0.689587 | patience = 0/30
+Iteration  20 | objective = 0.746956 | patience = 0/30
+Iteration  30 | objective = 0.784243 | patience = 0/30
+Iteration  40 | objective = 0.809143 | patience = 0/30
+Iteration  50 | objective = 0.834832 | patience = 0/30
+Iteration  60 | objective = 0.852242 | patience = 1/30
+Iteration  70 | objective = 0.864874 | patience = 1/30
+Iteration  80 | objective = 0.872902 | patience = 0/30
+Iteration  90 | objective = 0.877253 | patience = 1/30
+Iteration 100 | objective = 0.884799 | patience = 1/30
+Iteration 110 | objective = 0.894371 | patience = 0/30
+Iteration 120 | objective = 0.898738 | patience = 0/30
+Iteration 130 | objective = 0.904844 | patience = 1/30
+Iteration 140 | objective = 0.916030 | patience = 0/30
+Iteration 150 | objective = 0.923345 | patience = 1/30
+Iteration 160 | objective = 0.932595 | patience = 1/30
+Iteration 170 | objective = 0.944946 | patience = 0/30
+Iteration 180 | objective = 0.957232 | patience = 0/30
+Iteration 190 | objective = 0.967391 | patience = 2/30
+Iteration 200 | objective = 0.980548 | patience = 0/30
+Iteration 210 | objective = 0.988535 | patience = 0/30
+Iteration 220 | objective = 0.994214 | patience = 0/30
+Iteration 230 | objective = 0.997469 | patience = 1/30
+Iteration 240 | objective = 0.998980 | patience = 1/30
+Iteration 250 | objective = 0.999546 | patience = 2/30
+Iteration 260 | objective = 0.999794 | patience = 4/30
+Iteration 270 | objective = 0.999924 | patience = 6/30
+Iteration 280 | objective = 0.999972 | patience = 2/30
+Iteration 290 | objective = 0.999990 | patience = 12/30
+Saved congress-bills_03 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_04 | Dataset=congress
+Vertices=10 | Hyperedges=7
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (7, 3)
+Beta shape: (45, 3)
+Total parameters: 156
+Initial objective = 0.577297
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.577278 | patience = 1/30
+Iteration  10 | objective = 0.631547 | patience = 0/30
+Iteration  20 | objective = 0.677475 | patience = 0/30
+Iteration  30 | objective = 0.716947 | patience = 0/30
+Iteration  40 | objective = 0.760353 | patience = 0/30
+Iteration  50 | objective = 0.769519 | patience = 5/30
+Iteration  60 | objective = 0.782701 | patience = 0/30
+Iteration  70 | objective = 0.786095 | patience = 0/30
+Iteration  80 | objective = 0.791337 | patience = 3/30
+Iteration  90 | objective = 0.793682 | patience = 2/30
+Iteration 100 | objective = 0.795066 | patience = 12/30
+Iteration 110 | objective = 0.797533 | patience = 2/30
+Iteration 120 | objective = 0.800318 | patience = 5/30
+Iteration 130 | objective = 0.797561 | patience = 15/30
+Iteration 140 | objective = 0.803222 | patience = 0/30
+Iteration 150 | objective = 0.806867 | patience = 3/30
+Iteration 160 | objective = 0.807211 | patience = 6/30
+Iteration 170 | objective = 0.809959 | patience = 5/30
+Iteration 180 | objective = 0.812379 | patience = 15/30
+Iteration 190 | objective = 0.816197 | patience = 0/30
+Iteration 200 | objective = 0.808395 | patience = 10/30
+Iteration 210 | objective = 0.811107 | patience = 20/30
+Iteration 220 | objective = 0.807048 | patience = 30/30
+Early stopping at iteration 221
+Saved congress-bills_04 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_05 | Dataset=congress
+Vertices=9 | Hyperedges=11
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (11, 3)
+Beta shape: (36, 3)
+Total parameters: 141
+Initial objective = 0.574866
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.585805 | patience = 0/30
+Iteration  10 | objective = 0.627375 | patience = 1/30
+Iteration  20 | objective = 0.675858 | patience = 0/30
+Iteration  30 | objective = 0.706604 | patience = 0/30
+Iteration  40 | objective = 0.741763 | patience = 0/30
+Iteration  50 | objective = 0.762052 | patience = 0/30
+Iteration  60 | objective = 0.778070 | patience = 2/30
+Iteration  70 | objective = 0.793872 | patience = 0/30
+Iteration  80 | objective = 0.811344 | patience = 3/30
+Iteration  90 | objective = 0.817096 | patience = 4/30
+Iteration 100 | objective = 0.824055 | patience = 3/30
+Iteration 110 | objective = 0.827896 | patience = 5/30
+Iteration 120 | objective = 0.833695 | patience = 1/30
+Iteration 130 | objective = 0.830394 | patience = 11/30
+Iteration 140 | objective = 0.832626 | patience = 7/30
+Iteration 150 | objective = 0.835011 | patience = 2/30
+Iteration 160 | objective = 0.838128 | patience = 2/30
+Iteration 170 | objective = 0.844073 | patience = 1/30
+Iteration 180 | objective = 0.850420 | patience = 0/30
+Iteration 190 | objective = 0.848278 | patience = 2/30
+Iteration 200 | objective = 0.851384 | patience = 2/30
+Iteration 210 | objective = 0.848470 | patience = 12/30
+Iteration 220 | objective = 0.849665 | patience = 22/30
+Early stopping at iteration 229
+Saved congress-bills_05 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_06 | Dataset=congress
+Vertices=14 | Hyperedges=8
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (8, 3)
+Beta shape: (91, 3)
+Total parameters: 297
+Initial objective = 0.560676
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.577238 | patience = 0/30
+Iteration  10 | objective = 0.660919 | patience = 0/30
+Iteration  20 | objective = 0.720475 | patience = 0/30
+Iteration  30 | objective = 0.760582 | patience = 0/30
+Iteration  40 | objective = 0.791673 | patience = 0/30
+Iteration  50 | objective = 0.815756 | patience = 0/30
+Iteration  60 | objective = 0.843903 | patience = 0/30
+Iteration  70 | objective = 0.860660 | patience = 1/30
+Iteration  80 | objective = 0.877550 | patience = 0/30
+Iteration  90 | objective = 0.886684 | patience = 0/30
+Iteration 100 | objective = 0.891865 | patience = 1/30
+Iteration 110 | objective = 0.897576 | patience = 1/30
+Iteration 120 | objective = 0.904085 | patience = 2/30
+Iteration 130 | objective = 0.907959 | patience = 6/30
+Iteration 140 | objective = 0.917760 | patience = 0/30
+Iteration 150 | objective = 0.921490 | patience = 0/30
+Iteration 160 | objective = 0.927656 | patience = 0/30
+Iteration 170 | objective = 0.933061 | patience = 0/30
+Iteration 180 | objective = 0.938193 | patience = 2/30
+Iteration 190 | objective = 0.943412 | patience = 1/30
+Iteration 200 | objective = 0.952011 | patience = 0/30
+Iteration 210 | objective = 0.952335 | patience = 3/30
+Iteration 220 | objective = 0.959442 | patience = 0/30
+Iteration 230 | objective = 0.960986 | patience = 1/30
+Iteration 240 | objective = 0.962463 | patience = 1/30
+Iteration 250 | objective = 0.966246 | patience = 1/30
+Iteration 260 | objective = 0.969389 | patience = 3/30
+Iteration 270 | objective = 0.971530 | patience = 1/30
+Iteration 280 | objective = 0.972822 | patience = 3/30
+Iteration 290 | objective = 0.974690 | patience = 1/30
+Saved congress-bills_06 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_07 | Dataset=congress
+Vertices=18 | Hyperedges=10
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (10, 3)
+Beta shape: (153, 3)
+Total parameters: 489
+Initial objective = 0.548388
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.563654 | patience = 0/30
+Iteration  10 | objective = 0.638457 | patience = 0/30
+Iteration  20 | objective = 0.701680 | patience = 0/30
+Iteration  30 | objective = 0.741041 | patience = 1/30
+Iteration  40 | objective = 0.767738 | patience = 2/30
+Iteration  50 | objective = 0.793125 | patience = 0/30
+Iteration  60 | objective = 0.809807 | patience = 2/30
+Iteration  70 | objective = 0.825608 | patience = 3/30
+Iteration  80 | objective = 0.847096 | patience = 0/30
+Iteration  90 | objective = 0.855227 | patience = 2/30
+Iteration 100 | objective = 0.869177 | patience = 1/30
+Iteration 110 | objective = 0.875131 | patience = 2/30
+Iteration 120 | objective = 0.878562 | patience = 1/30
+Iteration 130 | objective = 0.882419 | patience = 0/30
+Iteration 140 | objective = 0.882003 | patience = 5/30
+Iteration 150 | objective = 0.885069 | patience = 5/30
+Iteration 160 | objective = 0.890031 | patience = 4/30
+Iteration 170 | objective = 0.887974 | patience = 14/30
+Iteration 180 | objective = 0.890318 | patience = 24/30
+Iteration 190 | objective = 0.893566 | patience = 5/30
+Iteration 200 | objective = 0.896143 | patience = 3/30
+Iteration 210 | objective = 0.899138 | patience = 3/30
+Iteration 220 | objective = 0.907196 | patience = 1/30
+Iteration 230 | objective = 0.904715 | patience = 3/30
+Iteration 240 | objective = 0.911598 | patience = 0/30
+Iteration 250 | objective = 0.905053 | patience = 4/30
+Iteration 260 | objective = 0.909391 | patience = 7/30
+Iteration 270 | objective = 0.915082 | patience = 3/30
+Iteration 280 | objective = 0.920077 | patience = 1/30
+Iteration 290 | objective = 0.916646 | patience = 11/30
+Saved congress-bills_07 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_08 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (6, 3)
+Total parameters: 24
+Initial objective = 0.692814
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.712346 | patience = 0/30
+Iteration  10 | objective = 0.917391 | patience = 0/30
+Iteration  20 | objective = 0.999306 | patience = 0/30
+Iteration  30 | objective = 0.990032 | patience = 10/30
+Iteration  40 | objective = 0.998543 | patience = 20/30
+Iteration  50 | objective = 0.998972 | patience = 6/30
+Iteration  60 | objective = 0.999660 | patience = 16/30
+Iteration  70 | objective = 0.999875 | patience = 6/30
+Iteration  80 | objective = 0.999976 | patience = 16/30
+Iteration  90 | objective = 0.999973 | patience = 26/30
+Early stopping at iteration 95
+Saved congress-bills_08 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_09 | Dataset=congress
+Vertices=14 | Hyperedges=11
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (18, 3)
+Beta shape: (91, 3)
+Total parameters: 327
+Initial objective = 0.544299
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.560607 | patience = 0/30
+Iteration  10 | objective = 0.624496 | patience = 0/30
+Iteration  20 | objective = 0.678266 | patience = 0/30
+Iteration  30 | objective = 0.704464 | patience = 2/30
+Iteration  40 | objective = 0.745488 | patience = 0/30
+Iteration  50 | objective = 0.768225 | patience = 0/30
+Iteration  60 | objective = 0.784609 | patience = 0/30
+Iteration  70 | objective = 0.801583 | patience = 2/30
+Iteration  80 | objective = 0.817485 | patience = 0/30
+Iteration  90 | objective = 0.826398 | patience = 1/30
+Iteration 100 | objective = 0.841831 | patience = 0/30
+Iteration 110 | objective = 0.852813 | patience = 0/30
+Iteration 120 | objective = 0.866250 | patience = 3/30
+Iteration 130 | objective = 0.872812 | patience = 0/30
+Iteration 140 | objective = 0.884784 | patience = 0/30
+Iteration 150 | objective = 0.887071 | patience = 3/30
+Iteration 160 | objective = 0.891015 | patience = 1/30
+Iteration 170 | objective = 0.894787 | patience = 3/30
+Iteration 180 | objective = 0.897857 | patience = 7/30
+Iteration 190 | objective = 0.905488 | patience = 2/30
+Iteration 200 | objective = 0.907157 | patience = 7/30
+Iteration 210 | objective = 0.909505 | patience = 4/30
+Iteration 220 | objective = 0.911170 | patience = 6/30
+Iteration 230 | objective = 0.917729 | patience = 1/30
+Iteration 240 | objective = 0.920110 | patience = 5/30
+Iteration 250 | objective = 0.923401 | patience = 1/30
+Iteration 260 | objective = 0.926065 | patience = 5/30
+Iteration 270 | objective = 0.926446 | patience = 15/30
+Iteration 280 | objective = 0.931795 | patience = 5/30
+Iteration 290 | objective = 0.933117 | patience = 7/30
+Saved congress-bills_09 to results_quad/congress_mc_fair_max_p3.csv
+============================================================
+Running congress-bills_10 | Dataset=congress
+Vertices=16 | Hyperedges=16
+Runtype=mc | Loss=fair_max
+============================================================
+Gamma shape: (16, 3)
+Beta shape: (120, 3)
+Total parameters: 408
+Initial objective = 0.536463
+Runtype = mc | Loss = fair_max
+Iteration   0 | objective = 0.543118 | patience = 0/30
+Iteration  10 | objective = 0.553632 | patience = 0/30
+Iteration  20 | objective = 0.580033 | patience = 0/30
+Iteration  30 | objective = 0.600827 | patience = 0/30
+Iteration  40 | objective = 0.613048 | patience = 0/30
+Iteration  50 | objective = 0.622108 | patience = 1/30
+Iteration  60 | objective = 0.631654 | patience = 0/30
+Iteration  70 | objective = 0.637688 | patience = 4/30
+Iteration  80 | objective = 0.646789 | patience = 1/30
+Iteration  90 | objective = 0.648464 | patience = 11/30
+Iteration 100 | objective = 0.654012 | patience = 0/30
+Iteration 110 | objective = 0.642246 | patience = 10/30
+Iteration 120 | objective = 0.655044 | patience = 1/30
+Iteration 130 | objective = 0.642535 | patience = 9/30
+Iteration 140 | objective = 0.648395 | patience = 1/30
+Iteration 150 | objective = 0.657071 | patience = 1/30
+Iteration 160 | objective = 0.654333 | patience = 11/30
+Iteration 170 | objective = 0.657319 | patience = 3/30
+Iteration 180 | objective = 0.658867 | patience = 8/30
+Iteration 190 | objective = 0.661184 | patience = 18/30
+Iteration 200 | objective = 0.655999 | patience = 28/30
+Early stopping at iteration 203
+Saved congress-bills_10 to results_quad/congress_mc_fair_max_p3.csv
+All experiments completed!
