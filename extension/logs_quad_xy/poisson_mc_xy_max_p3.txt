@@ -1,0 +1,1548 @@
+Dataset: poisson
+Runtype: mc_xy
+Loss: max
+Mixer: complete
+============================================================
+Running 01 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (43, 3)
+Beta shape: (66, 3)
+Total parameters: 327
+Initial objective = 12.472848
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.093347 | patience = 0/30
+Iteration  10 | objective = 15.030533 | patience = 0/30
+Iteration  20 | objective = 15.618663 | patience = 0/30
+Iteration  30 | objective = 15.841286 | patience = 0/30
+Iteration  40 | objective = 15.917178 | patience = 0/30
+Iteration  50 | objective = 15.955608 | patience = 0/30
+Iteration  60 | objective = 15.969202 | patience = 0/30
+Iteration  70 | objective = 15.978221 | patience = 0/30
+Iteration  80 | objective = 15.983071 | patience = 0/30
+Iteration  90 | objective = 15.986111 | patience = 0/30
+Iteration 100 | objective = 15.988264 | patience = 0/30
+Iteration 110 | objective = 15.989888 | patience = 0/30
+Iteration 120 | objective = 15.991135 | patience = 0/30
+Iteration 130 | objective = 15.992139 | patience = 1/30
+Iteration 140 | objective = 15.992966 | patience = 1/30
+Iteration 150 | objective = 15.993673 | patience = 1/30
+Iteration 160 | objective = 15.994288 | patience = 1/30
+Iteration 170 | objective = 15.994830 | patience = 1/30
+Iteration 180 | objective = 15.995308 | patience = 0/30
+Iteration 190 | objective = 15.995728 | patience = 1/30
+Iteration 200 | objective = 15.996096 | patience = 2/30
+Iteration 210 | objective = 15.996417 | patience = 1/30
+Iteration 220 | objective = 15.996696 | patience = 3/30
+Iteration 230 | objective = 15.996938 | patience = 4/30
+Iteration 240 | objective = 15.997148 | patience = 4/30
+Iteration 250 | objective = 15.997331 | patience = 2/30
+Iteration 260 | objective = 15.997492 | patience = 6/30
+Iteration 270 | objective = 15.997635 | patience = 2/30
+Iteration 280 | objective = 15.997763 | patience = 4/30
+Iteration 290 | objective = 15.997879 | patience = 5/30
+Saved 01 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 02 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (35, 3)
+Beta shape: (66, 3)
+Total parameters: 303
+Initial objective = 11.191863
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 11.720254 | patience = 0/30
+Iteration  10 | objective = 14.235426 | patience = 0/30
+Iteration  20 | objective = 15.063633 | patience = 0/30
+Iteration  30 | objective = 15.587977 | patience = 0/30
+Iteration  40 | objective = 15.817569 | patience = 0/30
+Iteration  50 | objective = 15.919598 | patience = 0/30
+Iteration  60 | objective = 15.946193 | patience = 0/30
+Iteration  70 | objective = 15.963072 | patience = 0/30
+Iteration  80 | objective = 15.971589 | patience = 0/30
+Iteration  90 | objective = 15.976731 | patience = 0/30
+Iteration 100 | objective = 15.980413 | patience = 0/30
+Iteration 110 | objective = 15.983081 | patience = 0/30
+Iteration 120 | objective = 15.985176 | patience = 0/30
+Iteration 130 | objective = 15.986814 | patience = 0/30
+Iteration 140 | objective = 15.988124 | patience = 0/30
+Iteration 150 | objective = 15.989184 | patience = 0/30
+Iteration 160 | objective = 15.990057 | patience = 0/30
+Iteration 170 | objective = 15.990789 | patience = 0/30
+Iteration 180 | objective = 15.991413 | patience = 0/30
+Iteration 190 | objective = 15.991950 | patience = 0/30
+Iteration 200 | objective = 15.992416 | patience = 1/30
+Iteration 210 | objective = 15.992824 | patience = 2/30
+Iteration 220 | objective = 15.993185 | patience = 0/30
+Iteration 230 | objective = 15.993507 | patience = 3/30
+Iteration 240 | objective = 15.993798 | patience = 1/30
+Iteration 250 | objective = 15.994062 | patience = 3/30
+Iteration 260 | objective = 15.994305 | patience = 4/30
+Iteration 270 | objective = 15.994530 | patience = 4/30
+Iteration 280 | objective = 15.994739 | patience = 4/30
+Iteration 290 | objective = 15.994935 | patience = 3/30
+Saved 02 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 03 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (36, 3)
+Beta shape: (66, 3)
+Total parameters: 306
+Initial objective = 12.408513
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 12.850759 | patience = 0/30
+Iteration  10 | objective = 14.904186 | patience = 0/30
+Iteration  20 | objective = 15.600281 | patience = 0/30
+Iteration  30 | objective = 15.836967 | patience = 0/30
+Iteration  40 | objective = 15.919914 | patience = 0/30
+Iteration  50 | objective = 15.948828 | patience = 0/30
+Iteration  60 | objective = 15.965711 | patience = 0/30
+Iteration  70 | objective = 15.974246 | patience = 0/30
+Iteration  80 | objective = 15.979396 | patience = 0/30
+Iteration  90 | objective = 15.982734 | patience = 0/30
+Iteration 100 | objective = 15.985113 | patience = 0/30
+Iteration 110 | objective = 15.986957 | patience = 0/30
+Iteration 120 | objective = 15.988437 | patience = 0/30
+Iteration 130 | objective = 15.989659 | patience = 0/30
+Iteration 140 | objective = 15.990674 | patience = 0/30
+Iteration 150 | objective = 15.991520 | patience = 0/30
+Iteration 160 | objective = 15.992228 | patience = 0/30
+Iteration 170 | objective = 15.992830 | patience = 0/30
+Iteration 180 | objective = 15.993348 | patience = 2/30
+Iteration 190 | objective = 15.993803 | patience = 0/30
+Iteration 200 | objective = 15.994205 | patience = 1/30
+Iteration 210 | objective = 15.994565 | patience = 2/30
+Iteration 220 | objective = 15.994887 | patience = 1/30
+Iteration 230 | objective = 15.995175 | patience = 3/30
+Iteration 240 | objective = 15.995432 | patience = 1/30
+Iteration 250 | objective = 15.995661 | patience = 1/30
+Iteration 260 | objective = 15.995865 | patience = 1/30
+Iteration 270 | objective = 15.996047 | patience = 5/30
+Iteration 280 | objective = 15.996209 | patience = 2/30
+Iteration 290 | objective = 15.996354 | patience = 5/30
+Saved 03 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 04 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (48, 3)
+Beta shape: (66, 3)
+Total parameters: 342
+Initial objective = 12.846911
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.208632 | patience = 0/30
+Iteration  10 | objective = 15.091760 | patience = 0/30
+Iteration  20 | objective = 15.701236 | patience = 0/30
+Iteration  30 | objective = 15.873353 | patience = 0/30
+Iteration  40 | objective = 15.936674 | patience = 0/30
+Iteration  50 | objective = 15.961804 | patience = 0/30
+Iteration  60 | objective = 15.972707 | patience = 0/30
+Iteration  70 | objective = 15.978225 | patience = 0/30
+Iteration  80 | objective = 15.981391 | patience = 0/30
+Iteration  90 | objective = 15.983369 | patience = 0/30
+Iteration 100 | objective = 15.984797 | patience = 0/30
+Iteration 110 | objective = 15.985915 | patience = 0/30
+Iteration 120 | objective = 15.986844 | patience = 1/30
+Iteration 130 | objective = 15.987665 | patience = 1/30
+Iteration 140 | objective = 15.988399 | patience = 1/30
+Iteration 150 | objective = 15.989060 | patience = 1/30
+Iteration 160 | objective = 15.989649 | patience = 1/30
+Iteration 170 | objective = 15.990171 | patience = 1/30
+Iteration 180 | objective = 15.990627 | patience = 2/30
+Iteration 190 | objective = 15.991023 | patience = 0/30
+Iteration 200 | objective = 15.991369 | patience = 1/30
+Iteration 210 | objective = 15.991672 | patience = 3/30
+Iteration 220 | objective = 15.991942 | patience = 1/30
+Iteration 230 | objective = 15.992188 | patience = 2/30
+Iteration 240 | objective = 15.992416 | patience = 2/30
+Iteration 250 | objective = 15.992633 | patience = 2/30
+Iteration 260 | objective = 15.992844 | patience = 2/30
+Iteration 270 | objective = 15.993055 | patience = 2/30
+Iteration 280 | objective = 15.993270 | patience = 2/30
+Iteration 290 | objective = 15.993492 | patience = 2/30
+Saved 04 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 05 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (34, 3)
+Beta shape: (66, 3)
+Total parameters: 300
+Initial objective = 11.817315
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 12.262244 | patience = 0/30
+Iteration  10 | objective = 14.656645 | patience = 0/30
+Iteration  20 | objective = 15.407373 | patience = 0/30
+Iteration  30 | objective = 15.748966 | patience = 0/30
+Iteration  40 | objective = 15.863168 | patience = 0/30
+Iteration  50 | objective = 15.916099 | patience = 0/30
+Iteration  60 | objective = 15.941398 | patience = 0/30
+Iteration  70 | objective = 15.956778 | patience = 0/30
+Iteration  80 | objective = 15.965590 | patience = 0/30
+Iteration  90 | objective = 15.971662 | patience = 0/30
+Iteration 100 | objective = 15.975584 | patience = 0/30
+Iteration 110 | objective = 15.978373 | patience = 0/30
+Iteration 120 | objective = 15.980499 | patience = 0/30
+Iteration 130 | objective = 15.982186 | patience = 0/30
+Iteration 140 | objective = 15.983563 | patience = 0/30
+Iteration 150 | objective = 15.984703 | patience = 0/30
+Iteration 160 | objective = 15.985657 | patience = 0/30
+Iteration 170 | objective = 15.986474 | patience = 0/30
+Iteration 180 | objective = 15.987188 | patience = 0/30
+Iteration 190 | objective = 15.987827 | patience = 0/30
+Iteration 200 | objective = 15.988408 | patience = 0/30
+Iteration 210 | objective = 15.988945 | patience = 0/30
+Iteration 220 | objective = 15.989448 | patience = 1/30
+Iteration 230 | objective = 15.989925 | patience = 2/30
+Iteration 240 | objective = 15.990380 | patience = 0/30
+Iteration 250 | objective = 15.990817 | patience = 1/30
+Iteration 260 | objective = 15.991235 | patience = 2/30
+Iteration 270 | objective = 15.991637 | patience = 0/30
+Iteration 280 | objective = 15.992020 | patience = 1/30
+Iteration 290 | objective = 15.992383 | patience = 2/30
+Saved 05 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 06 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (47, 3)
+Beta shape: (66, 3)
+Total parameters: 339
+Initial objective = 13.174604
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.666199 | patience = 0/30
+Iteration  10 | objective = 15.445765 | patience = 0/30
+Iteration  20 | objective = 15.827506 | patience = 0/30
+Iteration  30 | objective = 15.937017 | patience = 0/30
+Iteration  40 | objective = 15.964241 | patience = 0/30
+Iteration  50 | objective = 15.981929 | patience = 0/30
+Iteration  60 | objective = 15.989177 | patience = 0/30
+Iteration  70 | objective = 15.992885 | patience = 0/30
+Iteration  80 | objective = 15.994900 | patience = 0/30
+Iteration  90 | objective = 15.995969 | patience = 1/30
+Iteration 100 | objective = 15.996668 | patience = 1/30
+Iteration 110 | objective = 15.997142 | patience = 1/30
+Iteration 120 | objective = 15.997487 | patience = 1/30
+Iteration 130 | objective = 15.997749 | patience = 3/30
+Iteration 140 | objective = 15.997958 | patience = 3/30
+Iteration 150 | objective = 15.998128 | patience = 0/30
+Iteration 160 | objective = 15.998269 | patience = 3/30
+Iteration 170 | objective = 15.998390 | patience = 5/30
+Iteration 180 | objective = 15.998495 | patience = 6/30
+Iteration 190 | objective = 15.998587 | patience = 5/30
+Iteration 200 | objective = 15.998670 | patience = 3/30
+Iteration 210 | objective = 15.998745 | patience = 13/30
+Iteration 220 | objective = 15.998814 | patience = 9/30
+Iteration 230 | objective = 15.998877 | patience = 3/30
+Iteration 240 | objective = 15.998934 | patience = 13/30
+Iteration 250 | objective = 15.998987 | patience = 5/30
+Iteration 260 | objective = 15.999036 | patience = 15/30
+Iteration 270 | objective = 15.999081 | patience = 4/30
+Iteration 280 | objective = 15.999122 | patience = 14/30
+Iteration 290 | objective = 15.999160 | patience = 24/30
+Saved 06 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 07 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (42, 3)
+Beta shape: (66, 3)
+Total parameters: 324
+Initial objective = 12.099020
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 12.519465 | patience = 0/30
+Iteration  10 | objective = 14.351626 | patience = 0/30
+Iteration  20 | objective = 14.851226 | patience = 0/30
+Iteration  30 | objective = 15.245676 | patience = 0/30
+Iteration  40 | objective = 15.614417 | patience = 0/30
+Iteration  50 | objective = 15.848357 | patience = 0/30
+Iteration  60 | objective = 15.917599 | patience = 0/30
+Iteration  70 | objective = 15.948072 | patience = 0/30
+Iteration  80 | objective = 15.963336 | patience = 0/30
+Iteration  90 | objective = 15.971026 | patience = 0/30
+Iteration 100 | objective = 15.975254 | patience = 0/30
+Iteration 110 | objective = 15.977839 | patience = 0/30
+Iteration 120 | objective = 15.979720 | patience = 0/30
+Iteration 130 | objective = 15.981215 | patience = 0/30
+Iteration 140 | objective = 15.982497 | patience = 0/30
+Iteration 150 | objective = 15.983668 | patience = 0/30
+Iteration 160 | objective = 15.984770 | patience = 0/30
+Iteration 170 | objective = 15.985821 | patience = 0/30
+Iteration 180 | objective = 15.986824 | patience = 0/30
+Iteration 190 | objective = 15.987770 | patience = 0/30
+Iteration 200 | objective = 15.988645 | patience = 0/30
+Iteration 210 | objective = 15.989441 | patience = 0/30
+Iteration 220 | objective = 15.990154 | patience = 0/30
+Iteration 230 | objective = 15.990793 | patience = 0/30
+Iteration 240 | objective = 15.991367 | patience = 0/30
+Iteration 250 | objective = 15.991888 | patience = 0/30
+Iteration 260 | objective = 15.992367 | patience = 1/30
+Iteration 270 | objective = 15.992810 | patience = 2/30
+Iteration 280 | objective = 15.993223 | patience = 0/30
+Iteration 290 | objective = 15.993609 | patience = 1/30
+Saved 07 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 08 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (30, 3)
+Beta shape: (66, 3)
+Total parameters: 288
+Initial objective = 11.352522
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 11.900877 | patience = 0/30
+Iteration  10 | objective = 14.455928 | patience = 0/30
+Iteration  20 | objective = 15.327641 | patience = 0/30
+Iteration  30 | objective = 15.744195 | patience = 0/30
+Iteration  40 | objective = 15.861648 | patience = 0/30
+Iteration  50 | objective = 15.933662 | patience = 0/30
+Iteration  60 | objective = 15.958150 | patience = 0/30
+Iteration  70 | objective = 15.970302 | patience = 0/30
+Iteration  80 | objective = 15.977382 | patience = 0/30
+Iteration  90 | objective = 15.982205 | patience = 0/30
+Iteration 100 | objective = 15.985421 | patience = 0/30
+Iteration 110 | objective = 15.987692 | patience = 0/30
+Iteration 120 | objective = 15.989306 | patience = 0/30
+Iteration 130 | objective = 15.990531 | patience = 0/30
+Iteration 140 | objective = 15.991507 | patience = 0/30
+Iteration 150 | objective = 15.992312 | patience = 0/30
+Iteration 160 | objective = 15.992992 | patience = 0/30
+Iteration 170 | objective = 15.993578 | patience = 0/30
+Iteration 180 | objective = 15.994087 | patience = 1/30
+Iteration 190 | objective = 15.994531 | patience = 2/30
+Iteration 200 | objective = 15.994919 | patience = 0/30
+Iteration 210 | objective = 15.995257 | patience = 0/30
+Iteration 220 | objective = 15.995552 | patience = 2/30
+Iteration 230 | objective = 15.995810 | patience = 4/30
+Iteration 240 | objective = 15.996036 | patience = 4/30
+Iteration 250 | objective = 15.996236 | patience = 4/30
+Iteration 260 | objective = 15.996414 | patience = 2/30
+Iteration 270 | objective = 15.996575 | patience = 6/30
+Iteration 280 | objective = 15.996722 | patience = 2/30
+Iteration 290 | objective = 15.996856 | patience = 4/30
+Saved 08 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 09 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (49, 3)
+Beta shape: (66, 3)
+Total parameters: 345
+Initial objective = 12.856301
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.318010 | patience = 0/30
+Iteration  10 | objective = 15.164693 | patience = 0/30
+Iteration  20 | objective = 15.743432 | patience = 0/30
+Iteration  30 | objective = 15.893026 | patience = 0/30
+Iteration  40 | objective = 15.946311 | patience = 0/30
+Iteration  50 | objective = 15.969906 | patience = 0/30
+Iteration  60 | objective = 15.979362 | patience = 0/30
+Iteration  70 | objective = 15.983963 | patience = 0/30
+Iteration  80 | objective = 15.986586 | patience = 0/30
+Iteration  90 | objective = 15.988246 | patience = 0/30
+Iteration 100 | objective = 15.989485 | patience = 0/30
+Iteration 110 | objective = 15.990442 | patience = 0/30
+Iteration 120 | objective = 15.991260 | patience = 0/30
+Iteration 130 | objective = 15.991972 | patience = 0/30
+Iteration 140 | objective = 15.992600 | patience = 0/30
+Iteration 150 | objective = 15.993157 | patience = 0/30
+Iteration 160 | objective = 15.993651 | patience = 0/30
+Iteration 170 | objective = 15.994086 | patience = 1/30
+Iteration 180 | objective = 15.994471 | patience = 2/30
+Iteration 190 | objective = 15.994811 | patience = 3/30
+Iteration 200 | objective = 15.995113 | patience = 1/30
+Iteration 210 | objective = 15.995385 | patience = 3/30
+Iteration 220 | objective = 15.995630 | patience = 0/30
+Iteration 230 | objective = 15.995854 | patience = 0/30
+Iteration 240 | objective = 15.996061 | patience = 0/30
+Iteration 250 | objective = 15.996252 | patience = 4/30
+Iteration 260 | objective = 15.996430 | patience = 2/30
+Iteration 270 | objective = 15.996597 | patience = 6/30
+Iteration 280 | objective = 15.996756 | patience = 2/30
+Iteration 290 | objective = 15.996906 | patience = 5/30
+Saved 09 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 10 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (44, 3)
+Beta shape: (66, 3)
+Total parameters: 330
+Initial objective = 11.435540
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 11.913542 | patience = 0/30
+Iteration  10 | objective = 14.300680 | patience = 0/30
+Iteration  20 | objective = 15.359242 | patience = 0/30
+Iteration  30 | objective = 15.752733 | patience = 0/30
+Iteration  40 | objective = 15.876016 | patience = 0/30
+Iteration  50 | objective = 15.937010 | patience = 0/30
+Iteration  60 | objective = 15.960137 | patience = 0/30
+Iteration  70 | objective = 15.972208 | patience = 0/30
+Iteration  80 | objective = 15.979112 | patience = 0/30
+Iteration  90 | objective = 15.983275 | patience = 0/30
+Iteration 100 | objective = 15.986122 | patience = 0/30
+Iteration 110 | objective = 15.988191 | patience = 0/30
+Iteration 120 | objective = 15.989736 | patience = 0/30
+Iteration 130 | objective = 15.990918 | patience = 0/30
+Iteration 140 | objective = 15.991844 | patience = 0/30
+Iteration 150 | objective = 15.992585 | patience = 0/30
+Iteration 160 | objective = 15.993191 | patience = 0/30
+Iteration 170 | objective = 15.993694 | patience = 1/30
+Iteration 180 | objective = 15.994117 | patience = 2/30
+Iteration 190 | objective = 15.994477 | patience = 0/30
+Iteration 200 | objective = 15.994786 | patience = 2/30
+Iteration 210 | objective = 15.995055 | patience = 0/30
+Iteration 220 | objective = 15.995292 | patience = 0/30
+Iteration 230 | objective = 15.995504 | patience = 0/30
+Iteration 240 | objective = 15.995697 | patience = 4/30
+Iteration 250 | objective = 15.995873 | patience = 2/30
+Iteration 260 | objective = 15.996037 | patience = 6/30
+Iteration 270 | objective = 15.996191 | patience = 2/30
+Iteration 280 | objective = 15.996337 | patience = 5/30
+Iteration 290 | objective = 15.996476 | patience = 0/30
+Saved 10 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 11 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (30, 3)
+Beta shape: (66, 3)
+Total parameters: 288
+Initial objective = 10.636627
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 10.942569 | patience = 0/30
+Iteration  10 | objective = 12.816100 | patience = 0/30
+Iteration  20 | objective = 13.328284 | patience = 0/30
+Iteration  30 | objective = 13.633379 | patience = 0/30
+Iteration  40 | objective = 13.797137 | patience = 0/30
+Iteration  50 | objective = 13.875872 | patience = 0/30
+Iteration  60 | objective = 13.914302 | patience = 0/30
+Iteration  70 | objective = 13.936276 | patience = 0/30
+Iteration  80 | objective = 13.949820 | patience = 0/30
+Iteration  90 | objective = 13.958728 | patience = 0/30
+Iteration 100 | objective = 13.964987 | patience = 0/30
+Iteration 110 | objective = 13.969610 | patience = 0/30
+Iteration 120 | objective = 13.973220 | patience = 0/30
+Iteration 130 | objective = 13.976169 | patience = 0/30
+Iteration 140 | objective = 13.978569 | patience = 0/30
+Iteration 150 | objective = 13.980522 | patience = 0/30
+Iteration 160 | objective = 13.982130 | patience = 0/30
+Iteration 170 | objective = 13.983473 | patience = 0/30
+Iteration 180 | objective = 13.984613 | patience = 0/30
+Iteration 190 | objective = 13.985600 | patience = 0/30
+Iteration 200 | objective = 13.986471 | patience = 0/30
+Iteration 210 | objective = 13.987249 | patience = 0/30
+Iteration 220 | objective = 13.987949 | patience = 0/30
+Iteration 230 | objective = 13.988581 | patience = 0/30
+Iteration 240 | objective = 13.989153 | patience = 0/30
+Iteration 250 | objective = 13.989674 | patience = 0/30
+Iteration 260 | objective = 13.990152 | patience = 1/30
+Iteration 270 | objective = 13.990594 | patience = 2/30
+Iteration 280 | objective = 13.991003 | patience = 0/30
+Iteration 290 | objective = 13.991383 | patience = 1/30
+Saved 11 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 12 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (35, 3)
+Beta shape: (66, 3)
+Total parameters: 303
+Initial objective = 11.382451
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 11.910875 | patience = 0/30
+Iteration  10 | objective = 14.473722 | patience = 0/30
+Iteration  20 | objective = 15.214171 | patience = 0/30
+Iteration  30 | objective = 15.634851 | patience = 0/30
+Iteration  40 | objective = 15.825918 | patience = 0/30
+Iteration  50 | objective = 15.909802 | patience = 0/30
+Iteration  60 | objective = 15.946067 | patience = 0/30
+Iteration  70 | objective = 15.963682 | patience = 0/30
+Iteration  80 | objective = 15.972994 | patience = 0/30
+Iteration  90 | objective = 15.977984 | patience = 0/30
+Iteration 100 | objective = 15.980943 | patience = 0/30
+Iteration 110 | objective = 15.982977 | patience = 0/30
+Iteration 120 | objective = 15.984510 | patience = 0/30
+Iteration 130 | objective = 15.985713 | patience = 0/30
+Iteration 140 | objective = 15.986691 | patience = 0/30
+Iteration 150 | objective = 15.987509 | patience = 0/30
+Iteration 160 | objective = 15.988211 | patience = 0/30
+Iteration 170 | objective = 15.988824 | patience = 0/30
+Iteration 180 | objective = 15.989365 | patience = 0/30
+Iteration 190 | objective = 15.989846 | patience = 2/30
+Iteration 200 | objective = 15.990279 | patience = 0/30
+Iteration 210 | objective = 15.990673 | patience = 1/30
+Iteration 220 | objective = 15.991033 | patience = 2/30
+Iteration 230 | objective = 15.991368 | patience = 2/30
+Iteration 240 | objective = 15.991681 | patience = 0/30
+Iteration 250 | objective = 15.991978 | patience = 2/30
+Iteration 260 | objective = 15.992260 | patience = 0/30
+Iteration 270 | objective = 15.992532 | patience = 2/30
+Iteration 280 | objective = 15.992796 | patience = 0/30
+Iteration 290 | objective = 15.993054 | patience = 2/30
+Saved 12 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 13 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (45, 3)
+Beta shape: (66, 3)
+Total parameters: 333
+Initial objective = 13.212695
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.714572 | patience = 0/30
+Iteration  10 | objective = 15.395515 | patience = 0/30
+Iteration  20 | objective = 15.851156 | patience = 0/30
+Iteration  30 | objective = 15.933505 | patience = 0/30
+Iteration  40 | objective = 15.970047 | patience = 0/30
+Iteration  50 | objective = 15.983261 | patience = 0/30
+Iteration  60 | objective = 15.990114 | patience = 0/30
+Iteration  70 | objective = 15.993309 | patience = 0/30
+Iteration  80 | objective = 15.994946 | patience = 1/30
+Iteration  90 | objective = 15.995876 | patience = 1/30
+Iteration 100 | objective = 15.996475 | patience = 1/30
+Iteration 110 | objective = 15.996909 | patience = 0/30
+Iteration 120 | objective = 15.997242 | patience = 0/30
+Iteration 130 | objective = 15.997503 | patience = 2/30
+Iteration 140 | objective = 15.997716 | patience = 2/30
+Iteration 150 | objective = 15.997894 | patience = 0/30
+Iteration 160 | objective = 15.998044 | patience = 3/30
+Iteration 170 | objective = 15.998175 | patience = 5/30
+Iteration 180 | objective = 15.998290 | patience = 6/30
+Iteration 190 | objective = 15.998393 | patience = 6/30
+Iteration 200 | objective = 15.998487 | patience = 5/30
+Iteration 210 | objective = 15.998573 | patience = 3/30
+Iteration 220 | objective = 15.998652 | patience = 0/30
+Iteration 230 | objective = 15.998726 | patience = 10/30
+Iteration 240 | objective = 15.998795 | patience = 6/30
+Iteration 250 | objective = 15.998860 | patience = 0/30
+Iteration 260 | objective = 15.998921 | patience = 10/30
+Iteration 270 | objective = 15.998978 | patience = 3/30
+Iteration 280 | objective = 15.999032 | patience = 13/30
+Iteration 290 | objective = 15.999082 | patience = 4/30
+Saved 13 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 14 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (34, 3)
+Beta shape: (66, 3)
+Total parameters: 300
+Initial objective = 11.926818
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 12.479106 | patience = 0/30
+Iteration  10 | objective = 14.601774 | patience = 0/30
+Iteration  20 | objective = 15.327933 | patience = 0/30
+Iteration  30 | objective = 15.698491 | patience = 0/30
+Iteration  40 | objective = 15.854278 | patience = 0/30
+Iteration  50 | objective = 15.934925 | patience = 0/30
+Iteration  60 | objective = 15.963494 | patience = 0/30
+Iteration  70 | objective = 15.973991 | patience = 0/30
+Iteration  80 | objective = 15.979810 | patience = 0/30
+Iteration  90 | objective = 15.983621 | patience = 0/30
+Iteration 100 | objective = 15.986043 | patience = 0/30
+Iteration 110 | objective = 15.987905 | patience = 0/30
+Iteration 120 | objective = 15.989330 | patience = 0/30
+Iteration 130 | objective = 15.990466 | patience = 0/30
+Iteration 140 | objective = 15.991388 | patience = 1/30
+Iteration 150 | objective = 15.992152 | patience = 1/30
+Iteration 160 | objective = 15.992796 | patience = 1/30
+Iteration 170 | objective = 15.993345 | patience = 1/30
+Iteration 180 | objective = 15.993818 | patience = 0/30
+Iteration 190 | objective = 15.994229 | patience = 1/30
+Iteration 200 | objective = 15.994586 | patience = 2/30
+Iteration 210 | objective = 15.994899 | patience = 1/30
+Iteration 220 | objective = 15.995173 | patience = 3/30
+Iteration 230 | objective = 15.995416 | patience = 4/30
+Iteration 240 | objective = 15.995631 | patience = 4/30
+Iteration 250 | objective = 15.995823 | patience = 3/30
+Iteration 260 | objective = 15.995995 | patience = 1/30
+Iteration 270 | objective = 15.996150 | patience = 4/30
+Iteration 280 | objective = 15.996290 | patience = 7/30
+Iteration 290 | objective = 15.996417 | patience = 1/30
+Saved 14 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 15 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (40, 3)
+Beta shape: (66, 3)
+Total parameters: 318
+Initial objective = 12.069798
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 12.495581 | patience = 0/30
+Iteration  10 | objective = 14.505851 | patience = 0/30
+Iteration  20 | objective = 15.231452 | patience = 0/30
+Iteration  30 | objective = 15.649133 | patience = 0/30
+Iteration  40 | objective = 15.816400 | patience = 0/30
+Iteration  50 | objective = 15.894511 | patience = 0/30
+Iteration  60 | objective = 15.933027 | patience = 0/30
+Iteration  70 | objective = 15.952902 | patience = 0/30
+Iteration  80 | objective = 15.964918 | patience = 0/30
+Iteration  90 | objective = 15.973129 | patience = 0/30
+Iteration 100 | objective = 15.978607 | patience = 0/30
+Iteration 110 | objective = 15.982391 | patience = 0/30
+Iteration 120 | objective = 15.985109 | patience = 0/30
+Iteration 130 | objective = 15.987132 | patience = 0/30
+Iteration 140 | objective = 15.988689 | patience = 0/30
+Iteration 150 | objective = 15.989932 | patience = 0/30
+Iteration 160 | objective = 15.990954 | patience = 0/30
+Iteration 170 | objective = 15.991809 | patience = 0/30
+Iteration 180 | objective = 15.992529 | patience = 0/30
+Iteration 190 | objective = 15.993135 | patience = 0/30
+Iteration 200 | objective = 15.993645 | patience = 1/30
+Iteration 210 | objective = 15.994074 | patience = 2/30
+Iteration 220 | objective = 15.994435 | patience = 0/30
+Iteration 230 | objective = 15.994741 | patience = 2/30
+Iteration 240 | objective = 15.995003 | patience = 0/30
+Iteration 250 | objective = 15.995232 | patience = 0/30
+Iteration 260 | objective = 15.995436 | patience = 5/30
+Iteration 270 | objective = 15.995621 | patience = 3/30
+Iteration 280 | objective = 15.995790 | patience = 1/30
+Iteration 290 | objective = 15.995947 | patience = 4/30
+Saved 15 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 16 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (46, 3)
+Beta shape: (66, 3)
+Total parameters: 336
+Initial objective = 12.062041
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 12.502099 | patience = 0/30
+Iteration  10 | objective = 14.675781 | patience = 0/30
+Iteration  20 | objective = 15.409933 | patience = 0/30
+Iteration  30 | objective = 15.731138 | patience = 0/30
+Iteration  40 | objective = 15.867237 | patience = 0/30
+Iteration  50 | objective = 15.918724 | patience = 0/30
+Iteration  60 | objective = 15.942618 | patience = 0/30
+Iteration  70 | objective = 15.956356 | patience = 0/30
+Iteration  80 | objective = 15.964796 | patience = 0/30
+Iteration  90 | objective = 15.969542 | patience = 0/30
+Iteration 100 | objective = 15.972884 | patience = 0/30
+Iteration 110 | objective = 15.975400 | patience = 0/30
+Iteration 120 | objective = 15.977407 | patience = 0/30
+Iteration 130 | objective = 15.979088 | patience = 0/30
+Iteration 140 | objective = 15.980569 | patience = 0/30
+Iteration 150 | objective = 15.981930 | patience = 0/30
+Iteration 160 | objective = 15.983213 | patience = 0/30
+Iteration 170 | objective = 15.984438 | patience = 0/30
+Iteration 180 | objective = 15.985609 | patience = 0/30
+Iteration 190 | objective = 15.986718 | patience = 0/30
+Iteration 200 | objective = 15.987748 | patience = 1/30
+Iteration 210 | objective = 15.988686 | patience = 1/30
+Iteration 220 | objective = 15.989523 | patience = 1/30
+Iteration 230 | objective = 15.990260 | patience = 1/30
+Iteration 240 | objective = 15.990909 | patience = 1/30
+Iteration 250 | objective = 15.991483 | patience = 1/30
+Iteration 260 | objective = 15.991993 | patience = 0/30
+Iteration 270 | objective = 15.992450 | patience = 1/30
+Iteration 280 | objective = 15.992860 | patience = 2/30
+Iteration 290 | objective = 15.993229 | patience = 0/30
+Saved 16 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 17 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (29, 3)
+Beta shape: (66, 3)
+Total parameters: 285
+Initial objective = 10.590039
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 11.035671 | patience = 0/30
+Iteration  10 | objective = 13.639749 | patience = 0/30
+Iteration  20 | objective = 14.304177 | patience = 0/30
+Iteration  30 | objective = 14.660051 | patience = 0/30
+Iteration  40 | objective = 14.824454 | patience = 0/30
+Iteration  50 | objective = 14.908994 | patience = 0/30
+Iteration  60 | objective = 14.943935 | patience = 0/30
+Iteration  70 | objective = 14.961055 | patience = 0/30
+Iteration  80 | objective = 14.970236 | patience = 0/30
+Iteration  90 | objective = 14.974852 | patience = 0/30
+Iteration 100 | objective = 14.978186 | patience = 0/30
+Iteration 110 | objective = 14.980563 | patience = 0/30
+Iteration 120 | objective = 14.982402 | patience = 0/30
+Iteration 130 | objective = 14.983963 | patience = 0/30
+Iteration 140 | objective = 14.985322 | patience = 0/30
+Iteration 150 | objective = 14.986526 | patience = 0/30
+Iteration 160 | objective = 14.987597 | patience = 0/30
+Iteration 170 | objective = 14.988550 | patience = 1/30
+Iteration 180 | objective = 14.989397 | patience = 1/30
+Iteration 190 | objective = 14.990151 | patience = 1/30
+Iteration 200 | objective = 14.990824 | patience = 1/30
+Iteration 210 | objective = 14.991426 | patience = 1/30
+Iteration 220 | objective = 14.991964 | patience = 1/30
+Iteration 230 | objective = 14.992445 | patience = 0/30
+Iteration 240 | objective = 14.992874 | patience = 1/30
+Iteration 250 | objective = 14.993256 | patience = 2/30
+Iteration 260 | objective = 14.993596 | patience = 3/30
+Iteration 270 | objective = 14.993900 | patience = 1/30
+Iteration 280 | objective = 14.994172 | patience = 3/30
+Iteration 290 | objective = 14.994417 | patience = 0/30
+Saved 17 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 18 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (35, 3)
+Beta shape: (66, 3)
+Total parameters: 303
+Initial objective = 10.817755
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 11.300545 | patience = 0/30
+Iteration  10 | objective = 14.090250 | patience = 0/30
+Iteration  20 | objective = 15.224541 | patience = 0/30
+Iteration  30 | objective = 15.676410 | patience = 0/30
+Iteration  40 | objective = 15.872901 | patience = 0/30
+Iteration  50 | objective = 15.928963 | patience = 0/30
+Iteration  60 | objective = 15.957885 | patience = 0/30
+Iteration  70 | objective = 15.969809 | patience = 0/30
+Iteration  80 | objective = 15.975590 | patience = 0/30
+Iteration  90 | objective = 15.979019 | patience = 0/30
+Iteration 100 | objective = 15.981321 | patience = 0/30
+Iteration 110 | objective = 15.982978 | patience = 0/30
+Iteration 120 | objective = 15.984303 | patience = 0/30
+Iteration 130 | objective = 15.985444 | patience = 0/30
+Iteration 140 | objective = 15.986471 | patience = 1/30
+Iteration 150 | objective = 15.987415 | patience = 1/30
+Iteration 160 | objective = 15.988299 | patience = 1/30
+Iteration 170 | objective = 15.989135 | patience = 1/30
+Iteration 180 | objective = 15.989932 | patience = 1/30
+Iteration 190 | objective = 15.990689 | patience = 1/30
+Iteration 200 | objective = 15.991406 | patience = 1/30
+Iteration 210 | objective = 15.992076 | patience = 1/30
+Iteration 220 | objective = 15.992696 | patience = 1/30
+Iteration 230 | objective = 15.993264 | patience = 1/30
+Iteration 240 | objective = 15.993778 | patience = 0/30
+Iteration 250 | objective = 15.994243 | patience = 1/30
+Iteration 260 | objective = 15.994663 | patience = 2/30
+Iteration 270 | objective = 15.995040 | patience = 0/30
+Iteration 280 | objective = 15.995381 | patience = 0/30
+Iteration 290 | objective = 15.995688 | patience = 2/30
+Saved 18 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 19 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (34, 3)
+Beta shape: (66, 3)
+Total parameters: 300
+Initial objective = 11.728015
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 12.168024 | patience = 0/30
+Iteration  10 | objective = 14.291178 | patience = 0/30
+Iteration  20 | objective = 15.111032 | patience = 0/30
+Iteration  30 | objective = 15.656404 | patience = 0/30
+Iteration  40 | objective = 15.865251 | patience = 0/30
+Iteration  50 | objective = 15.937041 | patience = 0/30
+Iteration  60 | objective = 15.961011 | patience = 0/30
+Iteration  70 | objective = 15.972186 | patience = 0/30
+Iteration  80 | objective = 15.979008 | patience = 0/30
+Iteration  90 | objective = 15.982470 | patience = 0/30
+Iteration 100 | objective = 15.984734 | patience = 0/30
+Iteration 110 | objective = 15.986374 | patience = 0/30
+Iteration 120 | objective = 15.987601 | patience = 0/30
+Iteration 130 | objective = 15.988624 | patience = 0/30
+Iteration 140 | objective = 15.989494 | patience = 0/30
+Iteration 150 | objective = 15.990261 | patience = 0/30
+Iteration 160 | objective = 15.990953 | patience = 0/30
+Iteration 170 | objective = 15.991585 | patience = 0/30
+Iteration 180 | objective = 15.992170 | patience = 0/30
+Iteration 190 | objective = 15.992711 | patience = 0/30
+Iteration 200 | objective = 15.993211 | patience = 1/30
+Iteration 210 | objective = 15.993670 | patience = 2/30
+Iteration 220 | objective = 15.994089 | patience = 0/30
+Iteration 230 | objective = 15.994467 | patience = 1/30
+Iteration 240 | objective = 15.994806 | patience = 2/30
+Iteration 250 | objective = 15.995109 | patience = 0/30
+Iteration 260 | objective = 15.995379 | patience = 2/30
+Iteration 270 | objective = 15.995619 | patience = 3/30
+Iteration 280 | objective = 15.995831 | patience = 3/30
+Iteration 290 | objective = 15.996020 | patience = 2/30
+Saved 19 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 20 | Dataset=poisson_16_12_3
+Vertices=12 | Hyperedges=15
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (32, 3)
+Beta shape: (66, 3)
+Total parameters: 294
+Initial objective = 10.894876
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 11.345482 | patience = 0/30
+Iteration  10 | objective = 14.008145 | patience = 0/30
+Iteration  20 | objective = 14.799976 | patience = 0/30
+Iteration  30 | objective = 15.357555 | patience = 0/30
+Iteration  40 | objective = 15.669036 | patience = 0/30
+Iteration  50 | objective = 15.808249 | patience = 0/30
+Iteration  60 | objective = 15.871418 | patience = 0/30
+Iteration  70 | objective = 15.900489 | patience = 0/30
+Iteration  80 | objective = 15.919310 | patience = 0/30
+Iteration  90 | objective = 15.929389 | patience = 0/30
+Iteration 100 | objective = 15.936988 | patience = 0/30
+Iteration 110 | objective = 15.942729 | patience = 0/30
+Iteration 120 | objective = 15.947405 | patience = 0/30
+Iteration 130 | objective = 15.951446 | patience = 0/30
+Iteration 140 | objective = 15.955087 | patience = 0/30
+Iteration 150 | objective = 15.958420 | patience = 0/30
+Iteration 160 | objective = 15.961491 | patience = 0/30
+Iteration 170 | objective = 15.964313 | patience = 0/30
+Iteration 180 | objective = 15.966882 | patience = 0/30
+Iteration 190 | objective = 15.969192 | patience = 0/30
+Iteration 200 | objective = 15.971241 | patience = 0/30
+Iteration 210 | objective = 15.973041 | patience = 0/30
+Iteration 220 | objective = 15.974628 | patience = 0/30
+Iteration 230 | objective = 15.976049 | patience = 0/30
+Iteration 240 | objective = 15.977353 | patience = 0/30
+Iteration 250 | objective = 15.978588 | patience = 0/30
+Iteration 260 | objective = 15.979793 | patience = 0/30
+Iteration 270 | objective = 15.980993 | patience = 0/30
+Iteration 280 | objective = 15.982194 | patience = 0/30
+Iteration 290 | objective = 15.983374 | patience = 0/30
+Saved 20 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 01 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (52, 3)
+Beta shape: (66, 3)
+Total parameters: 354
+Initial objective = 13.825373
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.275152 | patience = 0/30
+Iteration  10 | objective = 15.661375 | patience = 0/30
+Iteration  20 | objective = 15.886367 | patience = 0/30
+Iteration  30 | objective = 15.956723 | patience = 0/30
+Iteration  40 | objective = 15.979165 | patience = 0/30
+Iteration  50 | objective = 15.988175 | patience = 0/30
+Iteration  60 | objective = 15.992238 | patience = 0/30
+Iteration  70 | objective = 15.994209 | patience = 0/30
+Iteration  80 | objective = 15.995382 | patience = 1/30
+Iteration  90 | objective = 15.996056 | patience = 1/30
+Iteration 100 | objective = 15.996550 | patience = 1/30
+Iteration 110 | objective = 15.996919 | patience = 2/30
+Iteration 120 | objective = 15.997211 | patience = 0/30
+Iteration 130 | objective = 15.997452 | patience = 1/30
+Iteration 140 | objective = 15.997656 | patience = 0/30
+Iteration 150 | objective = 15.997833 | patience = 4/30
+Iteration 160 | objective = 15.997988 | patience = 1/30
+Iteration 170 | objective = 15.998126 | patience = 3/30
+Iteration 180 | objective = 15.998249 | patience = 5/30
+Iteration 190 | objective = 15.998360 | patience = 6/30
+Iteration 200 | objective = 15.998460 | patience = 6/30
+Iteration 210 | objective = 15.998551 | patience = 5/30
+Iteration 220 | objective = 15.998634 | patience = 3/30
+Iteration 230 | objective = 15.998709 | patience = 13/30
+Iteration 240 | objective = 15.998779 | patience = 9/30
+Iteration 250 | objective = 15.998843 | patience = 4/30
+Iteration 260 | objective = 15.998903 | patience = 14/30
+Iteration 270 | objective = 15.998959 | patience = 7/30
+Iteration 280 | objective = 15.999011 | patience = 17/30
+Iteration 290 | objective = 15.999059 | patience = 8/30
+Saved 01 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 02 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (56, 3)
+Beta shape: (66, 3)
+Total parameters: 366
+Initial objective = 13.502074
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.950489 | patience = 0/30
+Iteration  10 | objective = 15.609914 | patience = 0/30
+Iteration  20 | objective = 15.875670 | patience = 0/30
+Iteration  30 | objective = 15.951251 | patience = 0/30
+Iteration  40 | objective = 15.976656 | patience = 0/30
+Iteration  50 | objective = 15.986855 | patience = 0/30
+Iteration  60 | objective = 15.991177 | patience = 0/30
+Iteration  70 | objective = 15.993272 | patience = 0/30
+Iteration  80 | objective = 15.994468 | patience = 0/30
+Iteration  90 | objective = 15.995154 | patience = 0/30
+Iteration 100 | objective = 15.995631 | patience = 0/30
+Iteration 110 | objective = 15.996010 | patience = 1/30
+Iteration 120 | objective = 15.996324 | patience = 0/30
+Iteration 130 | objective = 15.996594 | patience = 2/30
+Iteration 140 | objective = 15.996833 | patience = 3/30
+Iteration 150 | objective = 15.997046 | patience = 3/30
+Iteration 160 | objective = 15.997239 | patience = 2/30
+Iteration 170 | objective = 15.997415 | patience = 0/30
+Iteration 180 | objective = 15.997575 | patience = 3/30
+Iteration 190 | objective = 15.997723 | patience = 6/30
+Iteration 200 | objective = 15.997860 | patience = 1/30
+Iteration 210 | objective = 15.997987 | patience = 3/30
+Iteration 220 | objective = 15.998104 | patience = 4/30
+Iteration 230 | objective = 15.998213 | patience = 5/30
+Iteration 240 | objective = 15.998313 | patience = 5/30
+Iteration 250 | objective = 15.998406 | patience = 4/30
+Iteration 260 | objective = 15.998491 | patience = 2/30
+Iteration 270 | objective = 15.998570 | patience = 12/30
+Iteration 280 | objective = 15.998643 | patience = 9/30
+Iteration 290 | objective = 15.998711 | patience = 5/30
+Saved 02 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 03 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (50, 3)
+Beta shape: (66, 3)
+Total parameters: 348
+Initial objective = 13.235568
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.658373 | patience = 0/30
+Iteration  10 | objective = 15.506497 | patience = 0/30
+Iteration  20 | objective = 15.848513 | patience = 0/30
+Iteration  30 | objective = 15.932697 | patience = 0/30
+Iteration  40 | objective = 15.966545 | patience = 0/30
+Iteration  50 | objective = 15.982102 | patience = 0/30
+Iteration  60 | objective = 15.987658 | patience = 0/30
+Iteration  70 | objective = 15.991059 | patience = 0/30
+Iteration  80 | objective = 15.992818 | patience = 0/30
+Iteration  90 | objective = 15.993830 | patience = 0/30
+Iteration 100 | objective = 15.994498 | patience = 0/30
+Iteration 110 | objective = 15.994975 | patience = 0/30
+Iteration 120 | objective = 15.995349 | patience = 1/30
+Iteration 130 | objective = 15.995663 | patience = 0/30
+Iteration 140 | objective = 15.995935 | patience = 2/30
+Iteration 150 | objective = 15.996177 | patience = 3/30
+Iteration 160 | objective = 15.996394 | patience = 3/30
+Iteration 170 | objective = 15.996592 | patience = 2/30
+Iteration 180 | objective = 15.996772 | patience = 0/30
+Iteration 190 | objective = 15.996936 | patience = 4/30
+Iteration 200 | objective = 15.997086 | patience = 0/30
+Iteration 210 | objective = 15.997222 | patience = 2/30
+Iteration 220 | objective = 15.997347 | patience = 4/30
+Iteration 230 | objective = 15.997461 | patience = 5/30
+Iteration 240 | objective = 15.997565 | patience = 5/30
+Iteration 250 | objective = 15.997660 | patience = 4/30
+Iteration 260 | objective = 15.997747 | patience = 2/30
+Iteration 270 | objective = 15.997827 | patience = 12/30
+Iteration 280 | objective = 15.997900 | patience = 9/30
+Iteration 290 | objective = 15.997968 | patience = 5/30
+Saved 03 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 04 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (57, 3)
+Beta shape: (66, 3)
+Total parameters: 369
+Initial objective = 13.837731
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.313385 | patience = 0/30
+Iteration  10 | objective = 15.683260 | patience = 0/30
+Iteration  20 | objective = 15.899757 | patience = 0/30
+Iteration  30 | objective = 15.956348 | patience = 0/30
+Iteration  40 | objective = 15.978873 | patience = 0/30
+Iteration  50 | objective = 15.988665 | patience = 0/30
+Iteration  60 | objective = 15.992896 | patience = 0/30
+Iteration  70 | objective = 15.995147 | patience = 0/30
+Iteration  80 | objective = 15.996152 | patience = 1/30
+Iteration  90 | objective = 15.996796 | patience = 1/30
+Iteration 100 | objective = 15.997228 | patience = 1/30
+Iteration 110 | objective = 15.997552 | patience = 1/30
+Iteration 120 | objective = 15.997805 | patience = 3/30
+Iteration 130 | objective = 15.998013 | patience = 3/30
+Iteration 140 | objective = 15.998188 | patience = 1/30
+Iteration 150 | objective = 15.998337 | patience = 4/30
+Iteration 160 | objective = 15.998467 | patience = 6/30
+Iteration 170 | objective = 15.998580 | patience = 7/30
+Iteration 180 | objective = 15.998679 | patience = 7/30
+Iteration 190 | objective = 15.998767 | patience = 6/30
+Iteration 200 | objective = 15.998845 | patience = 3/30
+Iteration 210 | objective = 15.998915 | patience = 13/30
+Iteration 220 | objective = 15.998978 | patience = 8/30
+Iteration 230 | objective = 15.999035 | patience = 1/30
+Iteration 240 | objective = 15.999086 | patience = 11/30
+Iteration 250 | objective = 15.999133 | patience = 0/30
+Iteration 260 | objective = 15.999175 | patience = 10/30
+Iteration 270 | objective = 15.999213 | patience = 20/30
+Iteration 280 | objective = 15.999248 | patience = 4/30
+Iteration 290 | objective = 15.999280 | patience = 14/30
+Saved 04 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 05 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (52, 3)
+Beta shape: (66, 3)
+Total parameters: 354
+Initial objective = 13.411974
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.983344 | patience = 0/30
+Iteration  10 | objective = 15.599539 | patience = 0/30
+Iteration  20 | objective = 15.880905 | patience = 0/30
+Iteration  30 | objective = 15.950078 | patience = 0/30
+Iteration  40 | objective = 15.975838 | patience = 0/30
+Iteration  50 | objective = 15.986284 | patience = 0/30
+Iteration  60 | objective = 15.991842 | patience = 0/30
+Iteration  70 | objective = 15.993909 | patience = 0/30
+Iteration  80 | objective = 15.995082 | patience = 0/30
+Iteration  90 | objective = 15.995795 | patience = 0/30
+Iteration 100 | objective = 15.996298 | patience = 0/30
+Iteration 110 | objective = 15.996677 | patience = 1/30
+Iteration 120 | objective = 15.996990 | patience = 0/30
+Iteration 130 | objective = 15.997252 | patience = 2/30
+Iteration 140 | objective = 15.997477 | patience = 2/30
+Iteration 150 | objective = 15.997673 | patience = 1/30
+Iteration 160 | objective = 15.997847 | patience = 5/30
+Iteration 170 | objective = 15.998002 | patience = 2/30
+Iteration 180 | objective = 15.998143 | patience = 5/30
+Iteration 190 | objective = 15.998271 | patience = 7/30
+Iteration 200 | objective = 15.998388 | patience = 0/30
+Iteration 210 | objective = 15.998494 | patience = 0/30
+Iteration 220 | objective = 15.998591 | patience = 10/30
+Iteration 230 | objective = 15.998679 | patience = 9/30
+Iteration 240 | objective = 15.998758 | patience = 7/30
+Iteration 250 | objective = 15.998829 | patience = 3/30
+Iteration 260 | objective = 15.998893 | patience = 13/30
+Iteration 270 | objective = 15.998951 | patience = 7/30
+Iteration 280 | objective = 15.999004 | patience = 17/30
+Iteration 290 | objective = 15.999053 | patience = 8/30
+Saved 05 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 06 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (51, 3)
+Beta shape: (66, 3)
+Total parameters: 351
+Initial objective = 13.831825
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.277784 | patience = 0/30
+Iteration  10 | objective = 15.702082 | patience = 0/30
+Iteration  20 | objective = 15.888216 | patience = 0/30
+Iteration  30 | objective = 15.958781 | patience = 0/30
+Iteration  40 | objective = 15.981798 | patience = 0/30
+Iteration  50 | objective = 15.990213 | patience = 0/30
+Iteration  60 | objective = 15.994451 | patience = 0/30
+Iteration  70 | objective = 15.996019 | patience = 0/30
+Iteration  80 | objective = 15.996906 | patience = 1/30
+Iteration  90 | objective = 15.997480 | patience = 2/30
+Iteration 100 | objective = 15.997856 | patience = 2/30
+Iteration 110 | objective = 15.998120 | patience = 1/30
+Iteration 120 | objective = 15.998326 | patience = 1/30
+Iteration 130 | objective = 15.998494 | patience = 5/30
+Iteration 140 | objective = 15.998633 | patience = 0/30
+Iteration 150 | objective = 15.998752 | patience = 1/30
+Iteration 160 | objective = 15.998853 | patience = 1/30
+Iteration 170 | objective = 15.998940 | patience = 11/30
+Iteration 180 | objective = 15.999016 | patience = 9/30
+Iteration 190 | objective = 15.999082 | patience = 5/30
+Iteration 200 | objective = 15.999139 | patience = 15/30
+Iteration 210 | objective = 15.999189 | patience = 7/30
+Iteration 220 | objective = 15.999233 | patience = 17/30
+Iteration 230 | objective = 15.999271 | patience = 4/30
+Iteration 240 | objective = 15.999305 | patience = 14/30
+Iteration 250 | objective = 15.999336 | patience = 24/30
+Early stopping at iteration 257
+Saved 06 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 07 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (61, 3)
+Beta shape: (66, 3)
+Total parameters: 381
+Initial objective = 14.072457
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.471403 | patience = 0/30
+Iteration  10 | objective = 15.788861 | patience = 0/30
+Iteration  20 | objective = 15.930088 | patience = 0/30
+Iteration  30 | objective = 15.971955 | patience = 0/30
+Iteration  40 | objective = 15.985657 | patience = 0/30
+Iteration  50 | objective = 15.992589 | patience = 0/30
+Iteration  60 | objective = 15.995417 | patience = 0/30
+Iteration  70 | objective = 15.996900 | patience = 0/30
+Iteration  80 | objective = 15.997599 | patience = 0/30
+Iteration  90 | objective = 15.998005 | patience = 2/30
+Iteration 100 | objective = 15.998269 | patience = 0/30
+Iteration 110 | objective = 15.998460 | patience = 5/30
+Iteration 120 | objective = 15.998611 | patience = 2/30
+Iteration 130 | objective = 15.998735 | patience = 4/30
+Iteration 140 | objective = 15.998840 | patience = 5/30
+Iteration 150 | objective = 15.998931 | patience = 4/30
+Iteration 160 | objective = 15.999011 | patience = 1/30
+Iteration 170 | objective = 15.999082 | patience = 11/30
+Iteration 180 | objective = 15.999146 | patience = 6/30
+Iteration 190 | objective = 15.999204 | patience = 16/30
+Iteration 200 | objective = 15.999256 | patience = 9/30
+Iteration 210 | objective = 15.999304 | patience = 19/30
+Iteration 220 | objective = 15.999348 | patience = 8/30
+Iteration 230 | objective = 15.999388 | patience = 18/30
+Iteration 240 | objective = 15.999425 | patience = 3/30
+Iteration 250 | objective = 15.999459 | patience = 13/30
+Iteration 260 | objective = 15.999491 | patience = 23/30
+Early stopping at iteration 268
+Saved 07 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 08 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=15
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (53, 3)
+Beta shape: (66, 3)
+Total parameters: 357
+Initial objective = 13.655866
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.087024 | patience = 0/30
+Iteration  10 | objective = 15.488606 | patience = 0/30
+Iteration  20 | objective = 15.828695 | patience = 0/30
+Iteration  30 | objective = 15.932381 | patience = 0/30
+Iteration  40 | objective = 15.965078 | patience = 0/30
+Iteration  50 | objective = 15.979902 | patience = 0/30
+Iteration  60 | objective = 15.986865 | patience = 0/30
+Iteration  70 | objective = 15.989988 | patience = 0/30
+Iteration  80 | objective = 15.991978 | patience = 0/30
+Iteration  90 | objective = 15.993106 | patience = 1/30
+Iteration 100 | objective = 15.993862 | patience = 1/30
+Iteration 110 | objective = 15.994438 | patience = 1/30
+Iteration 120 | objective = 15.994895 | patience = 0/30
+Iteration 130 | objective = 15.995268 | patience = 1/30
+Iteration 140 | objective = 15.995583 | patience = 0/30
+Iteration 150 | objective = 15.995853 | patience = 2/30
+Iteration 160 | objective = 15.996085 | patience = 2/30
+Iteration 170 | objective = 15.996287 | patience = 2/30
+Iteration 180 | objective = 15.996465 | patience = 0/30
+Iteration 190 | objective = 15.996622 | patience = 3/30
+Iteration 200 | objective = 15.996763 | patience = 6/30
+Iteration 210 | objective = 15.996890 | patience = 0/30
+Iteration 220 | objective = 15.997007 | patience = 1/30
+Iteration 230 | objective = 15.997115 | patience = 1/30
+Iteration 240 | objective = 15.997217 | patience = 1/30
+Iteration 250 | objective = 15.997313 | patience = 0/30
+Iteration 260 | objective = 15.997403 | patience = 10/30
+Iteration 270 | objective = 15.997491 | patience = 8/30
+Iteration 280 | objective = 15.997574 | patience = 6/30
+Iteration 290 | objective = 15.997656 | patience = 3/30
+Saved 08 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 09 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (52, 3)
+Beta shape: (66, 3)
+Total parameters: 354
+Initial objective = 13.056156
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 13.553182 | patience = 0/30
+Iteration  10 | objective = 15.525251 | patience = 0/30
+Iteration  20 | objective = 15.820233 | patience = 0/30
+Iteration  30 | objective = 15.929117 | patience = 0/30
+Iteration  40 | objective = 15.967542 | patience = 0/30
+Iteration  50 | objective = 15.983648 | patience = 0/30
+Iteration  60 | objective = 15.990648 | patience = 0/30
+Iteration  70 | objective = 15.993245 | patience = 0/30
+Iteration  80 | objective = 15.994729 | patience = 1/30
+Iteration  90 | objective = 15.995470 | patience = 1/30
+Iteration 100 | objective = 15.995992 | patience = 2/30
+Iteration 110 | objective = 15.996377 | patience = 0/30
+Iteration 120 | objective = 15.996690 | patience = 2/30
+Iteration 130 | objective = 15.996956 | patience = 0/30
+Iteration 140 | objective = 15.997190 | patience = 0/30
+Iteration 150 | objective = 15.997397 | patience = 0/30
+Iteration 160 | objective = 15.997582 | patience = 4/30
+Iteration 170 | objective = 15.997748 | patience = 1/30
+Iteration 180 | objective = 15.997899 | patience = 4/30
+Iteration 190 | objective = 15.998037 | patience = 7/30
+Iteration 200 | objective = 15.998165 | patience = 1/30
+Iteration 210 | objective = 15.998283 | patience = 2/30
+Iteration 220 | objective = 15.998392 | patience = 3/30
+Iteration 230 | objective = 15.998493 | patience = 3/30
+Iteration 240 | objective = 15.998584 | patience = 2/30
+Iteration 250 | objective = 15.998665 | patience = 12/30
+Iteration 260 | objective = 15.998736 | patience = 9/30
+Iteration 270 | objective = 15.998798 | patience = 4/30
+Iteration 280 | objective = 15.998851 | patience = 14/30
+Iteration 290 | objective = 15.998896 | patience = 5/30
+Saved 09 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 10 | Dataset=poisson_16_12_4
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (61, 3)
+Beta shape: (66, 3)
+Total parameters: 381
+Initial objective = 14.025210
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.494864 | patience = 0/30
+Iteration  10 | objective = 15.794639 | patience = 0/30
+Iteration  20 | objective = 15.922186 | patience = 0/30
+Iteration  30 | objective = 15.963083 | patience = 0/30
+Iteration  40 | objective = 15.982997 | patience = 0/30
+Iteration  50 | objective = 15.990502 | patience = 0/30
+Iteration  60 | objective = 15.993827 | patience = 0/30
+Iteration  70 | objective = 15.995344 | patience = 0/30
+Iteration  80 | objective = 15.996334 | patience = 1/30
+Iteration  90 | objective = 15.996963 | patience = 1/30
+Iteration 100 | objective = 15.997429 | patience = 1/30
+Iteration 110 | objective = 15.997772 | patience = 1/30
+Iteration 120 | objective = 15.998037 | patience = 3/30
+Iteration 130 | objective = 15.998246 | patience = 3/30
+Iteration 140 | objective = 15.998413 | patience = 0/30
+Iteration 150 | objective = 15.998552 | patience = 2/30
+Iteration 160 | objective = 15.998670 | patience = 3/30
+Iteration 170 | objective = 15.998773 | patience = 3/30
+Iteration 180 | objective = 15.998864 | patience = 2/30
+Iteration 190 | objective = 15.998947 | patience = 0/30
+Iteration 200 | objective = 15.999023 | patience = 10/30
+Iteration 210 | objective = 15.999094 | patience = 6/30
+Iteration 220 | objective = 15.999159 | patience = 1/30
+Iteration 230 | objective = 15.999220 | patience = 11/30
+Iteration 240 | objective = 15.999277 | patience = 4/30
+Iteration 250 | objective = 15.999330 | patience = 14/30
+Iteration 260 | objective = 15.999380 | patience = 5/30
+Iteration 270 | objective = 15.999425 | patience = 15/30
+Iteration 280 | objective = 15.999467 | patience = 2/30
+Iteration 290 | objective = 15.999505 | patience = 12/30
+Saved 10 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 01 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (59, 3)
+Beta shape: (66, 3)
+Total parameters: 375
+Initial objective = 14.503000
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.996023 | patience = 0/30
+Iteration  10 | objective = 15.861253 | patience = 0/30
+Iteration  20 | objective = 15.952127 | patience = 0/30
+Iteration  30 | objective = 15.980169 | patience = 0/30
+Iteration  40 | objective = 15.990961 | patience = 0/30
+Iteration  50 | objective = 15.995251 | patience = 0/30
+Iteration  60 | objective = 15.997274 | patience = 0/30
+Iteration  70 | objective = 15.998165 | patience = 2/30
+Iteration  80 | objective = 15.998577 | patience = 0/30
+Iteration  90 | objective = 15.998832 | patience = 2/30
+Iteration 100 | objective = 15.998983 | patience = 6/30
+Iteration 110 | objective = 15.999098 | patience = 0/30
+Iteration 120 | objective = 15.999187 | patience = 10/30
+Iteration 130 | objective = 15.999258 | patience = 8/30
+Iteration 140 | objective = 15.999316 | patience = 2/30
+Iteration 150 | objective = 15.999366 | patience = 12/30
+Iteration 160 | objective = 15.999409 | patience = 0/30
+Iteration 170 | objective = 15.999446 | patience = 10/30
+Iteration 180 | objective = 15.999479 | patience = 20/30
+Iteration 190 | objective = 15.999509 | patience = 0/30
+Iteration 200 | objective = 15.999536 | patience = 10/30
+Iteration 210 | objective = 15.999561 | patience = 20/30
+Iteration 220 | objective = 15.999584 | patience = 30/30
+Early stopping at iteration 221
+Saved 01 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 02 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (66, 3)
+Beta shape: (66, 3)
+Total parameters: 396
+Initial objective = 15.457715
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 15.754620 | patience = 0/30
+Iteration  10 | objective = 15.973950 | patience = 0/30
+Iteration  20 | objective = 15.990358 | patience = 0/30
+Iteration  30 | objective = 15.995002 | patience = 0/30
+Iteration  40 | objective = 15.997718 | patience = 0/30
+Iteration  50 | objective = 15.998902 | patience = 1/30
+Iteration  60 | objective = 15.999401 | patience = 0/30
+Iteration  70 | objective = 15.999631 | patience = 1/30
+Iteration  80 | objective = 15.999735 | patience = 1/30
+Iteration  90 | objective = 15.999794 | patience = 11/30
+Iteration 100 | objective = 15.999834 | patience = 2/30
+Iteration 110 | objective = 15.999861 | patience = 12/30
+Iteration 120 | objective = 15.999881 | patience = 22/30
+Early stopping at iteration 129
+Saved 02 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 03 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (64, 3)
+Beta shape: (66, 3)
+Total parameters: 390
+Initial objective = 14.782470
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 15.175187 | patience = 0/30
+Iteration  10 | objective = 15.909057 | patience = 0/30
+Iteration  20 | objective = 15.963027 | patience = 0/30
+Iteration  30 | objective = 15.987917 | patience = 0/30
+Iteration  40 | objective = 15.993525 | patience = 0/30
+Iteration  50 | objective = 15.996437 | patience = 1/30
+Iteration  60 | objective = 15.998045 | patience = 0/30
+Iteration  70 | objective = 15.998658 | patience = 0/30
+Iteration  80 | objective = 15.999045 | patience = 0/30
+Iteration  90 | objective = 15.999249 | patience = 5/30
+Iteration 100 | objective = 15.999366 | patience = 8/30
+Iteration 110 | objective = 15.999447 | patience = 9/30
+Iteration 120 | objective = 15.999510 | patience = 5/30
+Iteration 130 | objective = 15.999561 | patience = 15/30
+Iteration 140 | objective = 15.999602 | patience = 5/30
+Iteration 150 | objective = 15.999637 | patience = 15/30
+Iteration 160 | objective = 15.999666 | patience = 25/30
+Early stopping at iteration 166
+Saved 03 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 04 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (62, 3)
+Beta shape: (66, 3)
+Total parameters: 384
+Initial objective = 15.191177
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 15.509494 | patience = 0/30
+Iteration  10 | objective = 15.962495 | patience = 0/30
+Iteration  20 | objective = 15.979780 | patience = 1/30
+Iteration  30 | objective = 15.989700 | patience = 3/30
+Iteration  40 | objective = 15.995323 | patience = 0/30
+Iteration  50 | objective = 15.997751 | patience = 1/30
+Iteration  60 | objective = 15.998571 | patience = 0/30
+Iteration  70 | objective = 15.999012 | patience = 2/30
+Iteration  80 | objective = 15.999265 | patience = 4/30
+Iteration  90 | objective = 15.999410 | patience = 0/30
+Iteration 100 | objective = 15.999509 | patience = 10/30
+Iteration 110 | objective = 15.999578 | patience = 9/30
+Iteration 120 | objective = 15.999630 | patience = 2/30
+Iteration 130 | objective = 15.999671 | patience = 12/30
+Iteration 140 | objective = 15.999703 | patience = 22/30
+Iteration 150 | objective = 15.999730 | patience = 3/30
+Iteration 160 | objective = 15.999752 | patience = 13/30
+Iteration 170 | objective = 15.999771 | patience = 23/30
+Early stopping at iteration 178
+Saved 04 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 05 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=15
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (63, 3)
+Beta shape: (66, 3)
+Total parameters: 387
+Initial objective = 14.301540
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.678830 | patience = 0/30
+Iteration  10 | objective = 15.762203 | patience = 0/30
+Iteration  20 | objective = 15.918441 | patience = 0/30
+Iteration  30 | objective = 15.968019 | patience = 0/30
+Iteration  40 | objective = 15.985823 | patience = 0/30
+Iteration  50 | objective = 15.993671 | patience = 0/30
+Iteration  60 | objective = 15.996319 | patience = 0/30
+Iteration  70 | objective = 15.997685 | patience = 1/30
+Iteration  80 | objective = 15.998279 | patience = 0/30
+Iteration  90 | objective = 15.998639 | patience = 0/30
+Iteration 100 | objective = 15.998846 | patience = 5/30
+Iteration 110 | objective = 15.998986 | patience = 2/30
+Iteration 120 | objective = 15.999090 | patience = 2/30
+Iteration 130 | objective = 15.999174 | patience = 0/30
+Iteration 140 | objective = 15.999245 | patience = 10/30
+Iteration 150 | objective = 15.999307 | patience = 5/30
+Iteration 160 | objective = 15.999362 | patience = 15/30
+Iteration 170 | objective = 15.999411 | patience = 6/30
+Iteration 180 | objective = 15.999454 | patience = 16/30
+Iteration 190 | objective = 15.999493 | patience = 3/30
+Iteration 200 | objective = 15.999529 | patience = 13/30
+Iteration 210 | objective = 15.999560 | patience = 23/30
+Early stopping at iteration 218
+Saved 05 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 06 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (60, 3)
+Beta shape: (66, 3)
+Total parameters: 378
+Initial objective = 14.603263
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.998029 | patience = 0/30
+Iteration  10 | objective = 15.892338 | patience = 0/30
+Iteration  20 | objective = 15.949207 | patience = 0/30
+Iteration  30 | objective = 15.975165 | patience = 0/30
+Iteration  40 | objective = 15.989838 | patience = 0/30
+Iteration  50 | objective = 15.994157 | patience = 0/30
+Iteration  60 | objective = 15.996335 | patience = 0/30
+Iteration  70 | objective = 15.997358 | patience = 1/30
+Iteration  80 | objective = 15.997926 | patience = 2/30
+Iteration  90 | objective = 15.998239 | patience = 1/30
+Iteration 100 | objective = 15.998450 | patience = 1/30
+Iteration 110 | objective = 15.998600 | patience = 4/30
+Iteration 120 | objective = 15.998715 | patience = 6/30
+Iteration 130 | objective = 15.998810 | patience = 6/30
+Iteration 140 | objective = 15.998890 | patience = 4/30
+Iteration 150 | objective = 15.998959 | patience = 14/30
+Iteration 160 | objective = 15.999020 | patience = 9/30
+Iteration 170 | objective = 15.999074 | patience = 1/30
+Iteration 180 | objective = 15.999122 | patience = 11/30
+Iteration 190 | objective = 15.999166 | patience = 21/30
+Iteration 200 | objective = 15.999206 | patience = 9/30
+Iteration 210 | objective = 15.999243 | patience = 19/30
+Iteration 220 | objective = 15.999278 | patience = 2/30
+Iteration 230 | objective = 15.999310 | patience = 12/30
+Iteration 240 | objective = 15.999341 | patience = 22/30
+Early stopping at iteration 249
+Saved 06 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 07 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (64, 3)
+Beta shape: (66, 3)
+Total parameters: 390
+Initial objective = 13.994277
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 14.436480 | patience = 0/30
+Iteration  10 | objective = 15.797598 | patience = 0/30
+Iteration  20 | objective = 15.930336 | patience = 0/30
+Iteration  30 | objective = 15.966644 | patience = 0/30
+Iteration  40 | objective = 15.984980 | patience = 0/30
+Iteration  50 | objective = 15.993521 | patience = 0/30
+Iteration  60 | objective = 15.996439 | patience = 0/30
+Iteration  70 | objective = 15.997665 | patience = 0/30
+Iteration  80 | objective = 15.998266 | patience = 2/30
+Iteration  90 | objective = 15.998615 | patience = 2/30
+Iteration 100 | objective = 15.998831 | patience = 3/30
+Iteration 110 | objective = 15.998985 | patience = 0/30
+Iteration 120 | objective = 15.999106 | patience = 1/30
+Iteration 130 | objective = 15.999202 | patience = 0/30
+Iteration 140 | objective = 15.999281 | patience = 10/30
+Iteration 150 | objective = 15.999348 | patience = 7/30
+Iteration 160 | objective = 15.999404 | patience = 0/30
+Iteration 170 | objective = 15.999453 | patience = 10/30
+Iteration 180 | objective = 15.999495 | patience = 20/30
+Iteration 190 | objective = 15.999532 | patience = 7/30
+Iteration 200 | objective = 15.999564 | patience = 17/30
+Iteration 210 | objective = 15.999593 | patience = 27/30
+Early stopping at iteration 214
+Saved 07 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 08 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (65, 3)
+Beta shape: (66, 3)
+Total parameters: 393
+Initial objective = 15.259694
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 15.514185 | patience = 0/30
+Iteration  10 | objective = 15.943710 | patience = 0/30
+Iteration  20 | objective = 15.979201 | patience = 0/30
+Iteration  30 | objective = 15.990557 | patience = 0/30
+Iteration  40 | objective = 15.996258 | patience = 0/30
+Iteration  50 | objective = 15.998082 | patience = 0/30
+Iteration  60 | objective = 15.998840 | patience = 2/30
+Iteration  70 | objective = 15.999270 | patience = 2/30
+Iteration  80 | objective = 15.999456 | patience = 3/30
+Iteration  90 | objective = 15.999557 | patience = 5/30
+Iteration 100 | objective = 15.999625 | patience = 2/30
+Iteration 110 | objective = 15.999671 | patience = 12/30
+Iteration 120 | objective = 15.999707 | patience = 22/30
+Iteration 130 | objective = 15.999736 | patience = 8/30
+Iteration 140 | objective = 15.999760 | patience = 18/30
+Iteration 150 | objective = 15.999781 | patience = 28/30
+Early stopping at iteration 153
+Saved 08 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 09 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (66, 3)
+Beta shape: (66, 3)
+Total parameters: 396
+Initial objective = 14.712571
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 15.198274 | patience = 0/30
+Iteration  10 | objective = 15.905137 | patience = 0/30
+Iteration  20 | objective = 15.968447 | patience = 0/30
+Iteration  30 | objective = 15.982865 | patience = 0/30
+Iteration  40 | objective = 15.992263 | patience = 0/30
+Iteration  50 | objective = 15.996323 | patience = 0/30
+Iteration  60 | objective = 15.997725 | patience = 1/30
+Iteration  70 | objective = 15.998438 | patience = 1/30
+Iteration  80 | objective = 15.998823 | patience = 0/30
+Iteration  90 | objective = 15.999027 | patience = 5/30
+Iteration 100 | objective = 15.999171 | patience = 2/30
+Iteration 110 | objective = 15.999274 | patience = 2/30
+Iteration 120 | objective = 15.999356 | patience = 12/30
+Iteration 130 | objective = 15.999425 | patience = 9/30
+Iteration 140 | objective = 15.999483 | patience = 3/30
+Iteration 150 | objective = 15.999533 | patience = 13/30
+Iteration 160 | objective = 15.999577 | patience = 2/30
+Iteration 170 | objective = 15.999615 | patience = 12/30
+Iteration 180 | objective = 15.999648 | patience = 22/30
+Iteration 190 | objective = 15.999676 | patience = 2/30
+Iteration 200 | objective = 15.999700 | patience = 12/30
+Iteration 210 | objective = 15.999721 | patience = 22/30
+Early stopping at iteration 219
+Saved 09 to results_quad_xy/poisson_mc_xy_max_p3.csv
+============================================================
+Running 10 | Dataset=poisson_16_12_5
+Vertices=12 | Hyperedges=16
+Runtype=mc_xy | Loss=max
+============================================================
+Gamma shape: (65, 3)
+Beta shape: (66, 3)
+Total parameters: 393
+Initial objective = 14.788604
+Runtype = mc_xy | Loss = max
+Iteration   0 | objective = 15.354980 | patience = 0/30
+Iteration  10 | objective = 15.950686 | patience = 0/30
+Iteration  20 | objective = 15.969828 | patience = 0/30
+Iteration  30 | objective = 15.986283 | patience = 0/30
+Iteration  40 | objective = 15.992968 | patience = 0/30
+Iteration  50 | objective = 15.996313 | patience = 0/30
+Iteration  60 | objective = 15.997834 | patience = 0/30
+Iteration  70 | objective = 15.998438 | patience = 1/30
+Iteration  80 | objective = 15.998805 | patience = 3/30
+Iteration  90 | objective = 15.999026 | patience = 4/30
+Iteration 100 | objective = 15.999173 | patience = 1/30
+Iteration 110 | objective = 15.999279 | patience = 1/30
+Iteration 120 | objective = 15.999360 | patience = 11/30
+Iteration 130 | objective = 15.999425 | patience = 8/30
+Iteration 140 | objective = 15.999478 | patience = 0/30
+Iteration 150 | objective = 15.999522 | patience = 10/30
+Iteration 160 | objective = 15.999561 | patience = 20/30
+Iteration 170 | objective = 15.999595 | patience = 5/30
+Iteration 180 | objective = 15.999625 | patience = 15/30
+Iteration 190 | objective = 15.999652 | patience = 25/30
+Early stopping at iteration 196
+Saved 10 to results_quad_xy/poisson_mc_xy_max_p3.csv
+All experiments completed!

@@ -22,7 +22,7 @@ def parse_args():
     ap.add_argument("--output",type=str,required=True)
 
     # QAOA circuit configuration
-    ap.add_argument("--runtype", type=str, choices=["aon", "mc", "standard_aon", "standard_mc","aon_xy"], default="aon")
+    ap.add_argument("--runtype", type=str, choices=["aon", "mc", "standard_aon", "standard_mc","aon_xy","mc_xy"], default="aon")
     ap.add_argument("--loss_type", type=str, choices=["max", "min", "fair_max", "fair_min","max_cut","fair_max_cut"], default="max")
     ap.add_argument("--mixer_graph", type=str, choices=["complete", "connected","mst"], default="complete")
 
@@ -301,7 +301,7 @@ def run_qaoa(
             observables.append(qml.expval(z_term))
         return observables
 
-
+    #single angle mixer
     @qml.qnode(dev, diff_method="adjoint",device_vjp=True)
     def standard_circuit_aon(gammas, betas):
         qml.StatePrep(initial_state, wires=range(n_wires))    
@@ -319,7 +319,7 @@ def run_qaoa(
     
         return observables
 
-
+    #single angle aon and mixer
     @qml.qnode(dev, diff_method="adjoint",device_vjp=True)
     def standard_circuit_mc(gammas, betas):
         qml.StatePrep(initial_state, wires=range(n_wires))    
@@ -336,6 +336,27 @@ def run_qaoa(
             observables.append(qml.expval(z_term))
     
         return observables
+    
+    @qml.qnode(dev, diff_method="adjoint", device_vjp=True)
+    def mc_xy(gammas, betas):
+
+        qml.StatePrep(initial_state, wires=range(n_wires))
+
+        for layer in range(num_layers):
+
+            U_C_MC(gammas[:, layer], cost_edge_list, Q)
+            U_B_XY(betas[:, layer], mixer_edge_list)
+
+        observables = []
+
+        for _, wires, _ in cost_terms:
+            z_term = qml.prod(
+                *[qml.PauliZ(wire) for wire in wires]
+            )
+            observables.append(qml.expval(z_term))
+
+        return observables
+
 
     if runtype == "aon":
         circuit = aon_circuit
@@ -345,7 +366,10 @@ def run_qaoa(
         circuit = aon_xy
         n_gamma = len(cost_terms)
         single_beta = False
-    
+    elif runtype == "mc_xy":
+        circuit = mc_xy
+        n_gamma = len(cost_edge_list)
+        single_beta = False
     elif runtype == "mc":
         circuit = mc_circuit
         n_gamma = len(cost_edge_list)
@@ -367,13 +391,13 @@ def run_qaoa(
     
     gamma_params = np.array(scaling_constant * rng.random((n_gamma, num_layers)),requires_grad=True)
     # Single-angle or multi-angle mixer parameters
-    if loss_type in ("max_cut", "fair_max_cut"):
+    if loss_type in ("max_cut", "fair_max_cut"): #this is for standard X mixer
         beta_shape = (n_wires, num_layers)
 
     elif single_beta:
         beta_shape = (num_layers,)
 
-    else:
+    else: #applies to complete mixer graph or accomodates non-complete
         beta_shape = (len(mixer_edge_list), num_layers) 
     
     beta_params = np.array(scaling_constant * rng.random(beta_shape),requires_grad=True)
