@@ -211,9 +211,9 @@ def run_qaoa(
 
     n_wires = n
     assert len(weights) == len(hyperedge_list)
-    if loss_type in ("max_cut", "fair_max_cut") and runtype != "mc":
-        raise ValueError("Max Cut and Fair Max Cut require runtype='mc'")
 
+    if loss_type in ("max_cut", "fair_max_cut") and runtype not in ("mc", "aon"):
+        raise ValueError("Max Cut and Fair Max Cut require runtype='mc' or 'aon'")
 
     cost_edge_list = qaoa_aux.clique_expansion(hyperedge_list)
     cost_terms = qaoa_aux.build_cost_terms(hyperedge_list,weights)
@@ -252,11 +252,18 @@ def run_qaoa(
 
     @qml.qnode(dev, diff_method="adjoint",device_vjp=True)
     def aon_circuit(gammas, betas):
-        qml.StatePrep(initial_state,wires=range(n_wires))
-
+        if loss_type in ("max_cut", "fair_max_cut"):
+                for wire in range(n_wires):
+                    qml.Hadamard(wires=wire)
+        else:
+            qml.StatePrep(initial_state, wires=range(n_wires))
+        
         for layer in range(num_layers):
             U_C_AoN(gammas[:, layer],cost_terms)
-            U_B(betas[:, layer],mixer_edge_list)
+            if loss_type in ("max_cut", "fair_max_cut"):
+                U_B_X(betas[:, layer], n_wires)
+            else:
+                U_B(betas[:, layer], mixer_edge_list)
 
         observables = []
 

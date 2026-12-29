@@ -1,0 +1,10 @@
+dataset,instance,n,patience,min_delta,iterations_run,stopped_early,best_objective,num_hyperedges,runtype,loss_type,mixer_graph,num_layers,seed,scaling_constant,step_size,max_trials,initial_objective,final_objective
+enron,email-Enron_1,13,50,1e-05,300,False,0.7727256757831176,15,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.503250793830757,0.7727256757831176
+enron,email-Enron_2,18,50,1e-05,51,True,0.5033738447098707,68,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5021666657789141,0.5033738447098707
+enron,email-Enron_3,18,50,1e-05,50,True,0.5003664204296651,185,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5003664204296651,0.5003664204296651
+enron,email-Enron_4,13,50,1e-05,120,True,0.6652652450174681,5,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5070497973942878,0.6652652450174681
+enron,email-Enron_5,16,50,1e-05,300,False,0.6208539398542516,58,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5030017957422894,0.6208539398542516
+enron,email-Enron_6,18,50,1e-05,50,True,0.5034228666743168,132,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5034228666743168,0.5034228666743168
+enron,email-Enron_7,16,50,1e-05,50,True,0.5029977298048748,104,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5029977298048748,0.5029977298048748
+enron,email-Enron_8,16,50,1e-05,212,True,0.5872309149648723,51,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5025551864981854,0.5872309149648723
+enron,email-Enron_9,18,50,1e-05,50,True,0.5011289297823617,170,aon,fair_max_cut,complete,3,42,0.05,0.01,300,0.5011289297823617,0.5011289297823617

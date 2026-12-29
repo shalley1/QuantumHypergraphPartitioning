@@ -1,0 +1,344 @@
+Dataset: congress
+Runtype: aon
+Loss: max_cut
+Mixer: complete
+============================================================
+Running congress-bills_01 | Dataset=congress
+Vertices=2 | Hyperedges=1
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (1, 3)
+Beta shape: (2, 3)
+Total parameters: 9
+Initial objective = 0.511045
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 0.519220 | patience = 0/50
+Iteration  10 | objective = 0.670254 | patience = 0/50
+Iteration  20 | objective = 0.805391 | patience = 0/50
+Iteration  30 | objective = 0.925090 | patience = 0/50
+Iteration  40 | objective = 0.983545 | patience = 0/50
+Iteration  50 | objective = 0.999071 | patience = 0/50
+Iteration  60 | objective = 0.999673 | patience = 4/50
+Iteration  70 | objective = 0.999187 | patience = 14/50
+Iteration  80 | objective = 0.999651 | patience = 24/50
+Iteration  90 | objective = 0.999972 | patience = 0/50
+Iteration 100 | objective = 0.999990 | patience = 7/50
+Iteration 110 | objective = 0.999983 | patience = 17/50
+Iteration 120 | objective = 0.999997 | patience = 27/50
+Iteration 130 | objective = 1.000000 | patience = 37/50
+Iteration 140 | objective = 0.999999 | patience = 47/50
+Early stopping at iteration 144
+Saved congress-bills_01 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_02 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (4, 3)
+Total parameters: 18
+Initial objective = 1.017706
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 1.032773 | patience = 0/50
+Iteration  10 | objective = 1.328896 | patience = 0/50
+Iteration  20 | objective = 1.601342 | patience = 0/50
+Iteration  30 | objective = 1.845360 | patience = 0/50
+Iteration  40 | objective = 1.965752 | patience = 0/50
+Iteration  50 | objective = 1.998007 | patience = 0/50
+Iteration  60 | objective = 1.999348 | patience = 4/50
+Iteration  70 | objective = 1.998345 | patience = 14/50
+Iteration  80 | objective = 1.999288 | patience = 24/50
+Iteration  90 | objective = 1.999943 | patience = 0/50
+Iteration 100 | objective = 1.999980 | patience = 7/50
+Iteration 110 | objective = 1.999965 | patience = 17/50
+Iteration 120 | objective = 1.999993 | patience = 27/50
+Iteration 130 | objective = 2.000000 | patience = 37/50
+Iteration 140 | objective = 1.999998 | patience = 47/50
+Early stopping at iteration 144
+Saved congress-bills_02 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_03 | Dataset=congress
+Vertices=5 | Hyperedges=3
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (3, 3)
+Beta shape: (5, 3)
+Total parameters: 24
+Initial objective = 1.535953
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 1.561194 | patience = 0/50
+Iteration  10 | objective = 2.001228 | patience = 0/50
+Iteration  20 | objective = 2.355131 | patience = 0/50
+Iteration  30 | objective = 2.639366 | patience = 0/50
+Iteration  40 | objective = 2.865152 | patience = 0/50
+Iteration  50 | objective = 2.976219 | patience = 0/50
+Iteration  60 | objective = 2.989800 | patience = 0/50
+Iteration  70 | objective = 2.997182 | patience = 1/50
+Iteration  80 | objective = 2.997093 | patience = 11/50
+Iteration  90 | objective = 2.999384 | patience = 0/50
+Iteration 100 | objective = 2.999893 | patience = 0/50
+Iteration 110 | objective = 2.999878 | patience = 8/50
+Iteration 120 | objective = 2.999977 | patience = 1/50
+Iteration 130 | objective = 2.999998 | patience = 1/50
+Iteration 140 | objective = 2.999994 | patience = 11/50
+Iteration 150 | objective = 2.999999 | patience = 21/50
+Iteration 160 | objective = 3.000000 | patience = 31/50
+Iteration 170 | objective = 3.000000 | patience = 41/50
+Early stopping at iteration 180
+Saved congress-bills_03 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_04 | Dataset=congress
+Vertices=10 | Hyperedges=7
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (7, 3)
+Beta shape: (10, 3)
+Total parameters: 51
+Initial objective = 3.557542
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 3.608881 | patience = 0/50
+Iteration  10 | objective = 4.609907 | patience = 0/50
+Iteration  20 | objective = 5.372536 | patience = 0/50
+Iteration  30 | objective = 5.947746 | patience = 0/50
+Iteration  40 | objective = 6.368185 | patience = 0/50
+Iteration  50 | objective = 6.546949 | patience = 0/50
+Iteration  60 | objective = 6.641511 | patience = 0/50
+Iteration  70 | objective = 6.713849 | patience = 0/50
+Iteration  80 | objective = 6.790499 | patience = 0/50
+Iteration  90 | objective = 6.869705 | patience = 0/50
+Iteration 100 | objective = 6.942197 | patience = 0/50
+Iteration 110 | objective = 6.987619 | patience = 0/50
+Iteration 120 | objective = 6.997205 | patience = 0/50
+Iteration 130 | objective = 6.997443 | patience = 0/50
+Iteration 140 | objective = 6.998409 | patience = 0/50
+Iteration 150 | objective = 6.998911 | patience = 0/50
+Iteration 160 | objective = 6.999291 | patience = 0/50
+Iteration 170 | objective = 6.999416 | patience = 0/50
+Iteration 180 | objective = 6.999534 | patience = 0/50
+Iteration 190 | objective = 6.999636 | patience = 1/50
+Iteration 200 | objective = 6.999712 | patience = 1/50
+Iteration 210 | objective = 6.999774 | patience = 1/50
+Iteration 220 | objective = 6.999825 | patience = 2/50
+Iteration 230 | objective = 6.999865 | patience = 0/50
+Iteration 240 | objective = 6.999897 | patience = 3/50
+Iteration 250 | objective = 6.999923 | patience = 0/50
+Iteration 260 | objective = 6.999943 | patience = 5/50
+Iteration 270 | objective = 6.999958 | patience = 2/50
+Iteration 280 | objective = 6.999969 | patience = 3/50
+Iteration 290 | objective = 6.999977 | patience = 1/50
+Saved congress-bills_04 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_05 | Dataset=congress
+Vertices=9 | Hyperedges=11
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (19, 3)
+Beta shape: (9, 3)
+Total parameters: 84
+Initial objective = 6.615472
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 6.733422 | patience = 0/50
+Iteration  10 | objective = 8.599910 | patience = 0/50
+Iteration  20 | objective = 9.399931 | patience = 0/50
+Iteration  30 | objective = 10.114811 | patience = 0/50
+Iteration  40 | objective = 10.554038 | patience = 0/50
+Iteration  50 | objective = 10.730464 | patience = 0/50
+Iteration  60 | objective = 10.862040 | patience = 0/50
+Iteration  70 | objective = 10.935135 | patience = 0/50
+Iteration  80 | objective = 10.972458 | patience = 0/50
+Iteration  90 | objective = 10.988368 | patience = 0/50
+Iteration 100 | objective = 10.993251 | patience = 0/50
+Iteration 110 | objective = 10.995514 | patience = 0/50
+Iteration 120 | objective = 10.996952 | patience = 0/50
+Iteration 130 | objective = 10.997865 | patience = 0/50
+Iteration 140 | objective = 10.998390 | patience = 0/50
+Iteration 150 | objective = 10.998732 | patience = 0/50
+Iteration 160 | objective = 10.998988 | patience = 0/50
+Iteration 170 | objective = 10.999182 | patience = 0/50
+Iteration 180 | objective = 10.999330 | patience = 0/50
+Iteration 190 | objective = 10.999448 | patience = 0/50
+Iteration 200 | objective = 10.999541 | patience = 0/50
+Iteration 210 | objective = 10.999617 | patience = 0/50
+Iteration 220 | objective = 10.999679 | patience = 0/50
+Iteration 230 | objective = 10.999730 | patience = 1/50
+Iteration 240 | objective = 10.999772 | patience = 2/50
+Iteration 250 | objective = 10.999807 | patience = 3/50
+Iteration 260 | objective = 10.999837 | patience = 1/50
+Iteration 270 | objective = 10.999862 | patience = 2/50
+Iteration 280 | objective = 10.999883 | patience = 2/50
+Iteration 290 | objective = 10.999901 | patience = 0/50
+Saved congress-bills_05 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_06 | Dataset=congress
+Vertices=14 | Hyperedges=8
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (8, 3)
+Beta shape: (14, 3)
+Total parameters: 66
+Initial objective = 4.063736
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 4.121963 | patience = 0/50
+Iteration  10 | objective = 5.291673 | patience = 0/50
+Iteration  20 | objective = 6.297993 | patience = 0/50
+Iteration  30 | objective = 7.130211 | patience = 0/50
+Iteration  40 | objective = 7.689540 | patience = 0/50
+Iteration  50 | objective = 7.953618 | patience = 0/50
+Iteration  60 | objective = 7.979628 | patience = 0/50
+Iteration  70 | objective = 7.992742 | patience = 0/50
+Iteration  80 | objective = 7.993311 | patience = 0/50
+Iteration  90 | objective = 7.999139 | patience = 0/50
+Iteration 100 | objective = 7.999672 | patience = 0/50
+Iteration 110 | objective = 7.999762 | patience = 6/50
+Iteration 120 | objective = 7.999959 | patience = 0/50
+Iteration 130 | objective = 7.999985 | patience = 7/50
+Iteration 140 | objective = 7.999989 | patience = 17/50
+Iteration 150 | objective = 7.999998 | patience = 4/50
+Iteration 160 | objective = 7.999999 | patience = 14/50
+Iteration 170 | objective = 7.999999 | patience = 24/50
+Iteration 180 | objective = 8.000000 | patience = 34/50
+Iteration 190 | objective = 8.000000 | patience = 44/50
+Early stopping at iteration 197
+Saved congress-bills_06 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_07 | Dataset=congress
+Vertices=18 | Hyperedges=10
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (10, 3)
+Beta shape: (18, 3)
+Total parameters: 84
+Initial objective = 5.077318
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 5.148041 | patience = 0/50
+Iteration  10 | objective = 6.592233 | patience = 0/50
+Iteration  20 | objective = 7.868334 | patience = 0/50
+Iteration  30 | objective = 8.941076 | patience = 0/50
+Iteration  40 | objective = 9.634024 | patience = 0/50
+Iteration  50 | objective = 9.944667 | patience = 0/50
+Iteration  60 | objective = 9.977093 | patience = 0/50
+Iteration  70 | objective = 9.991172 | patience = 0/50
+Iteration  80 | objective = 9.992250 | patience = 0/50
+Iteration  90 | objective = 9.998883 | patience = 0/50
+Iteration 100 | objective = 9.999668 | patience = 0/50
+Iteration 110 | objective = 9.999706 | patience = 7/50
+Iteration 120 | objective = 9.999947 | patience = 0/50
+Iteration 130 | objective = 9.999987 | patience = 1/50
+Iteration 140 | objective = 9.999986 | patience = 11/50
+Iteration 150 | objective = 9.999998 | patience = 3/50
+Iteration 160 | objective = 9.999999 | patience = 13/50
+Iteration 170 | objective = 9.999999 | patience = 23/50
+Iteration 180 | objective = 10.000000 | patience = 33/50
+Iteration 190 | objective = 10.000000 | patience = 43/50
+Early stopping at iteration 198
+Saved congress-bills_07 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_08 | Dataset=congress
+Vertices=4 | Hyperedges=2
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (2, 3)
+Beta shape: (4, 3)
+Total parameters: 18
+Initial objective = 1.017567
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 1.032640 | patience = 0/50
+Iteration  10 | objective = 1.328825 | patience = 0/50
+Iteration  20 | objective = 1.601172 | patience = 0/50
+Iteration  30 | objective = 1.845259 | patience = 0/50
+Iteration  40 | objective = 1.965731 | patience = 0/50
+Iteration  50 | objective = 1.998007 | patience = 0/50
+Iteration  60 | objective = 1.999351 | patience = 4/50
+Iteration  70 | objective = 1.998345 | patience = 14/50
+Iteration  80 | objective = 1.999287 | patience = 24/50
+Iteration  90 | objective = 1.999943 | patience = 0/50
+Iteration 100 | objective = 1.999980 | patience = 7/50
+Iteration 110 | objective = 1.999965 | patience = 17/50
+Iteration 120 | objective = 1.999993 | patience = 27/50
+Iteration 130 | objective = 2.000000 | patience = 37/50
+Iteration 140 | objective = 1.999998 | patience = 47/50
+Early stopping at iteration 144
+Saved congress-bills_08 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_09 | Dataset=congress
+Vertices=14 | Hyperedges=11
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (23, 3)
+Beta shape: (14, 3)
+Total parameters: 111
+Initial objective = 6.323990
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 6.395240 | patience = 0/50
+Iteration  10 | objective = 7.748739 | patience = 0/50
+Iteration  20 | objective = 8.683944 | patience = 0/50
+Iteration  30 | objective = 9.294757 | patience = 0/50
+Iteration  40 | objective = 9.799132 | patience = 0/50
+Iteration  50 | objective = 10.118437 | patience = 0/50
+Iteration  60 | objective = 10.262335 | patience = 0/50
+Iteration  70 | objective = 10.342100 | patience = 0/50
+Iteration  80 | objective = 10.403651 | patience = 0/50
+Iteration  90 | objective = 10.450243 | patience = 0/50
+Iteration 100 | objective = 10.477923 | patience = 0/50
+Iteration 110 | objective = 10.491370 | patience = 0/50
+Iteration 120 | objective = 10.497269 | patience = 0/50
+Iteration 130 | objective = 10.500309 | patience = 0/50
+Iteration 140 | objective = 10.503450 | patience = 0/50
+Iteration 150 | objective = 10.508095 | patience = 0/50
+Iteration 160 | objective = 10.516643 | patience = 0/50
+Iteration 170 | objective = 10.535905 | patience = 0/50
+Iteration 180 | objective = 10.586350 | patience = 0/50
+Iteration 190 | objective = 10.710183 | patience = 0/50
+Iteration 200 | objective = 10.880264 | patience = 0/50
+Iteration 210 | objective = 10.971602 | patience = 0/50
+Iteration 220 | objective = 10.995937 | patience = 0/50
+Iteration 230 | objective = 10.993725 | patience = 10/50
+Iteration 240 | objective = 10.996555 | patience = 0/50
+Iteration 250 | objective = 10.998149 | patience = 0/50
+Iteration 260 | objective = 10.998633 | patience = 0/50
+Iteration 270 | objective = 10.998861 | patience = 0/50
+Iteration 280 | objective = 10.999099 | patience = 0/50
+Iteration 290 | objective = 10.999260 | patience = 0/50
+Saved congress-bills_09 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+============================================================
+Running congress-bills_10 | Dataset=congress
+Vertices=16 | Hyperedges=16
+Runtype=aon | Loss=max_cut
+============================================================
+Gamma shape: (18, 3)
+Beta shape: (16, 3)
+Total parameters: 102
+Initial objective = 8.394255
+Runtype = aon | Loss = max_cut
+Iteration   0 | objective = 8.519916 | patience = 0/50
+Iteration  10 | objective = 10.679336 | patience = 0/50
+Iteration  20 | objective = 11.842155 | patience = 0/50
+Iteration  30 | objective = 12.674624 | patience = 0/50
+Iteration  40 | objective = 13.331452 | patience = 0/50
+Iteration  50 | objective = 13.698093 | patience = 0/50
+Iteration  60 | objective = 13.885308 | patience = 0/50
+Iteration  70 | objective = 14.016505 | patience = 0/50
+Iteration  80 | objective = 14.156954 | patience = 0/50
+Iteration  90 | objective = 14.287131 | patience = 0/50
+Iteration 100 | objective = 14.394043 | patience = 0/50
+Iteration 110 | objective = 14.459581 | patience = 0/50
+Iteration 120 | objective = 14.485480 | patience = 0/50
+Iteration 130 | objective = 14.494460 | patience = 0/50
+Iteration 140 | objective = 14.496941 | patience = 0/50
+Iteration 150 | objective = 14.498037 | patience = 0/50
+Iteration 160 | objective = 14.498807 | patience = 0/50
+Iteration 170 | objective = 14.499367 | patience = 0/50
+Iteration 180 | objective = 14.499708 | patience = 0/50
+Iteration 190 | objective = 14.499932 | patience = 0/50
+Iteration 200 | objective = 14.500081 | patience = 0/50
+Iteration 210 | objective = 14.500187 | patience = 1/50
+Iteration 220 | objective = 14.500269 | patience = 1/50
+Iteration 230 | objective = 14.500342 | patience = 1/50
+Iteration 240 | objective = 14.500416 | patience = 1/50
+Iteration 250 | objective = 14.500500 | patience = 1/50
+Iteration 260 | objective = 14.500603 | patience = 0/50
+Iteration 270 | objective = 14.500738 | patience = 0/50
+Iteration 280 | objective = 14.500919 | patience = 0/50
+Iteration 290 | objective = 14.501170 | patience = 0/50
+Saved congress-bills_10 to results/congress_aon_max_cut_p3_300iter_50patience_1e5delta.csv
+All experiments completed!
